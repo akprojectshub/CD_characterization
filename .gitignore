@@ -1,0 +1,23 @@
+# Environments
+venv/
+env/
+.idea/
+__pycache__/
+# Exclude certain file extansions
+*.pkl
+*.xes
+*.pickle
+
+evaluation/
+interim/*
+!interim/.gitkeep
+!output/.gitkeep
+input/*
+!input/.gitkeep
+/evaluation_paper/step_2/prodrift_jar/ProDrift2.5.jar
+
+
+
+
+
+
