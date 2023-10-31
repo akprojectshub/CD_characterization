@@ -1,0 +1,4 @@
+,noise_level,lag,Weighted_F1
+1,with_noise_10,5,0.27617758159232814
+4,with_noise_5,5,0.3077271467499885
+7,without_noise,5,0.27661261052637975

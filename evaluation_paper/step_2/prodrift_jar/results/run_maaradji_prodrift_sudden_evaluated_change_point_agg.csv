@@ -1,0 +1,4 @@
+noise_level,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+with_noise_10,5,change_point,0,0,651,0.0,0.0,
+with_noise_5,5,change_point,0,0,651,0.0,0.0,
+without_noise,5,change_point,293,31,651,0.904320987654321,0.4500768049155146,0.601025641025641

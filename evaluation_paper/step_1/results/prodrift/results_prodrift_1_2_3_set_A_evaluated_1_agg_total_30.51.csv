@@ -1,0 +1,4 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+1,with_noise_10,prodrift,5,change_point,15,0,651,1.0,0.02304147465437788,0.04504504504504504
+4,with_noise_5,prodrift,5,change_point,58,7,651,0.8923076923076924,0.0890937019969278,0.16201117318435754
+7,without_noise,prodrift,5,change_point,358,2,651,0.9944444444444445,0.5499231950844854,0.7082096933728982

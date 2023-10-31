@@ -1,0 +1,872 @@
+True,folder_name,eval_noise_level,log_name,change_id,calc_change_type,calc_change_index,timestamp
+0,set_A,without_noise,log_100_1692952649.xes,1,sudden,2460,2023-05-01 02:52:46
+1,set_A,without_noise,log_10_1692952190.xes,1,sudden,1214,2021-09-29 05:31:56
+2,set_A,without_noise,log_10_1692952190.xes,2,sudden,3423,2024-08-21 07:55:46
+3,set_A,without_noise,log_10_1692952190.xes,3,sudden,4826,2026-05-30 04:47:25
+4,set_A,without_noise,log_11_1692952195.xes,1,sudden,1345,2021-10-08 15:53:48
+5,set_A,without_noise,log_12_1692952196.xes,1,sudden,1478,2021-12-18 17:16:41
+6,set_A,without_noise,log_12_1692952196.xes,2,sudden,1840,2022-05-24 00:27:29
+7,set_A,without_noise,log_12_1692952196.xes,3,sudden,3474,2024-06-25 22:28:09
+8,set_A,without_noise,log_12_1692952196.xes,4,sudden,3790,2024-11-18 03:16:48
+9,set_A,without_noise,log_12_1692952196.xes,5,sudden,5749,2027-05-17 04:42:59
+10,set_A,without_noise,log_13_1692952198.xes,1,sudden,1982,2022-10-03 23:53:39
+11,set_A,without_noise,log_14_1692952206.xes,1,sudden,1274,2021-10-06 08:28:08
+12,set_A,without_noise,log_14_1692952206.xes,2,sudden,3215,2024-03-01 17:21:08
+13,set_A,without_noise,log_14_1692952206.xes,3,sudden,5099,2026-08-18 12:45:17
+14,set_A,without_noise,log_14_1692952206.xes,4,sudden,6401,2028-04-11 11:19:01
+15,set_A,without_noise,log_14_1692952206.xes,5,sudden,7613,2029-10-19 12:17:24
+16,set_A,without_noise,log_14_1692952206.xes,6,sudden,8947,2031-05-25 01:23:38
+17,set_A,without_noise,log_15_1692952210.xes,1,sudden,1337,2021-09-11 04:35:12
+18,set_A,without_noise,log_15_1692952210.xes,2,sudden,3445,2024-04-28 04:18:17
+19,set_A,without_noise,log_15_1692952210.xes,3,sudden,4816,2026-01-23 23:02:55
+20,set_A,without_noise,log_15_1692952210.xes,4,sudden,6001,2027-07-25 21:24:14
+21,set_A,without_noise,log_16_1692952213.xes,1,sudden,1413,2021-12-01 16:58:51
+22,set_A,without_noise,log_16_1692952213.xes,2,sudden,10640,2033-04-17 07:40:40
+23,set_A,without_noise,log_16_1692952213.xes,3,sudden,11899,2034-12-09 22:48:00
+24,set_A,without_noise,log_16_1692952213.xes,4,sudden,13171,2036-06-24 16:23:46
+25,set_A,without_noise,log_17_1692952221.xes,1,sudden,1488,2021-12-06 04:50:42
+26,set_A,without_noise,log_17_1692952221.xes,2,sudden,3052,2023-11-17 19:36:54
+27,set_A,without_noise,log_17_1692952221.xes,3,sudden,4321,2025-06-26 12:20:45
+28,set_A,without_noise,log_17_1692952221.xes,4,sudden,4864,2026-03-05 20:54:31
+29,set_A,without_noise,log_17_1692952221.xes,5,sudden,6122,2027-09-30 01:10:48
+30,set_A,without_noise,log_18_1692952223.xes,1,sudden,1836,2022-06-10 15:11:51
+31,set_A,without_noise,log_18_1692952223.xes,2,sudden,10280,2033-02-21 05:15:13
+32,set_A,without_noise,log_19_1692952228.xes,1,sudden,3183,2024-06-08 20:01:53
+33,set_A,without_noise,log_1_1692952162.xes,1,sudden,1338,2021-10-20 00:07:38
+34,set_A,without_noise,log_20_1692952238.xes,1,sudden,1648,2022-04-04 03:51:46
+35,set_A,without_noise,log_20_1692952238.xes,2,sudden,5504,2027-01-06 02:32:38
+36,set_A,without_noise,log_20_1692952238.xes,3,sudden,6780,2028-08-13 10:05:54
+37,set_A,without_noise,log_20_1692952238.xes,4,sudden,9429,2032-01-12 01:51:55
+38,set_A,without_noise,log_20_1692952238.xes,5,sudden,10936,2033-11-26 01:32:02
+39,set_A,without_noise,log_21_1692952246.xes,1,sudden,1115,2021-06-27 00:31:14
+40,set_A,without_noise,log_21_1692952246.xes,2,sudden,3138,2023-12-28 01:14:09
+41,set_A,without_noise,log_21_1692952246.xes,3,sudden,5300,2026-09-15 12:14:21
+42,set_A,without_noise,log_22_1692952248.xes,1,sudden,1274,2021-11-06 11:13:09
+43,set_A,without_noise,log_22_1692952248.xes,2,sudden,4587,2026-01-21 07:11:47
+44,set_A,without_noise,log_22_1692952248.xes,3,sudden,7892,2030-01-15 22:43:24
+45,set_A,without_noise,log_22_1692952248.xes,4,sudden,10319,2033-02-12 10:46:39
+46,set_A,without_noise,log_23_1692952259.xes,1,sudden,1616,2022-01-23 23:29:55
+47,set_A,without_noise,log_23_1692952259.xes,2,sudden,3851,2024-12-11 08:00:30
+48,set_A,without_noise,log_23_1692952259.xes,3,sudden,5710,2027-04-04 23:35:14
+49,set_A,without_noise,log_23_1692952259.xes,4,sudden,7493,2029-07-17 13:17:35
+50,set_A,without_noise,log_23_1692952259.xes,5,sudden,8791,2031-02-16 13:10:40
+51,set_A,without_noise,log_23_1692952259.xes,6,sudden,11083,2034-01-09 07:18:10
+52,set_A,without_noise,log_23_1692952259.xes,7,sudden,12798,2036-03-02 10:52:03
+53,set_A,without_noise,log_23_1692952259.xes,8,sudden,13504,2037-01-18 20:51:12
+54,set_A,without_noise,log_24_1692952266.xes,1,sudden,1113,2021-07-06 20:38:47
+55,set_A,without_noise,log_24_1692952266.xes,2,sudden,2346,2022-12-30 03:38:39
+56,set_A,without_noise,log_24_1692952266.xes,3,sudden,4693,2025-11-26 04:37:34
+57,set_A,without_noise,log_25_1692952268.xes,1,sudden,1522,2021-11-01 17:22:30
+58,set_A,without_noise,log_25_1692952268.xes,2,sudden,3786,2024-08-29 11:33:59
+59,set_A,without_noise,log_25_1692952268.xes,3,sudden,4289,2025-04-22 23:50:23
+60,set_A,without_noise,log_25_1692952268.xes,4,sudden,4414,2025-06-19 23:34:11
+61,set_A,without_noise,log_25_1692952268.xes,5,sudden,6602,2028-03-19 09:18:50
+62,set_A,without_noise,log_25_1692952268.xes,6,sudden,7838,2029-10-01 06:31:35
+63,set_A,without_noise,log_25_1692952268.xes,7,sudden,10152,2032-08-31 13:58:18
+64,set_A,without_noise,log_26_1692952272.xes,1,sudden,1850,2022-07-20 04:29:02
+65,set_A,without_noise,log_26_1692952272.xes,2,sudden,4832,2026-04-27 00:05:54
+66,set_A,without_noise,log_26_1692952272.xes,3,sudden,7094,2029-04-08 22:14:14
+67,set_A,without_noise,log_27_1692952285.xes,1,sudden,1587,2022-02-13 17:49:51
+68,set_A,without_noise,log_27_1692952285.xes,2,sudden,3184,2024-04-03 14:24:06
+69,set_A,without_noise,log_27_1692952285.xes,3,sudden,3948,2025-03-12 15:49:00
+70,set_A,without_noise,log_27_1692952285.xes,4,sudden,5049,2026-08-13 00:21:59
+71,set_A,without_noise,log_27_1692952285.xes,5,sudden,6580,2028-07-28 09:23:56
+72,set_A,without_noise,log_28_1692952287.xes,1,sudden,1346,2022-01-22 09:21:44
+73,set_A,without_noise,log_28_1692952287.xes,2,sudden,5420,2027-03-29 11:47:15
+74,set_A,without_noise,log_29_1692952298.xes,1,sudden,1300,2021-10-09 14:29:10
+75,set_A,without_noise,log_29_1692952298.xes,2,sudden,2920,2023-11-26 01:30:24
+76,set_A,without_noise,log_29_1692952298.xes,3,sudden,4535,2025-11-10 18:16:47
+77,set_A,without_noise,log_29_1692952298.xes,4,sudden,6380,2028-03-30 17:12:31
+78,set_A,without_noise,log_29_1692952298.xes,5,sudden,7861,2030-01-19 07:12:01
+79,set_A,without_noise,log_29_1692952298.xes,6,sudden,9161,2031-09-21 01:31:22
+80,set_A,without_noise,log_29_1692952298.xes,7,sudden,10566,2033-06-11 05:24:15
+81,set_A,without_noise,log_29_1692952298.xes,8,sudden,11700,2034-11-04 16:42:19
+82,set_A,without_noise,log_29_1692952298.xes,9,sudden,13397,2037-01-12 16:52:39
+83,set_A,without_noise,log_2_1692952163.xes,1,sudden,2335,2023-05-05 17:39:48
+84,set_A,without_noise,log_30_1692952304.xes,1,sudden,1289,2021-11-08 04:31:36
+85,set_A,without_noise,log_31_1692952304.xes,1,sudden,1627,2022-04-06 04:04:29
+86,set_A,without_noise,log_31_1692952304.xes,2,sudden,3385,2024-07-05 14:47:12
+87,set_A,without_noise,log_31_1692952304.xes,3,sudden,4740,2026-04-04 20:59:44
+88,set_A,without_noise,log_31_1692952304.xes,4,sudden,5896,2027-09-04 09:20:48
+89,set_A,without_noise,log_32_1692952308.xes,1,sudden,1917,2022-07-08 09:04:10
+90,set_A,without_noise,log_32_1692952308.xes,2,sudden,6011,2027-10-29 22:12:49
+91,set_A,without_noise,log_32_1692952308.xes,3,sudden,9145,2031-10-14 00:45:58
+92,set_A,without_noise,log_33_1692952312.xes,1,sudden,1257,2021-11-15 07:40:12
+93,set_A,without_noise,log_34_1692952321.xes,1,sudden,1148,2021-07-04 20:19:29
+94,set_A,without_noise,log_34_1692952321.xes,2,sudden,2195,2022-12-02 16:30:38
+95,set_A,without_noise,log_35_1692952322.xes,1,sudden,8468,2031-02-27 05:31:32
+96,set_A,without_noise,log_36_1692952355.xes,1,sudden,1318,2021-09-25 21:39:56
+97,set_A,without_noise,log_36_1692952355.xes,2,sudden,2500,2023-04-21 22:47:05
+98,set_A,without_noise,log_36_1692952355.xes,3,sudden,3813,2024-12-22 17:19:41
+99,set_A,without_noise,log_36_1692952355.xes,4,sudden,5772,2027-06-05 00:04:38
+100,set_A,without_noise,log_36_1692952355.xes,5,sudden,7465,2029-07-20 00:16:44
+101,set_A,without_noise,log_36_1692952355.xes,6,sudden,7946,2030-02-14 00:41:45
+102,set_A,without_noise,log_36_1692952355.xes,7,sudden,10251,2033-02-03 04:48:40
+103,set_A,without_noise,log_36_1692952355.xes,8,sudden,11733,2034-12-30 21:34:04
+104,set_A,without_noise,log_36_1692952355.xes,9,sudden,12817,2036-06-27 11:00:04
+105,set_A,without_noise,log_36_1692952355.xes,10,sudden,14062,2038-02-21 06:31:54
+106,set_A,without_noise,log_37_1692952363.xes,1,sudden,1633,2022-03-05 00:20:55
+107,set_A,without_noise,log_37_1692952363.xes,2,sudden,2338,2023-01-29 02:52:34
+108,set_A,without_noise,log_38_1692952364.xes,1,sudden,1184,2021-08-21 22:53:08
+109,set_A,without_noise,log_38_1692952364.xes,2,sudden,6515,2028-04-25 20:36:04
+110,set_A,without_noise,log_38_1692952364.xes,3,sudden,8537,2031-01-20 15:37:50
+111,set_A,without_noise,log_39_1692952369.xes,1,sudden,1412,2021-10-28 11:14:47
+112,set_A,without_noise,log_39_1692952369.xes,2,sudden,2918,2023-09-15 12:17:43
+113,set_A,without_noise,log_39_1692952369.xes,3,sudden,3581,2024-08-08 05:29:44
+114,set_A,without_noise,log_39_1692952369.xes,4,sudden,4816,2026-03-14 20:02:04
+115,set_A,without_noise,log_3_1692952167.xes,1,sudden,399,2020-07-24 12:46:15
+116,set_A,without_noise,log_3_1692952167.xes,2,sudden,549,2020-10-06 19:35:49
+117,set_A,without_noise,log_40_1692952371.xes,1,sudden,3371,2024-06-12 17:30:40
+118,set_A,without_noise,log_41_1692952374.xes,1,sudden,1549,2022-01-15 14:02:09
+119,set_A,without_noise,log_41_1692952374.xes,2,sudden,3142,2023-12-28 02:48:07
+120,set_A,without_noise,log_41_1692952374.xes,3,sudden,4598,2025-10-25 16:46:20
+121,set_A,without_noise,log_42_1692952376.xes,1,sudden,1664,2022-03-27 06:54:41
+122,set_A,without_noise,log_42_1692952376.xes,2,sudden,6162,2027-11-12 15:47:56
+123,set_A,without_noise,log_42_1692952376.xes,3,sudden,6817,2028-09-21 06:57:05
+124,set_A,without_noise,log_42_1692952376.xes,4,sudden,7783,2029-12-17 22:21:44
+125,set_A,without_noise,log_42_1692952376.xes,5,sudden,7888,2030-02-10 09:12:20
+126,set_A,without_noise,log_42_1692952376.xes,6,sudden,8852,2031-04-17 15:33:20
+127,set_A,without_noise,log_42_1692952376.xes,7,sudden,9855,2032-07-23 19:06:11
+128,set_A,without_noise,log_42_1692952376.xes,8,sudden,10443,2033-04-24 06:04:30
+129,set_A,without_noise,log_42_1692952376.xes,9,sudden,12037,2035-04-21 14:42:52
+130,set_A,without_noise,log_43_1692952382.xes,1,sudden,1402,2021-11-02 04:11:45
+131,set_A,without_noise,log_43_1692952382.xes,2,sudden,3077,2024-01-10 23:16:00
+132,set_A,without_noise,log_43_1692952382.xes,3,sudden,4408,2025-09-23 11:36:54
+133,set_A,without_noise,log_44_1692952384.xes,1,sudden,5972,2027-07-03 18:45:59
+134,set_A,without_noise,log_44_1692952384.xes,2,sudden,7464,2029-05-30 00:12:29
+135,set_A,without_noise,log_44_1692952384.xes,3,sudden,9937,2032-07-24 09:26:19
+136,set_A,without_noise,log_45_1692952392.xes,1,sudden,1291,2021-10-13 06:43:34
+137,set_A,without_noise,log_45_1692952392.xes,2,sudden,4619,2025-11-25 08:02:14
+138,set_A,without_noise,log_46_1692952395.xes,1,sudden,1400,2021-10-27 08:49:29
+139,set_A,without_noise,log_46_1692952395.xes,2,sudden,2566,2023-04-21 04:53:31
+140,set_A,without_noise,log_46_1692952395.xes,3,sudden,3893,2024-12-23 00:45:04
+141,set_A,without_noise,log_47_1692952397.xes,1,sudden,1610,2022-03-17 07:43:11
+142,set_A,without_noise,log_48_1692952401.xes,1,sudden,1122,2021-06-26 03:11:12
+143,set_A,without_noise,log_48_1692952401.xes,2,sudden,2504,2023-03-11 06:28:43
+144,set_A,without_noise,log_48_1692952401.xes,3,sudden,4589,2025-11-15 20:13:23
+145,set_A,without_noise,log_49_1692952403.xes,1,sudden,1290,2021-08-17 08:59:11
+146,set_A,without_noise,log_49_1692952403.xes,2,sudden,3283,2024-02-15 12:40:20
+147,set_A,without_noise,log_49_1692952403.xes,3,sudden,4896,2026-03-10 16:13:36
+148,set_A,without_noise,log_49_1692952403.xes,4,sudden,6839,2028-08-06 18:52:34
+149,set_A,without_noise,log_49_1692952403.xes,5,sudden,8303,2030-07-14 10:03:25
+150,set_A,without_noise,log_49_1692952403.xes,6,sudden,10069,2032-10-11 07:09:48
+151,set_A,without_noise,log_4_1692952168.xes,1,sudden,1227,2021-10-15 16:43:15
+152,set_A,without_noise,log_50_1692952409.xes,1,sudden,1155,2021-08-01 20:58:02
+153,set_A,without_noise,log_50_1692952409.xes,2,sudden,3053,2024-01-25 05:33:09
+154,set_A,without_noise,log_50_1692952409.xes,3,sudden,4151,2025-06-17 12:50:29
+155,set_A,without_noise,log_50_1692952409.xes,4,sudden,7905,2030-03-01 07:57:09
+156,set_A,without_noise,log_51_1692952412.xes,1,sudden,1323,2021-10-24 13:42:02
+157,set_A,without_noise,log_51_1692952412.xes,2,sudden,2852,2023-11-05 05:55:37
+158,set_A,without_noise,log_51_1692952412.xes,3,sudden,4838,2026-05-05 07:27:58
+159,set_A,without_noise,log_52_1692952415.xes,1,sudden,2164,2022-10-26 08:00:24
+160,set_A,without_noise,log_53_1692952417.xes,1,sudden,1659,2022-03-19 23:31:02
+161,set_A,without_noise,log_54_1692952418.xes,1,sudden,1304,2021-09-12 04:56:41
+162,set_A,without_noise,log_55_1692952420.xes,1,sudden,1518,2022-02-19 13:15:54
+163,set_A,without_noise,log_56_1692952426.xes,1,sudden,1167,2021-07-28 08:00:40
+164,set_A,without_noise,log_56_1692952426.xes,2,sudden,2478,2023-03-25 09:23:18
+165,set_A,without_noise,log_56_1692952426.xes,3,sudden,2545,2023-04-23 15:58:58
+166,set_A,without_noise,log_56_1692952426.xes,4,sudden,2607,2023-05-31 17:48:24
+167,set_A,without_noise,log_56_1692952426.xes,5,sudden,3696,2024-10-26 04:31:03
+168,set_A,without_noise,log_56_1692952426.xes,6,sudden,4641,2025-12-29 05:54:40
+169,set_A,without_noise,log_56_1692952426.xes,7,sudden,5096,2026-07-23 15:37:29
+170,set_A,without_noise,log_56_1692952426.xes,8,sudden,6972,2028-11-26 17:46:17
+171,set_A,without_noise,log_56_1692952426.xes,9,sudden,8188,2030-06-06 21:47:03
+172,set_A,without_noise,log_56_1692952426.xes,10,sudden,9359,2031-11-18 16:26:59
+173,set_A,without_noise,log_56_1692952426.xes,11,sudden,10001,2032-09-07 16:01:56
+174,set_A,without_noise,log_57_1692952430.xes,1,sudden,1474,2022-04-05 18:32:54
+175,set_A,without_noise,log_58_1692952437.xes,1,sudden,1444,2021-11-25 12:05:59
+176,set_A,without_noise,log_59_1692952438.xes,1,sudden,2032,2022-12-14 18:57:36
+177,set_A,without_noise,log_59_1692952438.xes,2,sudden,2724,2023-11-15 07:39:35
+178,set_A,without_noise,log_5_1692952170.xes,1,sudden,1242,2021-09-28 04:38:16
+179,set_A,without_noise,log_60_1692952441.xes,1,sudden,1350,2021-12-24 15:35:26
+180,set_A,without_noise,log_61_1692952452.xes,1,sudden,1525,2022-01-18 00:25:58
+181,set_A,without_noise,log_61_1692952452.xes,2,sudden,2847,2023-09-23 11:43:26
+182,set_A,without_noise,log_61_1692952452.xes,3,sudden,3650,2024-10-20 16:35:15
+183,set_A,without_noise,log_61_1692952452.xes,4,sudden,4835,2026-05-11 16:09:04
+184,set_A,without_noise,log_61_1692952452.xes,5,sudden,6294,2028-03-02 12:46:04
+185,set_A,without_noise,log_61_1692952452.xes,6,sudden,7767,2030-02-26 19:59:52
+186,set_A,without_noise,log_61_1692952452.xes,7,sudden,9260,2032-01-14 06:52:54
+187,set_A,without_noise,log_61_1692952452.xes,8,sudden,11410,2034-09-28 14:55:08
+188,set_A,without_noise,log_61_1692952452.xes,9,sudden,13260,2037-01-27 08:24:45
+189,set_A,without_noise,log_61_1692952452.xes,10,sudden,15456,2039-10-15 10:40:05
+190,set_A,without_noise,log_62_1692952457.xes,1,sudden,1341,2021-11-12 08:50:43
+191,set_A,without_noise,log_62_1692952457.xes,2,sudden,3306,2024-05-23 20:40:44
+192,set_A,without_noise,log_62_1692952457.xes,3,sudden,5624,2027-05-14 12:11:40
+193,set_A,without_noise,log_62_1692952457.xes,4,sudden,7619,2029-10-27 09:53:12
+194,set_A,without_noise,log_63_1692952460.xes,1,sudden,1237,2021-09-03 18:05:33
+195,set_A,without_noise,log_63_1692952460.xes,2,sudden,2998,2023-12-01 00:55:34
+196,set_A,without_noise,log_63_1692952460.xes,3,sudden,4465,2025-09-15 20:18:03
+197,set_A,without_noise,log_64_1692952462.xes,1,sudden,1223,2021-08-31 03:01:40
+198,set_A,without_noise,log_64_1692952462.xes,2,sudden,2400,2023-03-21 20:34:05
+199,set_A,without_noise,log_64_1692952462.xes,3,sudden,3631,2024-10-09 00:57:32
+200,set_A,without_noise,log_65_1692952464.xes,1,sudden,1347,2021-09-18 15:04:19
+201,set_A,without_noise,log_65_1692952464.xes,2,sudden,2737,2023-07-04 02:02:34
+202,set_A,without_noise,log_65_1692952464.xes,3,sudden,4484,2025-08-25 04:57:48
+203,set_A,without_noise,log_66_1692952466.xes,1,sudden,2338,2023-03-27 00:46:48
+204,set_A,without_noise,log_66_1692952466.xes,2,sudden,5543,2027-04-05 09:23:31
+205,set_A,without_noise,log_66_1692952466.xes,3,sudden,8756,2031-04-29 22:04:48
+206,set_A,without_noise,log_66_1692952466.xes,4,sudden,11568,2034-10-05 20:39:25
+207,set_A,without_noise,log_67_1692952494.xes,1,sudden,1580,2022-03-05 02:41:25
+208,set_A,without_noise,log_67_1692952494.xes,2,sudden,4124,2025-05-18 07:55:54
+209,set_A,without_noise,log_67_1692952494.xes,3,sudden,5427,2027-01-08 16:19:20
+210,set_A,without_noise,log_67_1692952494.xes,4,sudden,7465,2029-08-06 21:34:03
+211,set_A,without_noise,log_67_1692952494.xes,5,sudden,9124,2031-09-02 18:27:34
+212,set_A,without_noise,log_68_1692952500.xes,1,sudden,1293,2021-09-05 17:45:23
+213,set_A,without_noise,log_68_1692952500.xes,2,sudden,2780,2023-07-29 19:31:08
+214,set_A,without_noise,log_68_1692952500.xes,3,sudden,4175,2025-04-13 17:17:09
+215,set_A,without_noise,log_68_1692952500.xes,4,sudden,5951,2027-07-16 21:06:37
+216,set_A,without_noise,log_69_1692952502.xes,1,sudden,1762,2022-05-07 12:33:10
+217,set_A,without_noise,log_69_1692952502.xes,2,sudden,3559,2024-09-07 20:30:30
+218,set_A,without_noise,log_69_1692952502.xes,3,sudden,4612,2026-02-11 12:36:36
+219,set_A,without_noise,log_69_1692952502.xes,4,sudden,5763,2027-07-10 19:25:46
+220,set_A,without_noise,log_69_1692952502.xes,5,sudden,7767,2030-01-05 20:13:47
+221,set_A,without_noise,log_69_1692952502.xes,6,sudden,9446,2032-02-09 09:07:02
+222,set_A,without_noise,log_6_1692952173.xes,1,sudden,1335,2021-10-27 02:00:51
+223,set_A,without_noise,log_6_1692952173.xes,2,sudden,3318,2024-04-21 15:48:46
+224,set_A,without_noise,log_6_1692952173.xes,3,sudden,4364,2025-09-19 09:57:48
+225,set_A,without_noise,log_6_1692952173.xes,4,sudden,6133,2027-11-26 18:55:21
+226,set_A,without_noise,log_6_1692952173.xes,5,sudden,7298,2029-05-09 10:40:12
+227,set_A,without_noise,log_6_1692952173.xes,6,sudden,9342,2032-01-19 12:31:16
+228,set_A,without_noise,log_70_1692952508.xes,1,sudden,1578,2022-01-31 16:04:33
+229,set_A,without_noise,log_70_1692952508.xes,2,sudden,3926,2025-01-11 01:55:13
+230,set_A,without_noise,log_70_1692952508.xes,3,sudden,5410,2026-11-29 22:36:31
+231,set_A,without_noise,log_71_1692952512.xes,1,sudden,1406,2021-11-07 18:37:06
+232,set_A,without_noise,log_71_1692952512.xes,2,sudden,2485,2023-04-16 19:15:28
+233,set_A,without_noise,log_71_1692952512.xes,3,sudden,3866,2024-12-24 01:48:00
+234,set_A,without_noise,log_71_1692952512.xes,4,sudden,5957,2027-08-02 18:54:32
+235,set_A,without_noise,log_72_1692952515.xes,1,sudden,1560,2022-02-02 04:07:26
+236,set_A,without_noise,log_72_1692952515.xes,2,sudden,3289,2024-04-28 14:56:21
+237,set_A,without_noise,log_72_1692952515.xes,3,sudden,4324,2025-08-29 16:29:57
+238,set_A,without_noise,log_72_1692952515.xes,4,sudden,7664,2029-12-09 13:52:27
+239,set_A,without_noise,log_72_1692952515.xes,5,sudden,10270,2033-02-26 14:59:39
+240,set_A,without_noise,log_73_1692952519.xes,1,sudden,6037,2027-08-24 22:24:55
+241,set_A,without_noise,log_74_1692952521.xes,1,sudden,1369,2021-11-16 03:35:12
+242,set_A,without_noise,log_75_1692952522.xes,1,sudden,1834,2022-06-16 06:38:59
+243,set_A,without_noise,log_76_1692952523.xes,1,sudden,1985,2022-08-20 19:25:36
+244,set_A,without_noise,log_77_1692952527.xes,1,sudden,1426,2022-06-04 06:03:29
+245,set_A,without_noise,log_78_1692952551.xes,1,sudden,1686,2022-03-14 20:48:02
+246,set_A,without_noise,log_79_1692952552.xes,1,sudden,1346,2021-09-25 10:49:14
+247,set_A,without_noise,log_79_1692952552.xes,2,sudden,2679,2023-05-20 19:41:38
+248,set_A,without_noise,log_79_1692952552.xes,3,sudden,3930,2024-12-09 18:01:25
+249,set_A,without_noise,log_7_1692952178.xes,1,sudden,1385,2021-11-12 23:13:54
+250,set_A,without_noise,log_7_1692952178.xes,2,sudden,3723,2024-10-17 13:21:32
+251,set_A,without_noise,log_7_1692952178.xes,3,sudden,5681,2027-05-03 17:51:47
+252,set_A,without_noise,log_7_1692952178.xes,4,sudden,6957,2028-11-17 20:06:07
+253,set_A,without_noise,log_80_1692952554.xes,1,sudden,1014,2021-05-25 11:11:06
+254,set_A,without_noise,log_80_1692952554.xes,2,sudden,2169,2022-11-15 05:24:34
+255,set_A,without_noise,log_80_1692952554.xes,3,sudden,3976,2025-03-10 03:36:59
+256,set_A,without_noise,log_81_1692952556.xes,1,sudden,3456,2024-07-22 18:39:36
+257,set_A,without_noise,log_82_1692952560.xes,1,sudden,1569,2022-02-14 23:32:11
+258,set_A,without_noise,log_82_1692952560.xes,2,sudden,3703,2024-11-11 15:50:54
+259,set_A,without_noise,log_82_1692952560.xes,3,sudden,4114,2025-05-15 22:50:52
+260,set_A,without_noise,log_82_1692952560.xes,4,sudden,5596,2027-04-06 08:04:15
+261,set_A,without_noise,log_83_1692952563.xes,1,sudden,1122,2021-11-01 01:03:56
+262,set_A,without_noise,log_83_1692952563.xes,2,sudden,3498,2024-10-02 03:27:57
+263,set_A,without_noise,log_83_1692952563.xes,3,sudden,4800,2026-05-15 09:27:06
+264,set_A,without_noise,log_84_1692952573.xes,1,sudden,1268,2021-11-09 02:09:06
+265,set_A,without_noise,log_84_1692952573.xes,2,sudden,3326,2024-05-16 08:58:36
+266,set_A,without_noise,log_85_1692952576.xes,1,sudden,1464,2021-12-02 06:22:52
+267,set_A,without_noise,log_85_1692952576.xes,2,sudden,3379,2024-04-17 16:14:29
+268,set_A,without_noise,log_85_1692952576.xes,3,sudden,4475,2025-09-13 19:47:14
+269,set_A,without_noise,log_85_1692952576.xes,4,sudden,6132,2027-11-20 22:28:48
+270,set_A,without_noise,log_85_1692952576.xes,5,sudden,8299,2030-08-25 08:29:24
+271,set_A,without_noise,log_86_1692952579.xes,1,sudden,4976,2026-08-15 23:27:44
+272,set_A,without_noise,log_87_1692952585.xes,1,sudden,1346,2021-10-11 12:31:37
+273,set_A,without_noise,log_87_1692952585.xes,2,sudden,2862,2023-09-05 00:13:03
+274,set_A,without_noise,log_87_1692952585.xes,3,sudden,4770,2026-01-23 12:55:39
+275,set_A,without_noise,log_87_1692952585.xes,4,sudden,6762,2028-09-11 12:33:31
+276,set_A,without_noise,log_88_1692952587.xes,1,sudden,1437,2021-10-13 02:20:06
+277,set_A,without_noise,log_88_1692952587.xes,2,sudden,3198,2024-02-04 01:30:54
+278,set_A,without_noise,log_89_1692952588.xes,1,sudden,1370,2021-12-12 16:33:08
+279,set_A,without_noise,log_89_1692952588.xes,2,sudden,3352,2024-06-15 18:12:56
+280,set_A,without_noise,log_89_1692952588.xes,3,sudden,4768,2026-04-29 20:58:21
+281,set_A,without_noise,log_89_1692952588.xes,4,sudden,8732,2031-04-23 14:18:07
+282,set_A,without_noise,log_89_1692952588.xes,5,sudden,10643,2033-10-15 00:06:25
+283,set_A,without_noise,log_89_1692952588.xes,6,sudden,12470,2036-02-27 03:26:31
+284,set_A,without_noise,log_8_1692952184.xes,1,sudden,1661,2022-05-14 11:39:37
+285,set_A,without_noise,log_90_1692952603.xes,1,sudden,1056,2021-06-28 01:13:15
+286,set_A,without_noise,log_90_1692952603.xes,2,sudden,2815,2023-08-19 17:05:15
+287,set_A,without_noise,log_90_1692952603.xes,3,sudden,4208,2025-04-11 19:24:13
+288,set_A,without_noise,log_90_1692952603.xes,4,sudden,5940,2027-07-04 21:26:10
+289,set_A,without_noise,log_90_1692952603.xes,5,sudden,8005,2030-03-22 08:18:23
+290,set_A,without_noise,log_91_1692952607.xes,1,sudden,1526,2022-01-12 17:21:09
+291,set_A,without_noise,log_91_1692952607.xes,2,sudden,3361,2024-05-08 18:35:39
+292,set_A,without_noise,log_91_1692952607.xes,3,sudden,5230,2026-08-13 15:26:20
+293,set_A,without_noise,log_92_1692952610.xes,1,sudden,1536,2022-01-03 17:58:42
+294,set_A,without_noise,log_92_1692952610.xes,2,sudden,3195,2024-02-10 22:49:16
+295,set_A,without_noise,log_92_1692952610.xes,3,sudden,4959,2026-04-20 06:29:17
+296,set_A,without_noise,log_92_1692952610.xes,4,sudden,6636,2028-06-17 03:12:50
+297,set_A,without_noise,log_92_1692952610.xes,5,sudden,8670,2031-01-17 15:17:57
+298,set_A,without_noise,log_93_1692952613.xes,1,sudden,1033,2021-05-05 20:57:34
+299,set_A,without_noise,log_93_1692952613.xes,2,sudden,2705,2023-06-09 05:51:28
+300,set_A,without_noise,log_93_1692952613.xes,3,sudden,5303,2026-08-17 14:56:46
+301,set_A,without_noise,log_93_1692952613.xes,4,sudden,6484,2028-02-01 11:25:20
+302,set_A,without_noise,log_94_1692952615.xes,1,sudden,1475,2022-01-07 19:00:38
+303,set_A,without_noise,log_94_1692952615.xes,2,sudden,2719,2023-08-02 02:34:08
+304,set_A,without_noise,log_95_1692952617.xes,1,sudden,4466,2025-10-10 06:10:07
+305,set_A,without_noise,log_95_1692952617.xes,2,sudden,5646,2027-04-13 22:09:59
+306,set_A,without_noise,log_95_1692952617.xes,3,sudden,6847,2028-11-07 05:05:57
+307,set_A,without_noise,log_96_1692952629.xes,1,sudden,1129,2021-05-28 05:36:54
+308,set_A,without_noise,log_96_1692952629.xes,2,sudden,2325,2022-11-29 15:54:26
+309,set_A,without_noise,log_96_1692952629.xes,3,sudden,4194,2025-04-20 23:29:38
+310,set_A,without_noise,log_96_1692952629.xes,4,sudden,6063,2027-09-26 03:00:52
+311,set_A,without_noise,log_97_1692952631.xes,1,sudden,1329,2021-11-11 10:46:47
+312,set_A,without_noise,log_97_1692952631.xes,2,sudden,3755,2024-11-16 09:30:25
+313,set_A,without_noise,log_97_1692952631.xes,3,sudden,5390,2026-12-29 05:18:01
+314,set_A,without_noise,log_97_1692952631.xes,4,sudden,6541,2028-07-25 21:07:08
+315,set_A,without_noise,log_98_1692952636.xes,1,sudden,1302,2021-09-22 11:02:40
+316,set_A,without_noise,log_98_1692952636.xes,2,sudden,3561,2024-07-14 15:19:57
+317,set_A,without_noise,log_98_1692952636.xes,3,sudden,4744,2026-01-28 10:16:28
+318,set_A,without_noise,log_98_1692952636.xes,4,sudden,6503,2028-04-22 16:29:04
+319,set_A,without_noise,log_99_1692952644.xes,1,sudden,1089,2021-06-26 10:54:39
+320,set_A,without_noise,log_99_1692952644.xes,2,sudden,2208,2022-12-17 05:40:51
+321,set_A,without_noise,log_99_1692952644.xes,3,sudden,4146,2025-06-16 20:54:18
+322,set_A,without_noise,log_99_1692952644.xes,4,sudden,6412,2028-04-21 08:23:22
+323,set_A,without_noise,log_9_1692952188.xes,1,sudden,1198,2021-07-30 11:24:43
+324,set_A,with_noise_10,log_100_1692952649.xes,na,na,na,na
+325,set_A,with_noise_10,log_10_1692952190.xes,na,na,na,na
+326,set_A,with_noise_10,log_11_1692952195.xes,na,na,na,na
+327,set_A,with_noise_10,log_12_1692952196.xes,na,na,na,na
+328,set_A,with_noise_10,log_13_1692952198.xes,na,na,na,na
+329,set_A,with_noise_10,log_14_1692952206.xes,na,na,na,na
+330,set_A,with_noise_10,log_15_1692952210.xes,na,na,na,na
+331,set_A,with_noise_10,log_16_1692952213.xes,na,na,na,na
+332,set_A,with_noise_10,log_17_1692952221.xes,na,na,na,na
+333,set_A,with_noise_10,log_18_1692952223.xes,na,na,na,na
+334,set_A,with_noise_10,log_19_1692952228.xes,na,na,na,na
+335,set_A,with_noise_10,log_1_1692952162.xes,na,na,na,na
+336,set_A,with_noise_10,log_20_1692952238.xes,na,na,na,na
+337,set_A,with_noise_10,log_21_1692952246.xes,na,na,na,na
+338,set_A,with_noise_10,log_22_1692952248.xes,na,na,na,na
+339,set_A,with_noise_10,log_23_1692952259.xes,na,na,na,na
+340,set_A,with_noise_10,log_24_1692952266.xes,na,na,na,na
+341,set_A,with_noise_10,log_25_1692952268.xes,na,na,na,na
+342,set_A,with_noise_10,log_26_1692952272.xes,na,na,na,na
+343,set_A,with_noise_10,log_27_1692952285.xes,na,na,na,na
+344,set_A,with_noise_10,log_28_1692952287.xes,na,na,na,na
+345,set_A,with_noise_10,log_29_1692952298.xes,na,na,na,na
+346,set_A,with_noise_10,log_2_1692952163.xes,na,na,na,na
+347,set_A,with_noise_10,log_30_1692952304.xes,na,na,na,na
+348,set_A,with_noise_10,log_31_1692952304.xes,na,na,na,na
+349,set_A,with_noise_10,log_32_1692952308.xes,na,na,na,na
+350,set_A,with_noise_10,log_33_1692952312.xes,na,na,na,na
+351,set_A,with_noise_10,log_34_1692952321.xes,na,na,na,na
+352,set_A,with_noise_10,log_35_1692952322.xes,na,na,na,na
+353,set_A,with_noise_10,log_36_1692952355.xes,na,na,na,na
+354,set_A,with_noise_10,log_37_1692952363.xes,na,na,na,na
+355,set_A,with_noise_10,log_38_1692952364.xes,na,na,na,na
+356,set_A,with_noise_10,log_39_1692952369.xes,na,na,na,na
+357,set_A,with_noise_10,log_3_1692952167.xes,na,na,na,na
+358,set_A,with_noise_10,log_40_1692952371.xes,na,na,na,na
+359,set_A,with_noise_10,log_41_1692952374.xes,na,na,na,na
+360,set_A,with_noise_10,log_42_1692952376.xes,na,na,na,na
+361,set_A,with_noise_10,log_43_1692952382.xes,na,na,na,na
+362,set_A,with_noise_10,log_44_1692952384.xes,na,na,na,na
+363,set_A,with_noise_10,log_45_1692952392.xes,na,na,na,na
+364,set_A,with_noise_10,log_46_1692952395.xes,na,na,na,na
+365,set_A,with_noise_10,log_47_1692952397.xes,na,na,na,na
+366,set_A,with_noise_10,log_48_1692952401.xes,na,na,na,na
+367,set_A,with_noise_10,log_49_1692952403.xes,na,na,na,na
+368,set_A,with_noise_10,log_4_1692952168.xes,na,na,na,na
+369,set_A,with_noise_10,log_50_1692952409.xes,na,na,na,na
+370,set_A,with_noise_10,log_51_1692952412.xes,na,na,na,na
+371,set_A,with_noise_10,log_52_1692952415.xes,na,na,na,na
+372,set_A,with_noise_10,log_53_1692952417.xes,na,na,na,na
+373,set_A,with_noise_10,log_54_1692952418.xes,na,na,na,na
+374,set_A,with_noise_10,log_55_1692952420.xes,na,na,na,na
+375,set_A,with_noise_10,log_56_1692952426.xes,na,na,na,na
+376,set_A,with_noise_10,log_57_1692952430.xes,na,na,na,na
+377,set_A,with_noise_10,log_58_1692952437.xes,na,na,na,na
+378,set_A,with_noise_10,log_59_1692952438.xes,na,na,na,na
+379,set_A,with_noise_10,log_5_1692952170.xes,na,na,na,na
+380,set_A,with_noise_10,log_60_1692952441.xes,na,na,na,na
+381,set_A,with_noise_10,log_61_1692952452.xes,na,na,na,na
+382,set_A,with_noise_10,log_62_1692952457.xes,na,na,na,na
+383,set_A,with_noise_10,log_63_1692952460.xes,na,na,na,na
+384,set_A,with_noise_10,log_64_1692952462.xes,na,na,na,na
+385,set_A,with_noise_10,log_65_1692952464.xes,na,na,na,na
+386,set_A,with_noise_10,log_66_1692952466.xes,na,na,na,na
+387,set_A,with_noise_10,log_67_1692952494.xes,na,na,na,na
+388,set_A,with_noise_10,log_68_1692952500.xes,na,na,na,na
+389,set_A,with_noise_10,log_69_1692952502.xes,na,na,na,na
+390,set_A,with_noise_10,log_6_1692952173.xes,na,na,na,na
+391,set_A,with_noise_10,log_70_1692952508.xes,na,na,na,na
+392,set_A,with_noise_10,log_71_1692952512.xes,na,na,na,na
+393,set_A,with_noise_10,log_72_1692952515.xes,na,na,na,na
+394,set_A,with_noise_10,log_73_1692952519.xes,na,na,na,na
+395,set_A,with_noise_10,log_74_1692952521.xes,na,na,na,na
+396,set_A,with_noise_10,log_75_1692952522.xes,na,na,na,na
+397,set_A,with_noise_10,log_76_1692952523.xes,na,na,na,na
+398,set_A,with_noise_10,log_77_1692952527.xes,na,na,na,na
+399,set_A,with_noise_10,log_78_1692952551.xes,na,na,na,na
+400,set_A,with_noise_10,log_79_1692952552.xes,na,na,na,na
+401,set_A,with_noise_10,log_7_1692952178.xes,na,na,na,na
+402,set_A,with_noise_10,log_80_1692952554.xes,na,na,na,na
+403,set_A,with_noise_10,log_81_1692952556.xes,na,na,na,na
+404,set_A,with_noise_10,log_82_1692952560.xes,na,na,na,na
+405,set_A,with_noise_10,log_83_1692952563.xes,na,na,na,na
+406,set_A,with_noise_10,log_84_1692952573.xes,na,na,na,na
+407,set_A,with_noise_10,log_85_1692952576.xes,na,na,na,na
+408,set_A,with_noise_10,log_86_1692952579.xes,na,na,na,na
+409,set_A,with_noise_10,log_87_1692952585.xes,na,na,na,na
+410,set_A,with_noise_10,log_88_1692952587.xes,na,na,na,na
+411,set_A,with_noise_10,log_89_1692952588.xes,na,na,na,na
+412,set_A,with_noise_10,log_8_1692952184.xes,na,na,na,na
+413,set_A,with_noise_10,log_90_1692952603.xes,na,na,na,na
+414,set_A,with_noise_10,log_91_1692952607.xes,na,na,na,na
+415,set_A,with_noise_10,log_92_1692952610.xes,na,na,na,na
+416,set_A,with_noise_10,log_93_1692952613.xes,na,na,na,na
+417,set_A,with_noise_10,log_94_1692952615.xes,na,na,na,na
+418,set_A,with_noise_10,log_95_1692952617.xes,na,na,na,na
+419,set_A,with_noise_10,log_96_1692952629.xes,na,na,na,na
+420,set_A,with_noise_10,log_97_1692952631.xes,na,na,na,na
+421,set_A,with_noise_10,log_98_1692952636.xes,na,na,na,na
+422,set_A,with_noise_10,log_99_1692952644.xes,na,na,na,na
+423,set_A,with_noise_10,log_9_1692952188.xes,na,na,na,na
+424,set_A,with_noise_5,log_100_1692952649.xes,na,na,na,na
+425,set_A,with_noise_5,log_10_1692952190.xes,na,na,na,na
+426,set_A,with_noise_5,log_11_1692952195.xes,na,na,na,na
+427,set_A,with_noise_5,log_12_1692952196.xes,na,na,na,na
+428,set_A,with_noise_5,log_13_1692952198.xes,na,na,na,na
+429,set_A,with_noise_5,log_14_1692952206.xes,na,na,na,na
+430,set_A,with_noise_5,log_15_1692952210.xes,na,na,na,na
+431,set_A,with_noise_5,log_16_1692952213.xes,na,na,na,na
+432,set_A,with_noise_5,log_17_1692952221.xes,na,na,na,na
+433,set_A,with_noise_5,log_18_1692952223.xes,na,na,na,na
+434,set_A,with_noise_5,log_19_1692952228.xes,na,na,na,na
+435,set_A,with_noise_5,log_1_1692952162.xes,na,na,na,na
+436,set_A,with_noise_5,log_20_1692952238.xes,na,na,na,na
+437,set_A,with_noise_5,log_21_1692952246.xes,na,na,na,na
+438,set_A,with_noise_5,log_22_1692952248.xes,na,na,na,na
+439,set_A,with_noise_5,log_23_1692952259.xes,na,na,na,na
+440,set_A,with_noise_5,log_24_1692952266.xes,na,na,na,na
+441,set_A,with_noise_5,log_25_1692952268.xes,na,na,na,na
+442,set_A,with_noise_5,log_26_1692952272.xes,na,na,na,na
+443,set_A,with_noise_5,log_27_1692952285.xes,na,na,na,na
+444,set_A,with_noise_5,log_28_1692952287.xes,na,na,na,na
+445,set_A,with_noise_5,log_29_1692952298.xes,na,na,na,na
+446,set_A,with_noise_5,log_2_1692952163.xes,na,na,na,na
+447,set_A,with_noise_5,log_30_1692952304.xes,na,na,na,na
+448,set_A,with_noise_5,log_31_1692952304.xes,na,na,na,na
+449,set_A,with_noise_5,log_32_1692952308.xes,na,na,na,na
+450,set_A,with_noise_5,log_33_1692952312.xes,na,na,na,na
+451,set_A,with_noise_5,log_34_1692952321.xes,na,na,na,na
+452,set_A,with_noise_5,log_35_1692952322.xes,na,na,na,na
+453,set_A,with_noise_5,log_36_1692952355.xes,na,na,na,na
+454,set_A,with_noise_5,log_37_1692952363.xes,na,na,na,na
+455,set_A,with_noise_5,log_38_1692952364.xes,na,na,na,na
+456,set_A,with_noise_5,log_39_1692952369.xes,na,na,na,na
+457,set_A,with_noise_5,log_3_1692952167.xes,na,na,na,na
+458,set_A,with_noise_5,log_40_1692952371.xes,na,na,na,na
+459,set_A,with_noise_5,log_41_1692952374.xes,na,na,na,na
+460,set_A,with_noise_5,log_42_1692952376.xes,na,na,na,na
+461,set_A,with_noise_5,log_43_1692952382.xes,na,na,na,na
+462,set_A,with_noise_5,log_44_1692952384.xes,na,na,na,na
+463,set_A,with_noise_5,log_45_1692952392.xes,na,na,na,na
+464,set_A,with_noise_5,log_46_1692952395.xes,na,na,na,na
+465,set_A,with_noise_5,log_47_1692952397.xes,na,na,na,na
+466,set_A,with_noise_5,log_48_1692952401.xes,na,na,na,na
+467,set_A,with_noise_5,log_49_1692952403.xes,na,na,na,na
+468,set_A,with_noise_5,log_4_1692952168.xes,na,na,na,na
+469,set_A,with_noise_5,log_50_1692952409.xes,na,na,na,na
+470,set_A,with_noise_5,log_51_1692952412.xes,na,na,na,na
+471,set_A,with_noise_5,log_52_1692952415.xes,na,na,na,na
+472,set_A,with_noise_5,log_53_1692952417.xes,na,na,na,na
+473,set_A,with_noise_5,log_54_1692952418.xes,na,na,na,na
+474,set_A,with_noise_5,log_55_1692952420.xes,na,na,na,na
+475,set_A,with_noise_5,log_56_1692952426.xes,na,na,na,na
+476,set_A,with_noise_5,log_57_1692952430.xes,na,na,na,na
+477,set_A,with_noise_5,log_58_1692952437.xes,na,na,na,na
+478,set_A,with_noise_5,log_59_1692952438.xes,na,na,na,na
+479,set_A,with_noise_5,log_5_1692952170.xes,na,na,na,na
+480,set_A,with_noise_5,log_60_1692952441.xes,na,na,na,na
+481,set_A,with_noise_5,log_61_1692952452.xes,na,na,na,na
+482,set_A,with_noise_5,log_62_1692952457.xes,na,na,na,na
+483,set_A,with_noise_5,log_63_1692952460.xes,na,na,na,na
+484,set_A,with_noise_5,log_64_1692952462.xes,na,na,na,na
+485,set_A,with_noise_5,log_65_1692952464.xes,na,na,na,na
+486,set_A,with_noise_5,log_66_1692952466.xes,na,na,na,na
+487,set_A,with_noise_5,log_67_1692952494.xes,na,na,na,na
+488,set_A,with_noise_5,log_68_1692952500.xes,na,na,na,na
+489,set_A,with_noise_5,log_69_1692952502.xes,na,na,na,na
+490,set_A,with_noise_5,log_6_1692952173.xes,na,na,na,na
+491,set_A,with_noise_5,log_70_1692952508.xes,na,na,na,na
+492,set_A,with_noise_5,log_71_1692952512.xes,na,na,na,na
+493,set_A,with_noise_5,log_72_1692952515.xes,na,na,na,na
+494,set_A,with_noise_5,log_73_1692952519.xes,na,na,na,na
+495,set_A,with_noise_5,log_74_1692952521.xes,na,na,na,na
+496,set_A,with_noise_5,log_75_1692952522.xes,na,na,na,na
+497,set_A,with_noise_5,log_76_1692952523.xes,na,na,na,na
+498,set_A,with_noise_5,log_77_1692952527.xes,na,na,na,na
+499,set_A,with_noise_5,log_78_1692952551.xes,na,na,na,na
+500,set_A,with_noise_5,log_79_1692952552.xes,na,na,na,na
+501,set_A,with_noise_5,log_7_1692952178.xes,na,na,na,na
+502,set_A,with_noise_5,log_80_1692952554.xes,na,na,na,na
+503,set_A,with_noise_5,log_81_1692952556.xes,na,na,na,na
+504,set_A,with_noise_5,log_82_1692952560.xes,na,na,na,na
+505,set_A,with_noise_5,log_83_1692952563.xes,na,na,na,na
+506,set_A,with_noise_5,log_84_1692952573.xes,na,na,na,na
+507,set_A,with_noise_5,log_85_1692952576.xes,na,na,na,na
+508,set_A,with_noise_5,log_86_1692952579.xes,na,na,na,na
+509,set_A,with_noise_5,log_87_1692952585.xes,na,na,na,na
+510,set_A,with_noise_5,log_88_1692952587.xes,na,na,na,na
+511,set_A,with_noise_5,log_89_1692952588.xes,na,na,na,na
+512,set_A,with_noise_5,log_8_1692952184.xes,na,na,na,na
+513,set_A,with_noise_5,log_90_1692952603.xes,na,na,na,na
+514,set_A,with_noise_5,log_91_1692952607.xes,na,na,na,na
+515,set_A,with_noise_5,log_92_1692952610.xes,na,na,na,na
+516,set_A,with_noise_5,log_93_1692952613.xes,na,na,na,na
+517,set_A,with_noise_5,log_94_1692952615.xes,na,na,na,na
+518,set_A,with_noise_5,log_95_1692952617.xes,na,na,na,na
+519,set_A,with_noise_5,log_96_1692952629.xes,na,na,na,na
+520,set_A,with_noise_5,log_97_1692952631.xes,na,na,na,na
+521,set_A,with_noise_5,log_98_1692952636.xes,na,na,na,na
+522,set_A,with_noise_5,log_99_1692952644.xes,na,na,na,na
+523,set_A,with_noise_5,log_9_1692952188.xes,na,na,na,na
+524,set_A,without_noise,log_100_1692952649.xes,1,sudden,2460,2023-05-01 02:52:46
+525,set_A,without_noise,log_10_1692952190.xes,na,na,na,na
+526,set_A,without_noise,log_11_1692952195.xes,1,sudden,1345,2021-10-08 15:53:48
+527,set_A,without_noise,log_12_1692952196.xes,2,sudden,3474,2024-06-25 22:28:09
+528,set_A,without_noise,log_12_1692952196.xes,3,sudden,3790,2024-11-18 03:16:48
+529,set_A,without_noise,log_12_1692952196.xes,4,sudden,5749,2027-05-17 04:42:59
+530,set_A,without_noise,log_13_1692952198.xes,1,sudden,1982,2022-10-03 23:53:39
+531,set_A,without_noise,log_14_1692952206.xes,na,na,na,na
+532,set_A,without_noise,log_15_1692952210.xes,na,na,na,na
+533,set_A,without_noise,log_16_1692952213.xes,na,na,na,na
+534,set_A,without_noise,log_17_1692952221.xes,1,sudden,1488,2021-12-06 04:50:42
+535,set_A,without_noise,log_17_1692952221.xes,2,sudden,3052,2023-11-17 19:36:54
+536,set_A,without_noise,log_17_1692952221.xes,3,sudden,4321,2025-06-26 12:20:45
+537,set_A,without_noise,log_17_1692952221.xes,4,sudden,4864,2026-03-05 20:54:31
+538,set_A,without_noise,log_17_1692952221.xes,5,sudden,6122,2027-09-30 01:10:48
+539,set_A,without_noise,log_18_1692952223.xes,na,na,na,na
+540,set_A,without_noise,log_19_1692952228.xes,1,sudden,3183,2024-06-08 20:01:53
+541,set_A,without_noise,log_1_1692952162.xes,1,sudden,1338,2021-10-20 00:07:38
+542,set_A,without_noise,log_20_1692952238.xes,na,na,na,na
+543,set_A,without_noise,log_21_1692952246.xes,na,na,na,na
+544,set_A,without_noise,log_22_1692952248.xes,na,na,na,na
+545,set_A,without_noise,log_23_1692952259.xes,na,na,na,na
+546,set_A,without_noise,log_24_1692952266.xes,na,na,na,na
+547,set_A,without_noise,log_25_1692952268.xes,na,na,na,na
+548,set_A,without_noise,log_26_1692952272.xes,na,na,na,na
+549,set_A,without_noise,log_27_1692952285.xes,na,na,na,na
+550,set_A,without_noise,log_28_1692952287.xes,na,na,na,na
+551,set_A,without_noise,log_29_1692952298.xes,na,na,na,na
+552,set_A,without_noise,log_2_1692952163.xes,1,sudden,2335,2023-05-05 17:39:48
+553,set_A,without_noise,log_30_1692952304.xes,1,sudden,1289,2021-11-08 04:31:36
+554,set_A,without_noise,log_31_1692952304.xes,2,sudden,4740,2026-04-04 20:59:44
+555,set_A,without_noise,log_31_1692952304.xes,3,sudden,5896,2027-09-04 09:20:48
+556,set_A,without_noise,log_32_1692952308.xes,na,na,na,na
+557,set_A,without_noise,log_33_1692952312.xes,1,sudden,1257,2021-11-15 07:40:12
+558,set_A,without_noise,log_34_1692952321.xes,na,na,na,na
+559,set_A,without_noise,log_35_1692952322.xes,1,sudden,8468,2031-02-27 05:31:32
+560,set_A,without_noise,log_36_1692952355.xes,na,na,na,na
+561,set_A,without_noise,log_37_1692952363.xes,na,na,na,na
+562,set_A,without_noise,log_38_1692952364.xes,na,na,na,na
+563,set_A,without_noise,log_39_1692952369.xes,na,na,na,na
+564,set_A,without_noise,log_3_1692952167.xes,na,na,na,na
+565,set_A,without_noise,log_40_1692952371.xes,1,sudden,3371,2024-06-12 17:30:40
+566,set_A,without_noise,log_41_1692952374.xes,na,na,na,na
+567,set_A,without_noise,log_42_1692952376.xes,na,na,na,na
+568,set_A,without_noise,log_43_1692952382.xes,1,sudden,1402,2021-11-02 04:11:45
+569,set_A,without_noise,log_43_1692952382.xes,2,sudden,3077,2024-01-10 23:16:00
+570,set_A,without_noise,log_43_1692952382.xes,3,sudden,4408,2025-09-23 11:36:54
+571,set_A,without_noise,log_44_1692952384.xes,na,na,na,na
+572,set_A,without_noise,log_45_1692952392.xes,na,na,na,na
+573,set_A,without_noise,log_46_1692952395.xes,na,na,na,na
+574,set_A,without_noise,log_47_1692952397.xes,1,sudden,1610,2022-03-17 07:43:11
+575,set_A,without_noise,log_48_1692952401.xes,1,sudden,1122,2021-06-26 03:11:12
+576,set_A,without_noise,log_48_1692952401.xes,2,sudden,2504,2023-03-11 06:28:43
+577,set_A,without_noise,log_48_1692952401.xes,3,sudden,4589,2025-11-15 20:13:23
+578,set_A,without_noise,log_49_1692952403.xes,na,na,na,na
+579,set_A,without_noise,log_4_1692952168.xes,1,sudden,1227,2021-10-15 16:43:15
+580,set_A,without_noise,log_50_1692952409.xes,na,na,na,na
+581,set_A,without_noise,log_51_1692952412.xes,1,sudden,1323,2021-10-24 13:42:02
+582,set_A,without_noise,log_51_1692952412.xes,2,sudden,2852,2023-11-05 05:55:37
+583,set_A,without_noise,log_51_1692952412.xes,3,sudden,4838,2026-05-05 07:27:58
+584,set_A,without_noise,log_52_1692952415.xes,1,sudden,2164,2022-10-26 08:00:24
+585,set_A,without_noise,log_53_1692952417.xes,1,sudden,1659,2022-03-19 23:31:02
+586,set_A,without_noise,log_54_1692952418.xes,1,sudden,1304,2021-09-12 04:56:41
+587,set_A,without_noise,log_55_1692952420.xes,1,sudden,1518,2022-02-19 13:15:54
+588,set_A,without_noise,log_56_1692952426.xes,na,na,na,na
+589,set_A,without_noise,log_57_1692952430.xes,1,sudden,1474,2022-04-05 18:32:54
+590,set_A,without_noise,log_58_1692952437.xes,1,sudden,1444,2021-11-25 12:05:59
+591,set_A,without_noise,log_59_1692952438.xes,na,na,na,na
+592,set_A,without_noise,log_5_1692952170.xes,1,sudden,1242,2021-09-28 04:38:16
+593,set_A,without_noise,log_60_1692952441.xes,1,sudden,1350,2021-12-24 15:35:26
+594,set_A,without_noise,log_61_1692952452.xes,1,sudden,1525,2022-01-18 00:25:58
+595,set_A,without_noise,log_61_1692952452.xes,2,sudden,2847,2023-09-23 11:43:26
+596,set_A,without_noise,log_61_1692952452.xes,3,sudden,3650,2024-10-20 16:35:15
+597,set_A,without_noise,log_61_1692952452.xes,4,sudden,4835,2026-05-11 16:09:04
+598,set_A,without_noise,log_61_1692952452.xes,5,sudden,6294,2028-03-02 12:46:04
+599,set_A,without_noise,log_61_1692952452.xes,6,sudden,7767,2030-02-26 19:59:52
+600,set_A,without_noise,log_61_1692952452.xes,7,sudden,9260,2032-01-14 06:52:54
+601,set_A,without_noise,log_61_1692952452.xes,8,sudden,11410,2034-09-28 14:55:08
+602,set_A,without_noise,log_61_1692952452.xes,9,sudden,13260,2037-01-27 08:24:45
+603,set_A,without_noise,log_61_1692952452.xes,10,sudden,15456,2039-10-15 10:40:05
+604,set_A,without_noise,log_62_1692952457.xes,na,na,na,na
+605,set_A,without_noise,log_63_1692952460.xes,na,na,na,na
+606,set_A,without_noise,log_64_1692952462.xes,na,na,na,na
+607,set_A,without_noise,log_65_1692952464.xes,na,na,na,na
+608,set_A,without_noise,log_66_1692952466.xes,na,na,na,na
+609,set_A,without_noise,log_67_1692952494.xes,2,sudden,5427,2027-01-08 16:19:20
+610,set_A,without_noise,log_67_1692952494.xes,3,sudden,7465,2029-08-06 21:34:03
+611,set_A,without_noise,log_67_1692952494.xes,4,sudden,9124,2031-09-02 18:27:34
+612,set_A,without_noise,log_68_1692952500.xes,2,sudden,4175,2025-04-13 17:17:09
+613,set_A,without_noise,log_68_1692952500.xes,3,sudden,5951,2027-07-16 21:06:37
+614,set_A,without_noise,log_69_1692952502.xes,1,sudden,1762,2022-05-07 12:33:10
+615,set_A,without_noise,log_69_1692952502.xes,2,sudden,3559,2024-09-07 20:30:30
+616,set_A,without_noise,log_69_1692952502.xes,3,sudden,4612,2026-02-11 12:36:36
+617,set_A,without_noise,log_69_1692952502.xes,4,sudden,5763,2027-07-10 19:25:46
+618,set_A,without_noise,log_69_1692952502.xes,5,sudden,7767,2030-01-05 20:13:47
+619,set_A,without_noise,log_69_1692952502.xes,6,sudden,9446,2032-02-09 09:07:02
+620,set_A,without_noise,log_6_1692952173.xes,na,na,na,na
+621,set_A,without_noise,log_70_1692952508.xes,na,na,na,na
+622,set_A,without_noise,log_71_1692952512.xes,na,na,na,na
+623,set_A,without_noise,log_72_1692952515.xes,na,na,na,na
+624,set_A,without_noise,log_73_1692952519.xes,1,sudden,6037,2027-08-24 22:24:55
+625,set_A,without_noise,log_74_1692952521.xes,1,sudden,1369,2021-11-16 03:35:12
+626,set_A,without_noise,log_75_1692952522.xes,1,sudden,1834,2022-06-16 06:38:59
+627,set_A,without_noise,log_76_1692952523.xes,1,sudden,1985,2022-08-20 19:25:36
+628,set_A,without_noise,log_77_1692952527.xes,1,sudden,1426,2022-06-04 06:03:29
+629,set_A,without_noise,log_78_1692952551.xes,1,sudden,1686,2022-03-14 20:48:02
+630,set_A,without_noise,log_79_1692952552.xes,1,sudden,1346,2021-09-25 10:49:14
+631,set_A,without_noise,log_79_1692952552.xes,2,sudden,2679,2023-05-20 19:41:38
+632,set_A,without_noise,log_79_1692952552.xes,3,sudden,3930,2024-12-09 18:01:25
+633,set_A,without_noise,log_7_1692952178.xes,na,na,na,na
+634,set_A,without_noise,log_80_1692952554.xes,na,na,na,na
+635,set_A,without_noise,log_81_1692952556.xes,1,sudden,3456,2024-07-22 18:39:36
+636,set_A,without_noise,log_82_1692952560.xes,na,na,na,na
+637,set_A,without_noise,log_83_1692952563.xes,na,na,na,na
+638,set_A,without_noise,log_84_1692952573.xes,na,na,na,na
+639,set_A,without_noise,log_85_1692952576.xes,na,na,na,na
+640,set_A,without_noise,log_86_1692952579.xes,1,sudden,4976,2026-08-15 23:27:44
+641,set_A,without_noise,log_87_1692952585.xes,1,sudden,1346,2021-10-11 12:31:37
+642,set_A,without_noise,log_87_1692952585.xes,2,sudden,2862,2023-09-05 00:13:03
+643,set_A,without_noise,log_87_1692952585.xes,3,sudden,4770,2026-01-23 12:55:39
+644,set_A,without_noise,log_87_1692952585.xes,4,sudden,6762,2028-09-11 12:33:31
+645,set_A,without_noise,log_88_1692952587.xes,1,sudden,1437,2021-10-13 02:20:06
+646,set_A,without_noise,log_88_1692952587.xes,2,sudden,3198,2024-02-04 01:30:54
+647,set_A,without_noise,log_89_1692952588.xes,na,na,na,na
+648,set_A,without_noise,log_8_1692952184.xes,1,sudden,1661,2022-05-14 11:39:37
+649,set_A,without_noise,log_90_1692952603.xes,1,sudden,1056,2021-06-28 01:13:15
+650,set_A,without_noise,log_90_1692952603.xes,2,sudden,2815,2023-08-19 17:05:15
+651,set_A,without_noise,log_90_1692952603.xes,3,sudden,4208,2025-04-11 19:24:13
+652,set_A,without_noise,log_90_1692952603.xes,4,sudden,5940,2027-07-04 21:26:10
+653,set_A,without_noise,log_90_1692952603.xes,5,sudden,8005,2030-03-22 08:18:23
+654,set_A,without_noise,log_91_1692952607.xes,1,sudden,1526,2022-01-12 17:21:09
+655,set_A,without_noise,log_91_1692952607.xes,2,sudden,3361,2024-05-08 18:35:39
+656,set_A,without_noise,log_91_1692952607.xes,3,sudden,5230,2026-08-13 15:26:20
+657,set_A,without_noise,log_92_1692952610.xes,na,na,na,na
+658,set_A,without_noise,log_93_1692952613.xes,na,na,na,na
+659,set_A,without_noise,log_94_1692952615.xes,na,na,na,na
+660,set_A,without_noise,log_95_1692952617.xes,1,sudden,4466,2025-10-10 06:10:07
+661,set_A,without_noise,log_95_1692952617.xes,2,sudden,5646,2027-04-13 22:09:59
+662,set_A,without_noise,log_95_1692952617.xes,3,sudden,6847,2028-11-07 05:05:57
+663,set_A,without_noise,log_96_1692952629.xes,1,sudden,1129,2021-05-28 05:36:54
+664,set_A,without_noise,log_96_1692952629.xes,2,sudden,2325,2022-11-29 15:54:26
+665,set_A,without_noise,log_96_1692952629.xes,3,sudden,4194,2025-04-20 23:29:38
+666,set_A,without_noise,log_96_1692952629.xes,4,sudden,6063,2027-09-26 03:00:52
+667,set_A,without_noise,log_97_1692952631.xes,na,na,na,na
+668,set_A,without_noise,log_98_1692952636.xes,na,na,na,na
+669,set_A,without_noise,log_99_1692952644.xes,na,na,na,na
+670,set_A,without_noise,log_9_1692952188.xes,1,sudden,1198,2021-07-30 11:24:43
+671,set_A,with_noise_10,log_100_1692952649.xes,na,na,na,na
+672,set_A,with_noise_10,log_10_1692952190.xes,na,na,na,na
+673,set_A,with_noise_10,log_11_1692952195.xes,na,na,na,na
+674,set_A,with_noise_10,log_12_1692952196.xes,na,na,na,na
+675,set_A,with_noise_10,log_13_1692952198.xes,na,na,na,na
+676,set_A,with_noise_10,log_14_1692952206.xes,na,na,na,na
+677,set_A,with_noise_10,log_15_1692952210.xes,na,na,na,na
+678,set_A,with_noise_10,log_16_1692952213.xes,na,na,na,na
+679,set_A,with_noise_10,log_17_1692952221.xes,na,na,na,na
+680,set_A,with_noise_10,log_18_1692952223.xes,na,na,na,na
+681,set_A,with_noise_10,log_19_1692952228.xes,na,na,na,na
+682,set_A,with_noise_10,log_1_1692952162.xes,na,na,na,na
+683,set_A,with_noise_10,log_20_1692952238.xes,na,na,na,na
+684,set_A,with_noise_10,log_21_1692952246.xes,na,na,na,na
+685,set_A,with_noise_10,log_22_1692952248.xes,na,na,na,na
+686,set_A,with_noise_10,log_23_1692952259.xes,na,na,na,na
+687,set_A,with_noise_10,log_24_1692952266.xes,na,na,na,na
+688,set_A,with_noise_10,log_25_1692952268.xes,na,na,na,na
+689,set_A,with_noise_10,log_26_1692952272.xes,na,na,na,na
+690,set_A,with_noise_10,log_27_1692952285.xes,na,na,na,na
+691,set_A,with_noise_10,log_28_1692952287.xes,na,na,na,na
+692,set_A,with_noise_10,log_29_1692952298.xes,na,na,na,na
+693,set_A,with_noise_10,log_2_1692952163.xes,na,na,na,na
+694,set_A,with_noise_10,log_30_1692952304.xes,na,na,na,na
+695,set_A,with_noise_10,log_31_1692952304.xes,na,na,na,na
+696,set_A,with_noise_10,log_32_1692952308.xes,na,na,na,na
+697,set_A,with_noise_10,log_33_1692952312.xes,na,na,na,na
+698,set_A,with_noise_10,log_34_1692952321.xes,na,na,na,na
+699,set_A,with_noise_10,log_35_1692952322.xes,na,na,na,na
+700,set_A,with_noise_10,log_36_1692952355.xes,na,na,na,na
+701,set_A,with_noise_10,log_37_1692952363.xes,na,na,na,na
+702,set_A,with_noise_10,log_38_1692952364.xes,na,na,na,na
+703,set_A,with_noise_10,log_39_1692952369.xes,na,na,na,na
+704,set_A,with_noise_10,log_3_1692952167.xes,na,na,na,na
+705,set_A,with_noise_10,log_40_1692952371.xes,na,na,na,na
+706,set_A,with_noise_10,log_41_1692952374.xes,na,na,na,na
+707,set_A,with_noise_10,log_42_1692952376.xes,na,na,na,na
+708,set_A,with_noise_10,log_43_1692952382.xes,na,na,na,na
+709,set_A,with_noise_10,log_44_1692952384.xes,na,na,na,na
+710,set_A,with_noise_10,log_45_1692952392.xes,na,na,na,na
+711,set_A,with_noise_10,log_46_1692952395.xes,na,na,na,na
+712,set_A,with_noise_10,log_47_1692952397.xes,na,na,na,na
+713,set_A,with_noise_10,log_48_1692952401.xes,na,na,na,na
+714,set_A,with_noise_10,log_49_1692952403.xes,na,na,na,na
+715,set_A,with_noise_10,log_4_1692952168.xes,na,na,na,na
+716,set_A,with_noise_10,log_50_1692952409.xes,na,na,na,na
+717,set_A,with_noise_10,log_51_1692952412.xes,na,na,na,na
+718,set_A,with_noise_10,log_52_1692952415.xes,na,na,na,na
+719,set_A,with_noise_10,log_53_1692952417.xes,na,na,na,na
+720,set_A,with_noise_10,log_54_1692952418.xes,na,na,na,na
+721,set_A,with_noise_10,log_55_1692952420.xes,na,na,na,na
+722,set_A,with_noise_10,log_56_1692952426.xes,na,na,na,na
+723,set_A,with_noise_10,log_57_1692952430.xes,na,na,na,na
+724,set_A,with_noise_10,log_58_1692952437.xes,na,na,na,na
+725,set_A,with_noise_10,log_59_1692952438.xes,na,na,na,na
+726,set_A,with_noise_10,log_5_1692952170.xes,na,na,na,na
+727,set_A,with_noise_10,log_60_1692952441.xes,na,na,na,na
+728,set_A,with_noise_10,log_61_1692952452.xes,na,na,na,na
+729,set_A,with_noise_10,log_62_1692952457.xes,na,na,na,na
+730,set_A,with_noise_10,log_63_1692952460.xes,na,na,na,na
+731,set_A,with_noise_10,log_64_1692952462.xes,na,na,na,na
+732,set_A,with_noise_10,log_65_1692952464.xes,na,na,na,na
+733,set_A,with_noise_10,log_66_1692952466.xes,na,na,na,na
+734,set_A,with_noise_10,log_67_1692952494.xes,na,na,na,na
+735,set_A,with_noise_10,log_68_1692952500.xes,na,na,na,na
+736,set_A,with_noise_10,log_69_1692952502.xes,na,na,na,na
+737,set_A,with_noise_10,log_6_1692952173.xes,na,na,na,na
+738,set_A,with_noise_10,log_70_1692952508.xes,na,na,na,na
+739,set_A,with_noise_10,log_71_1692952512.xes,na,na,na,na
+740,set_A,with_noise_10,log_72_1692952515.xes,na,na,na,na
+741,set_A,with_noise_10,log_73_1692952519.xes,na,na,na,na
+742,set_A,with_noise_10,log_74_1692952521.xes,na,na,na,na
+743,set_A,with_noise_10,log_75_1692952522.xes,na,na,na,na
+744,set_A,with_noise_10,log_76_1692952523.xes,na,na,na,na
+745,set_A,with_noise_10,log_77_1692952527.xes,na,na,na,na
+746,set_A,with_noise_10,log_78_1692952551.xes,na,na,na,na
+747,set_A,with_noise_10,log_79_1692952552.xes,na,na,na,na
+748,set_A,with_noise_10,log_7_1692952178.xes,na,na,na,na
+749,set_A,with_noise_10,log_80_1692952554.xes,na,na,na,na
+750,set_A,with_noise_10,log_81_1692952556.xes,na,na,na,na
+751,set_A,with_noise_10,log_82_1692952560.xes,na,na,na,na
+752,set_A,with_noise_10,log_83_1692952563.xes,na,na,na,na
+753,set_A,with_noise_10,log_84_1692952573.xes,na,na,na,na
+754,set_A,with_noise_10,log_85_1692952576.xes,na,na,na,na
+755,set_A,with_noise_10,log_86_1692952579.xes,na,na,na,na
+756,set_A,with_noise_10,log_87_1692952585.xes,na,na,na,na
+757,set_A,with_noise_10,log_88_1692952587.xes,na,na,na,na
+758,set_A,with_noise_10,log_89_1692952588.xes,na,na,na,na
+759,set_A,with_noise_10,log_8_1692952184.xes,na,na,na,na
+760,set_A,with_noise_10,log_90_1692952603.xes,na,na,na,na
+761,set_A,with_noise_10,log_91_1692952607.xes,na,na,na,na
+762,set_A,with_noise_10,log_92_1692952610.xes,na,na,na,na
+763,set_A,with_noise_10,log_93_1692952613.xes,na,na,na,na
+764,set_A,with_noise_10,log_94_1692952615.xes,na,na,na,na
+765,set_A,with_noise_10,log_95_1692952617.xes,na,na,na,na
+766,set_A,with_noise_10,log_96_1692952629.xes,na,na,na,na
+767,set_A,with_noise_10,log_97_1692952631.xes,na,na,na,na
+768,set_A,with_noise_10,log_98_1692952636.xes,na,na,na,na
+769,set_A,with_noise_10,log_99_1692952644.xes,na,na,na,na
+770,set_A,with_noise_10,log_9_1692952188.xes,na,na,na,na
+771,set_A,with_noise_5,log_100_1692952649.xes,na,na,na,na
+772,set_A,with_noise_5,log_10_1692952190.xes,na,na,na,na
+773,set_A,with_noise_5,log_11_1692952195.xes,na,na,na,na
+774,set_A,with_noise_5,log_12_1692952196.xes,na,na,na,na
+775,set_A,with_noise_5,log_13_1692952198.xes,na,na,na,na
+776,set_A,with_noise_5,log_14_1692952206.xes,na,na,na,na
+777,set_A,with_noise_5,log_15_1692952210.xes,na,na,na,na
+778,set_A,with_noise_5,log_16_1692952213.xes,na,na,na,na
+779,set_A,with_noise_5,log_17_1692952221.xes,na,na,na,na
+780,set_A,with_noise_5,log_18_1692952223.xes,na,na,na,na
+781,set_A,with_noise_5,log_19_1692952228.xes,na,na,na,na
+782,set_A,with_noise_5,log_1_1692952162.xes,na,na,na,na
+783,set_A,with_noise_5,log_20_1692952238.xes,na,na,na,na
+784,set_A,with_noise_5,log_21_1692952246.xes,na,na,na,na
+785,set_A,with_noise_5,log_22_1692952248.xes,na,na,na,na
+786,set_A,with_noise_5,log_23_1692952259.xes,na,na,na,na
+787,set_A,with_noise_5,log_24_1692952266.xes,na,na,na,na
+788,set_A,with_noise_5,log_25_1692952268.xes,na,na,na,na
+789,set_A,with_noise_5,log_26_1692952272.xes,na,na,na,na
+790,set_A,with_noise_5,log_27_1692952285.xes,na,na,na,na
+791,set_A,with_noise_5,log_28_1692952287.xes,na,na,na,na
+792,set_A,with_noise_5,log_29_1692952298.xes,na,na,na,na
+793,set_A,with_noise_5,log_2_1692952163.xes,na,na,na,na
+794,set_A,with_noise_5,log_30_1692952304.xes,na,na,na,na
+795,set_A,with_noise_5,log_31_1692952304.xes,na,na,na,na
+796,set_A,with_noise_5,log_32_1692952308.xes,na,na,na,na
+797,set_A,with_noise_5,log_33_1692952312.xes,na,na,na,na
+798,set_A,with_noise_5,log_34_1692952321.xes,na,na,na,na
+799,set_A,with_noise_5,log_35_1692952322.xes,na,na,na,na
+800,set_A,with_noise_5,log_36_1692952355.xes,na,na,na,na
+801,set_A,with_noise_5,log_37_1692952363.xes,na,na,na,na
+802,set_A,with_noise_5,log_38_1692952364.xes,na,na,na,na
+803,set_A,with_noise_5,log_39_1692952369.xes,na,na,na,na
+804,set_A,with_noise_5,log_3_1692952167.xes,na,na,na,na
+805,set_A,with_noise_5,log_40_1692952371.xes,na,na,na,na
+806,set_A,with_noise_5,log_41_1692952374.xes,na,na,na,na
+807,set_A,with_noise_5,log_42_1692952376.xes,na,na,na,na
+808,set_A,with_noise_5,log_43_1692952382.xes,na,na,na,na
+809,set_A,with_noise_5,log_44_1692952384.xes,na,na,na,na
+810,set_A,with_noise_5,log_45_1692952392.xes,na,na,na,na
+811,set_A,with_noise_5,log_46_1692952395.xes,na,na,na,na
+812,set_A,with_noise_5,log_47_1692952397.xes,na,na,na,na
+813,set_A,with_noise_5,log_48_1692952401.xes,na,na,na,na
+814,set_A,with_noise_5,log_49_1692952403.xes,na,na,na,na
+815,set_A,with_noise_5,log_4_1692952168.xes,na,na,na,na
+816,set_A,with_noise_5,log_50_1692952409.xes,na,na,na,na
+817,set_A,with_noise_5,log_51_1692952412.xes,na,na,na,na
+818,set_A,with_noise_5,log_52_1692952415.xes,na,na,na,na
+819,set_A,with_noise_5,log_53_1692952417.xes,na,na,na,na
+820,set_A,with_noise_5,log_54_1692952418.xes,na,na,na,na
+821,set_A,with_noise_5,log_55_1692952420.xes,na,na,na,na
+822,set_A,with_noise_5,log_56_1692952426.xes,na,na,na,na
+823,set_A,with_noise_5,log_57_1692952430.xes,na,na,na,na
+824,set_A,with_noise_5,log_58_1692952437.xes,na,na,na,na
+825,set_A,with_noise_5,log_59_1692952438.xes,na,na,na,na
+826,set_A,with_noise_5,log_5_1692952170.xes,na,na,na,na
+827,set_A,with_noise_5,log_60_1692952441.xes,na,na,na,na
+828,set_A,with_noise_5,log_61_1692952452.xes,na,na,na,na
+829,set_A,with_noise_5,log_62_1692952457.xes,na,na,na,na
+830,set_A,with_noise_5,log_63_1692952460.xes,na,na,na,na
+831,set_A,with_noise_5,log_64_1692952462.xes,na,na,na,na
+832,set_A,with_noise_5,log_65_1692952464.xes,na,na,na,na
+833,set_A,with_noise_5,log_66_1692952466.xes,na,na,na,na
+834,set_A,with_noise_5,log_67_1692952494.xes,na,na,na,na
+835,set_A,with_noise_5,log_68_1692952500.xes,na,na,na,na
+836,set_A,with_noise_5,log_69_1692952502.xes,na,na,na,na
+837,set_A,with_noise_5,log_6_1692952173.xes,na,na,na,na
+838,set_A,with_noise_5,log_70_1692952508.xes,na,na,na,na
+839,set_A,with_noise_5,log_71_1692952512.xes,na,na,na,na
+840,set_A,with_noise_5,log_72_1692952515.xes,na,na,na,na
+841,set_A,with_noise_5,log_73_1692952519.xes,na,na,na,na
+842,set_A,with_noise_5,log_74_1692952521.xes,na,na,na,na
+843,set_A,with_noise_5,log_75_1692952522.xes,na,na,na,na
+844,set_A,with_noise_5,log_76_1692952523.xes,na,na,na,na
+845,set_A,with_noise_5,log_77_1692952527.xes,na,na,na,na
+846,set_A,with_noise_5,log_78_1692952551.xes,na,na,na,na
+847,set_A,with_noise_5,log_79_1692952552.xes,na,na,na,na
+848,set_A,with_noise_5,log_7_1692952178.xes,na,na,na,na
+849,set_A,with_noise_5,log_80_1692952554.xes,na,na,na,na
+850,set_A,with_noise_5,log_81_1692952556.xes,na,na,na,na
+851,set_A,with_noise_5,log_82_1692952560.xes,na,na,na,na
+852,set_A,with_noise_5,log_83_1692952563.xes,na,na,na,na
+853,set_A,with_noise_5,log_84_1692952573.xes,na,na,na,na
+854,set_A,with_noise_5,log_85_1692952576.xes,na,na,na,na
+855,set_A,with_noise_5,log_86_1692952579.xes,na,na,na,na
+856,set_A,with_noise_5,log_87_1692952585.xes,na,na,na,na
+857,set_A,with_noise_5,log_88_1692952587.xes,na,na,na,na
+858,set_A,with_noise_5,log_89_1692952588.xes,na,na,na,na
+859,set_A,with_noise_5,log_8_1692952184.xes,na,na,na,na
+860,set_A,with_noise_5,log_90_1692952603.xes,na,na,na,na
+861,set_A,with_noise_5,log_91_1692952607.xes,na,na,na,na
+862,set_A,with_noise_5,log_92_1692952610.xes,na,na,na,na
+863,set_A,with_noise_5,log_93_1692952613.xes,na,na,na,na
+864,set_A,with_noise_5,log_94_1692952615.xes,na,na,na,na
+865,set_A,with_noise_5,log_95_1692952617.xes,na,na,na,na
+866,set_A,with_noise_5,log_96_1692952629.xes,na,na,na,na
+867,set_A,with_noise_5,log_97_1692952631.xes,na,na,na,na
+868,set_A,with_noise_5,log_98_1692952636.xes,na,na,na,na
+869,set_A,with_noise_5,log_99_1692952644.xes,na,na,na,na
+870,set_A,with_noise_5,log_9_1692952188.xes,na,na,na,na

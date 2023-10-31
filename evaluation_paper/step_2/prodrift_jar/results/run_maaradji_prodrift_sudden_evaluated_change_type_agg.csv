@@ -1,0 +1,10 @@
+noise_level,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+with_noise_10,5,gradual_end,0,0,225,0.0,0.0,
+with_noise_10,5,gradual_start,0,0,225,0.0,0.0,
+with_noise_10,5,sudden,0,0,201,0.0,0.0,
+with_noise_5,5,gradual_end,0,0,225,0.0,0.0,
+with_noise_5,5,gradual_start,0,0,225,0.0,0.0,
+with_noise_5,5,sudden,0,0,201,0.0,0.0,
+without_noise,5,gradual_end,0,0,225,0.0,0.0,
+without_noise,5,gradual_start,0,0,225,0.0,0.0,
+without_noise,5,sudden,132,192,201,0.4074074074074074,0.6567164179104478,0.5028571428571429
