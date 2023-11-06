@@ -35,7 +35,7 @@ def report_template(parameters):
         'config_similarity': config.SIMILARITY,
         'config_incremental': config.INCREMENTAL_DRIFT_PAR,
         'config_recurring': config.RECURRING_DRIFT_PAR,
-        'config_steps': config.APPROACH_STEPS
+        'config_steps': parameters['approach_steps']
     }
     return template_record
 
@@ -183,11 +183,11 @@ def callFunction(arg):
                 'recurring': recurring,
                 'alpha': alpha,
                 'method': config.STEP1['method'],
-                #'normalization': config.STEP1['normalization'],
                 'log_name': Path(path_to_log).name,
                 'noise_level': Path(path_to_log).parent.name,
                 'collection_name': Path(path_to_log).parent.parent.name,
-                'complexity': 'na'}
+                'complexity': 'na',
+                'approach_steps': approach}
 
     return globals()[approach](path_to_log, arg_dict)
 
