@@ -1,38 +1,21 @@
-import datetime
 import os
-import csv
-import pickle
 import itertools
 import sys
 from pathlib import Path
 
-from package import configurations as config
 from pm4py.objects.log.importer.xes import importer as xes_importer
-import pandas as pd
 from pm4py.algo.filtering.log.attributes import attributes_filter
-import pytz
-import pm4py
-from pm4py.algo.discovery.footprints import algorithm as footprints_discovery
 import pandas as pd
-import time
 import warnings
 
-from package.axillary_classes import ColumnNames, ChangeMomentsInputFile
+from package.classes_axillary import ColumnNames, ChangeMomentsInputFile
 
 warnings.filterwarnings('ignore')
 from collections import defaultdict, Counter
-from pm4py.algo.discovery.footprints import algorithm as fp_discovery
-from pm4py import conformance_diagnostics_footprints, write_xes
-from pm4py.visualization.footprints import visualizer as fp_visualizer
-from pm4py.algo.conformance.footprints import algorithm as fp_conformance
-from pm4py.algo.conformance.footprints.util import evaluation
-from datetime import datetime
-from datetime import timedelta
+from pm4py import write_xes
 import numpy as np
 from copy import deepcopy
-from sklearn.metrics.pairwise import cosine_similarity
 from scipy.spatial.distance import cdist
-from sklearn.preprocessing import MinMaxScaler
 
 
 def remove_outliers_iqr(data, outlier_range_multiplier=1.5):
@@ -72,154 +55,12 @@ def calculate_jaccard_similarity(dataframe):
     return similarity_df
 
 
-def calculate_euclidean_similarity_min_max_normalization(dataframe):
-    data_array = dataframe.values
-    distance_matrix = cdist(data_array.T, data_array.T, metric='euclidean')
-    #similarity_matrix = 1 / (1 + distance_matrix)
-    similarity_matrix = np.max(distance_matrix) - distance_matrix
-
-    # Normalize the similarity matrix using min-max normalization
-    scaler = MinMaxScaler()
-    similarity_matrix_normalized = scaler.fit_transform(similarity_matrix)
-
-    similarity_df = pd.DataFrame(similarity_matrix_normalized, columns=dataframe.columns, index=dataframe.columns)
-    return similarity_df
-
-
-def calculate_euclidean_similarity_max_normalization(dataframe):
-    data_array = dataframe.values
-    distance_matrix = cdist(data_array.T, data_array.T, metric='euclidean')
-    #similarity_matrix = 1 / (1 + distance_matrix)
-    similarity_matrix = np.max(distance_matrix) - distance_matrix
-
-    # Normalize the similarity matrix using max normalization
-    max_similarity = np.max(similarity_matrix)
-    similarity_matrix_normalized = similarity_matrix / max_similarity
-
-    similarity_df = pd.DataFrame(similarity_matrix_normalized, columns=dataframe.columns, index=dataframe.columns)
-    return similarity_df
-
-
-def calculate_euclidean_similarity_norm_based(dataframe):
-
-    data_array = np.transpose(dataframe).values
-    diff_norms = [np.linalg.norm(a - b) for a, b in itertools.product(data_array, data_array)]
-    max_diff_norm = np.max(diff_norms)
-    similarity_df = pd.DataFrame(np.reshape(1 - diff_norms / max_diff_norm,
-                                            (len(dataframe.columns), len(dataframe.columns))).T,
-                                 columns=dataframe.columns, index=dataframe.columns)
-
-    return similarity_df
-
-
-
-def calculate_pearson_correlation(dataframe):
-    data_array = dataframe.values
-    similarity_matrix = np.corrcoef(data_array.T)
-    similarity_df = pd.DataFrame(similarity_matrix, columns=dataframe.columns, index=dataframe.columns)
-    return similarity_df
-
-
-def calculate_cosine_similarity(dataframe):
-    data_array = dataframe.values
-    similarity_matrix = cosine_similarity(data_array.T)
-    similarity_df = pd.DataFrame(similarity_matrix, columns=dataframe.columns, index=dataframe.columns)
-    return similarity_df
-
-
-
-def get_drift_info_for_log():
-    drift_info = config.EVALUATION_INFO[config.EVALUATION_INFO['log'] == config.FILE_NAME]
-    return drift_info
-
-
 def compare_two_sets(set1, set2):
 
     added = set2 - set1
     removed = set1 - set2
 
     return added, removed
-
-def calc_directly_follows_changes(fp_tree1, fp_tree2):
-
-    changes = {}
-
-    added, removed = compare_two_sets(fp_tree1['sequence'],fp_tree2['sequence'])
-    changes['sequence'] = {'added': added, 'removed': removed}
-    added2, removed2 = compare_two_sets(fp_tree1['parallel'],fp_tree2['parallel'])
-    changes['parallel'] = {'added': added2, 'removed': removed2}
-
-    changes['all_changes'] = {*added, *removed, *added2, *removed2}
-
-    return changes
-
-
-def find_differences_between_process_trees(tree1, tree2, plot_on: bool = False):
-
-    fp_tree1 = fp_discovery.apply(tree1, variant=fp_discovery.Variants.PROCESS_TREE)
-    fp_tree2 = fp_discovery.apply(tree2, variant=fp_discovery.Variants.PROCESS_TREE)
-    if plot_on:
-        gviz = fp_visualizer.apply(fp_tree1, fp_tree2,
-                               parameters={fp_visualizer.Variants.COMPARISON.value.Parameters.FORMAT: "svg"})
-        fp_visualizer.view(gviz)
-
-    changes = calc_directly_follows_changes(fp_tree1, fp_tree2)
-
-    # Footprint-based conformance
-    # conf_fp = conformance_diagnostics_footprints(fp_tree1, fp_tree2)
-    # conf_fp = fp_conformance.apply(fp_tree1, fp_tree2, variant=fp_conformance.Variants.LOG_EXTENSIVE)
-    # conf_result = fp_conformance.apply(fp_tree1, fp_tree2, variant=fp_conformance.Variants.LOG_EXTENSIVE)
-    # precision = evaluation.fp_precision(fp_tree1, fp_tree2)
-    # fitness = evaluation.fp_fitness(fp_tree1, fp_tree2, conf_result)
-
-    # Playout version
-    # log1 = pm4py.play_out(tree1)
-    # log2 = pm4py.play_out(tree2)
-    # dfg1, sa1, ea1 = pm4py.discover_directly_follows_graph(log1)
-    # dfg2, sa2, ea2 = pm4py.discover_directly_follows_graph(log2)
-    # set(dfg1.keys())
-    # set(dfg2.keys())
-    return changes
-
-
-class ExecutionTiming:
-
-    def __init__(self):
-
-        self.main_tic = time.perf_counter()
-        self.main_tic_timestamp = time.localtime()
-        self.interim_tic = time.perf_counter()
-        self.interim_toc = time.perf_counter()
-        print('-' * 80)
-        print(f"Start script execution: {time.asctime(self.main_tic_timestamp)}")
-        print('-' * 80)
-        print()
-
-    def report_interim(self):
-        self.interim_toc = time.perf_counter()
-        self.run_time = self.interim_toc - self.interim_tic
-        #print('-' * 80)
-        print(f"Interim execution time: {self.run_time:0.1f} seconds, {self.run_time / 60:0.1f} minutes, "
-              f"{self.run_time / 60 / 60:0.1f} hours")
-        print('-' * 80)
-        self.interim_tic = time.perf_counter()
-        return None
-
-    def report_end(self):
-        self.main_toc_timestamp = time.localtime()
-        self.main_toc = time.perf_counter()
-        self.run_time = self.main_toc - self.main_tic
-
-        print()
-        print()
-        print('-' * 80)
-        print("Successful program execution")
-        print(f"Program start: {time.asctime(self.main_tic_timestamp)}")
-        print(f"Program end: {time.asctime(self.main_toc_timestamp)}")
-        print(f"Program finished in {self.run_time:0.1f} seconds, {self.run_time / 60:0.1f} minutes,"
-              f"{self.run_time / 60 / 60:0.1f} hours")
-        print('-' * 80)
-        return None
 
 
 def convert_dict_to_dataframe(dict):
@@ -367,164 +208,6 @@ def add_additional_timestamp_to_batch_of_4_timestamps(timestamps_list):
 
 
 
-def visualize_behavioral_windows(behavioral_representation):
-
-    for key, data in behavioral_representation.items():
-        df = pd.DataFrame.from_dict(data, orient='index', columns=['Frequency'])
-        df = df.sort_values('Frequency', ascending=False)
-        df.plot.bar()
-        plt.title(f"Window {key}")
-        plt.show()
-
-    return
-
-
-def symmetric_change_rate(value_now, value_next):
-    freq_sum = value_now + value_next
-    freq_delta = value_next - value_now
-    symmetric_change_rate = 200 * (freq_delta) / (freq_sum)
-    return symmetric_change_rate
-
-
-def save_results_as_pickle(file, name, folder: str = config.DEFAULT_OUTPUT_DIR):
-    with open(f'{folder}/{name}.pickle', 'wb') as f:
-        pickle.dump(file, f)
-    print("Updated interim data")
-    return None
-
-
-def load_pickle_object(filename):
-
-    if os.path.getsize(filename) > 0:
-        with open(filename, "rb") as f:
-            unpickler = pickle.Unpickler(f)
-            data = unpickler.load()
-
-    return data
-
-
-def add_results_total(result_df, report_total, matrix):
-    for m, v in report_total.items():
-        if m == 'accuracy':
-            data = ['TOTAL', m, m, v]
-            result_df.loc[len(result_df)] = data
-            print(result_df[-10:])
-
-        else:
-            for mm, vv in v.items():
-                data = ['TOTAL', m, mm, vv]
-                result_df.loc[len(result_df)] = data
-
-    data = ['TOTAL', 'confusion_matrix', 'confusion_matrix', np.array_str(matrix)]
-
-    result_df.loc[len(result_df)] = data
-
-    return result_df
-
-
-def add_change_rates_change_type(br_df_batch):
-
-    br_df_batch_rel = deepcopy(br_df_batch.filter(regex=ColumnNames.percent.value))
-
-    for i_column, column in enumerate(br_df_batch_rel):
-        if i_column > 0:
-            #rate = symmetric_change_rate(br_df_batch_percent.iloc[:,i_column-1], br_df_batch_percent.iloc[:,i_column])
-            #rate = br_df_batch_ext.iloc[:,i_column].div(br_df_batch_ext.iloc[:,i_column-1]) * 100 - 100
-            #new_column_name = str(i_column) + ColumnNames.change_rate_short.value + str(i_column + 1)
-            #br_df_batch_ext[new_column_name] = rate
-            column_previous = br_df_batch_rel.iloc[:, i_column - 1].name
-            rate = round(br_df_batch_rel[column].div(br_df_batch_rel[column_previous]) * 100 - 100, 2)
-            column.replace(ColumnNames.percent.value, '')
-            column_previous = column_previous.replace(ColumnNames.percent.value, '')
-            new_column_name = column_previous + ColumnNames.change_rate_short.value + column
-            br_df_batch_rel[new_column_name] = rate
-
-    br_df_batch_rel.filter(regex=ColumnNames.change_rate_short.value).replace(np.inf, 100.0, inplace=True)
-    br_df_batch_rel.filter(regex=ColumnNames.change_rate_short.value).fillna(0, inplace=True)
-
-    br_df_batch = pd.merge(br_df_batch, br_df_batch_rel.filter(regex=ColumnNames.change_rate_short.value), left_index=True, right_index=True)
-    return br_df_batch
-
-
-def calculation_constant_trend_parameter(behavioral_representation_with_change_rates):
-    br_df = behavioral_representation_with_change_rates
-    all_change_rate_list = []
-    for index, row in br_df.filter(regex=ColumnNames.change_rate_short.value).iterrows():
-        for rate_index, rate in row.items():
-            rate_index_w1 = rate_index.split('->')[0]
-            rate_index_w2 = rate_index.split('->')[-1]
-            if rate == 0.0 and (br_df.loc[index, rate_index_w1] == 0 or br_df.loc[index, rate_index_w2] == 0):
-                continue
-            elif rate == 100.0 and br_df.loc[index, rate_index_w1] == 0:
-                continue
-            elif rate == -100.0 and br_df.loc[index, rate_index_w2] == 0:
-                continue
-            else:
-                all_change_rate_list.append(rate)
-    constant_lower = np.quantile(all_change_rate_list, config.CONSTANT_ALPHA)
-    constant_upper = np.quantile(all_change_rate_list, 1 - config.CONSTANT_ALPHA)
-    config.CONSTANT_LOWER = constant_lower
-    config.CONSTANT_UPPER = constant_upper
-
-    # for config.CONSTANT_ALPHA in [0.1, 0.2, 0.3]:
-    #     config.CONSTANT_LOWER = np.quantile(all_change_rate_list, config.CONSTANT_ALPHA)
-    #     config.CONSTANT_UPPER = np.quantile(all_change_rate_list, 1 - config.CONSTANT_ALPHA)
-    #     print('alpha: ', config.CONSTANT_ALPHA)
-    #     print('lower threshold: ', config.CONSTANT_LOWER)
-    #     print('upper threshold: ', config.CONSTANT_UPPER)
-    #     print()
-
-    # from scipy.stats import norm
-    # all_change_rate_list
-    # plt.hist(all_change_rate_list, bins=100)
-    # plt.show()
-    #
-    # plt.hist(all_change_rate_list, bins=100, density=True)
-    # mu, std = norm.fit(all_change_rate_list)
-    # xmin, xmax = plt.xlim()
-    # x = np.linspace(xmin, xmax, 100)
-    # p = norm.pdf(x, mu, std)
-    # plt.plot(x, p, 'k', linewidth=2)
-    # title = "Fit Values: {:.2f} and {:.2f}".format(mu, std)
-    # plt.title(title)
-    # plt.show()
-    #
-    #
-    # from fitter import Fitter, get_common_distributions, get_distributions
-    # f = Fitter(all_change_rate_list, distributions=get_common_distributions())
-    # f = Fitter(all_change_rate_list, distributions=["cauchy", "norm"])
-    # f.fit()
-    # a = f.summary()
-    # a = f.plot_pdf()
-    # plt.show()
-    return constant_lower, constant_upper
-
-
-def get_number_of_traces_per_log():
-    dir_input = os.path.join("input", "synthetic_logs")
-    dir_output = os.path.join("input", "synthetic_logs")
-
-    report = {}
-    all_paths = get_all_paths_to_event_logs(input_dir=dir_input,
-                                            file_endwith='.xes')
-
-    for i, path_to_log in enumerate(all_paths):
-        print(f"Case exists: {len(all_paths)}/{i + 1}: {path_to_log}")
-        event_log = load_event_log(path_to_log)
-        log_size = len(event_log)
-        report[os.path.basename(path_to_log)] = log_size
-
-    report_df = pd.DataFrame.from_dict(report,  orient='index')
-    report_df.to_csv(os.path.join(dir_output, 'log_sizes.csv'), index=True)
-
-
-def add_lifecycle_info(event_log):
-    for trace in event_log:
-        for event in trace:
-            event["lifecycle:transition"] = "complete"
-
-    return event_log
-
 
 def extract_unique_sorted_integers(df, column_name):
     integer_list = []
@@ -547,24 +230,6 @@ def extract_unique_sorted_integers(df, column_name):
     return df
 
 
-def add_lifecycle_attribute_to_all_logs():
-
-    dir_input = os.path.join("input", "synthetic_logs")
-    dir_output = os.path.join("input", "synthetic_logs")
-
-    all_paths = get_all_paths_to_event_logs(input_dir=dir_input,
-                                            file_endwith='.xes')
-
-    for i, path_to_log in enumerate(all_paths[1:]):
-        print(f"Case exists: {len(all_paths)}/{i + 1}: {path_to_log}")
-        event_log = load_event_log(path_to_log)
-        #log_name = os.path.basename(path_to_log)
-        #folder_name = os.path.normpath(path_to_log).split(os.sep)[-2]
-        #os.makedirs(os.path.join(dir_output, folder_name), exist_ok=True)
-        #export_path = os.path.join(dir_output, folder_name, log_name)
-
-        event_log = add_lifecycle_info(event_log)
-        write_xes(event_log, path_to_log)
 
 
 def get_all_paths_to_event_logs(input_dir, file_endwith: str = 'xes'):
