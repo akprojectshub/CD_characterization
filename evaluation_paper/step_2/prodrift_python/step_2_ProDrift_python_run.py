@@ -1,5 +1,7 @@
 import os, sys
 import pandas as pd
+
+import package.classes_axillary
 from cdrift.approaches import maaradji
 from pm4py.objects.log.importer.xes import importer as xes_importer
 import pm4py.util.xes_constants as xes
@@ -314,7 +316,7 @@ def main_multiprocess(num_cores: int = None, parameters: dict = None):
 
 
 if __name__ == '__main__':
-    timing = util.ExecutionTiming()
+    timing = package.classes_axillary.ExecutionTiming()
     dir_input = Path("../../../input", 'set_A')
     #dir_output = Path('evaluation', 'prodrift_python')
     dir_output = Path('../../../evaluation', 'approach', 'prodrift')

@@ -1,0 +1,901 @@
+collection_name,log_name,noise_level,complexity,method,detected_cp,actual_cp,log_size,lag,lag_indices,eval_focus,TP,FP,FN_TP,precision,recall,F1_score
+datasets_evaluation,log_90_1692952603.xes,with_noise_5,,process_graphs,"[2855, 7991]","[2855, 7991]",9169,5,458,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,with_noise_5,,process_graphs,"[1042, 4089, 5847]","[1042, 4089, 5847]",9169,5,458,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,with_noise_5,,process_graphs,"[1748, 4623, 6623]","[1748, 4623, 6623]",9169,5,458,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,without_noise,,process_graphs,"[2855, 7991]","[2855, 7991]",9169,5,458,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,without_noise,,process_graphs,"[1042, 4089, 5847]","[1042, 4089, 5847]",9169,5,458,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,without_noise,,process_graphs,"[1748, 4623, 6623]","[1748, 4623, 6623]",9169,5,458,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_90_1692952603.xes,with_noise_10,,process_graphs,"[4623, 7991]","[2855, 7991]",9169,5,458,sudden,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_90_1692952603.xes,with_noise_10,,process_graphs,"[1042, 2855, 5847]","[1042, 4089, 5847]",9169,5,458,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_90_1692952603.xes,with_noise_10,,process_graphs,"[1748, 4089, 6623]","[1748, 4623, 6623]",9169,5,458,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_77_1692952527.xes,with_noise_5,,process_graphs,"[4990, 8267]","[4990, 8267, 9297, 10336]",11493,5,574,sudden,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_77_1692952527.xes,with_noise_5,,process_graphs,"[1150, 3258, 6332, 9297]","[1150, 3258, 6332]",11493,5,574,gradual_start,3,1,3,0.75,1.0,0.8571428571428571
+datasets_evaluation,log_77_1692952527.xes,with_noise_5,,process_graphs,"[2081, 3936, 7232, 10336]","[2081, 3936, 7232]",11493,5,574,gradual_end,3,1,3,0.75,1.0,0.8571428571428571
+datasets_evaluation,log_77_1692952527.xes,without_noise,,process_graphs,"[7232, 8267]","[4990, 8267, 9297, 10336]",11493,5,574,sudden,1,1,4,0.5,0.25,0.3333333333333333
+datasets_evaluation,log_77_1692952527.xes,without_noise,,process_graphs,"[1150, 3258, 4990, 9297]","[1150, 3258, 6332]",11493,5,574,gradual_start,2,2,3,0.5,0.6666666666666666,0.5714285714285715
+datasets_evaluation,log_77_1692952527.xes,without_noise,,process_graphs,"[2081, 3936, 6332, 10336]","[2081, 3936, 7232]",11493,5,574,gradual_end,2,2,3,0.5,0.6666666666666666,0.5714285714285715
+datasets_evaluation,log_77_1692952527.xes,with_noise_10,,process_graphs,"[4990, 8267]","[4990, 8267, 9297, 10336]",11493,5,574,sudden,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_77_1692952527.xes,with_noise_10,,process_graphs,"[1150, 3258, 6332, 9297]","[1150, 3258, 6332]",11493,5,574,gradual_start,3,1,3,0.75,1.0,0.8571428571428571
+datasets_evaluation,log_77_1692952527.xes,with_noise_10,,process_graphs,"[2081, 3936, 7232, 10336]","[2081, 3936, 7232]",11493,5,574,gradual_end,3,1,3,0.75,1.0,0.8571428571428571
+datasets_evaluation,log_32_1692952308.xes,with_noise_5,,process_graphs,[11599],[11599],12715,5,635,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_32_1692952308.xes,with_noise_5,,process_graphs,"[1486, 3660, 5709, 7907, 9625]","[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_32_1692952308.xes,with_noise_5,,process_graphs,"[2272, 4340, 6587, 8621, 10324]","[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_32_1692952308.xes,without_noise,,process_graphs,"[7907, 8621, 11599]",[11599],12715,5,635,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_32_1692952308.xes,without_noise,,process_graphs,"[1486, 3660, 5709, 9625]","[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_32_1692952308.xes,without_noise,,process_graphs,"[2272, 4340, 6587, 10324]","[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_32_1692952308.xes,with_noise_10,,process_graphs,"[7907, 8621, 11599]",[11599],12715,5,635,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_32_1692952308.xes,with_noise_10,,process_graphs,"[1486, 3660, 5709, 9625]","[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_32_1692952308.xes,with_noise_10,,process_graphs,"[2272, 4340, 6587, 10324]","[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_19_1692952228.xes,with_noise_5,,process_graphs,"[3492, 7050]","[3492, 7050]",8136,5,406,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,with_noise_5,,process_graphs,"[1474, 4788]","[1474, 4788]",8136,5,406,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,with_noise_5,,process_graphs,"[2389, 5647]","[2389, 5647]",8136,5,406,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,without_noise,,process_graphs,"[3492, 7050]","[3492, 7050]",8136,5,406,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,without_noise,,process_graphs,"[1474, 4788]","[1474, 4788]",8136,5,406,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,without_noise,,process_graphs,"[2389, 5647]","[2389, 5647]",8136,5,406,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_19_1692952228.xes,with_noise_10,,process_graphs,[],"[3492, 7050]",8136,5,406,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_19_1692952228.xes,with_noise_10,,process_graphs,"[1474, 3492, 5647]","[1474, 4788]",8136,5,406,gradual_start,1,2,2,0.3333333333333333,0.5,0.4
+datasets_evaluation,log_19_1692952228.xes,with_noise_10,,process_graphs,"[2389, 4788, 7050]","[2389, 5647]",8136,5,406,gradual_end,1,2,2,0.3333333333333333,0.5,0.4
+datasets_evaluation,log_6_1692952173.xes,with_noise_5,,process_graphs,"[3342, 8196, 9350]","[3342, 6173, 9350]",10604,5,530,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_6_1692952173.xes,with_noise_5,,process_graphs,"[1350, 4346, 6173]","[1350, 4346, 7280]",10604,5,530,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_6_1692952173.xes,with_noise_5,,process_graphs,"[1920, 5008, 7280]","[1920, 5008, 8196]",10604,5,530,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_6_1692952173.xes,without_noise,,process_graphs,"[5008, 6173, 7280, 8196, 9350]","[3342, 6173, 9350]",10604,5,530,sudden,2,3,3,0.4,0.6666666666666666,0.5
+datasets_evaluation,log_6_1692952173.xes,without_noise,,process_graphs,"[1350, 3342]","[1350, 4346, 7280]",10604,5,530,gradual_start,1,1,3,0.5,0.3333333333333333,0.4
+datasets_evaluation,log_6_1692952173.xes,without_noise,,process_graphs,"[1920, 4346]","[1920, 5008, 8196]",10604,5,530,gradual_end,1,1,3,0.5,0.3333333333333333,0.4
+datasets_evaluation,log_6_1692952173.xes,with_noise_10,,process_graphs,"[5008, 6173, 9350]","[3342, 6173, 9350]",10604,5,530,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_6_1692952173.xes,with_noise_10,,process_graphs,"[1350, 3342, 7280]","[1350, 4346, 7280]",10604,5,530,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_6_1692952173.xes,with_noise_10,,process_graphs,"[1920, 4346, 8196]","[1920, 5008, 8196]",10604,5,530,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_20_1692952238.xes,with_noise_5,,process_graphs,"[5484, 6787, 8017, 9381, 10872, 13833]","[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,with_noise_5,,process_graphs,"[1357, 3482, 11904]","[1357, 3482, 11904]",15047,5,752,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,with_noise_5,,process_graphs,"[2105, 4422, 12802]","[2105, 4422, 12802]",15047,5,752,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,without_noise,,process_graphs,"[5484, 6787, 8017, 9381, 10872, 13833]","[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,without_noise,,process_graphs,"[1357, 3482, 11904]","[1357, 3482, 11904]",15047,5,752,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,without_noise,,process_graphs,"[2105, 4422, 12802]","[2105, 4422, 12802]",15047,5,752,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,with_noise_10,,process_graphs,"[5484, 6787, 8017, 9381, 10872, 13833]","[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,with_noise_10,,process_graphs,"[1357, 3482, 11904]","[1357, 3482, 11904]",15047,5,752,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_20_1692952238.xes,with_noise_10,,process_graphs,"[2105, 4422, 12802]","[2105, 4422, 12802]",15047,5,752,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,with_noise_5,,process_graphs,[],[],3073,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_3_1692952167.xes,with_noise_5,,process_graphs,[1035],[1035],3073,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,with_noise_5,,process_graphs,[1760],[1760],3073,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,without_noise,,process_graphs,[],[],3073,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_3_1692952167.xes,without_noise,,process_graphs,[1035],[1035],3073,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,without_noise,,process_graphs,[1760],[1760],3073,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,with_noise_10,,process_graphs,[],[],3073,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_3_1692952167.xes,with_noise_10,,process_graphs,[1035],[1035],3073,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_3_1692952167.xes,with_noise_10,,process_graphs,[1760],[1760],3073,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_56_1692952426.xes,with_noise_5,,process_graphs,[3692],"[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,1,0,5,1.0,0.2,0.33333333333333337
+datasets_evaluation,log_56_1692952426.xes,with_noise_5,,process_graphs,"[1162, 5083, 6960, 9356]","[5083, 9356]",11366,5,568,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_56_1692952426.xes,with_noise_5,,process_graphs,"[2602, 5750, 8196, 10281]","[5750, 10281]",11366,5,568,gradual_end,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_56_1692952426.xes,without_noise,,process_graphs,[1162],"[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,1,0,5,1.0,0.2,0.33333333333333337
+datasets_evaluation,log_56_1692952426.xes,without_noise,,process_graphs,"[2602, 5083, 6960, 9356]","[5083, 9356]",11366,5,568,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_56_1692952426.xes,without_noise,,process_graphs,"[3692, 5750, 8196, 10281]","[5750, 10281]",11366,5,568,gradual_end,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_56_1692952426.xes,with_noise_10,,process_graphs,[1162],"[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,1,0,5,1.0,0.2,0.33333333333333337
+datasets_evaluation,log_56_1692952426.xes,with_noise_10,,process_graphs,"[2602, 5083, 6960, 9356]","[5083, 9356]",11366,5,568,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_56_1692952426.xes,with_noise_10,,process_graphs,"[3692, 5750, 8196, 10281]","[5750, 10281]",11366,5,568,gradual_end,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_12_1692952196.xes,with_noise_5,,process_graphs,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_12_1692952196.xes,with_noise_5,,process_graphs,"[1187, 3311, 5376]","[1187, 3311, 5376]",7548,5,377,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_12_1692952196.xes,with_noise_5,,process_graphs,"[2142, 3901, 6349]","[2142, 3901, 6349]",7548,5,377,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_12_1692952196.xes,without_noise,,process_graphs,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_12_1692952196.xes,without_noise,,process_graphs,"[1187, 3311, 5376]","[1187, 3311, 5376]",7548,5,377,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_12_1692952196.xes,without_noise,,process_graphs,"[2142, 3901, 6349]","[2142, 3901, 6349]",7548,5,377,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_12_1692952196.xes,with_noise_10,,process_graphs,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_12_1692952196.xes,with_noise_10,,process_graphs,"[1187, 3311, 5376]","[1187, 3311, 5376]",7548,5,377,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_12_1692952196.xes,with_noise_10,,process_graphs,"[2142, 3901, 6349]","[2142, 3901, 6349]",7548,5,377,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,with_noise_5,,process_graphs,[],[],3502,5,175,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_58_1692952437.xes,with_noise_5,,process_graphs,[1394],[1394],3502,5,175,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,with_noise_5,,process_graphs,[2035],[2035],3502,5,175,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,without_noise,,process_graphs,[],[],3502,5,175,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_58_1692952437.xes,without_noise,,process_graphs,[1394],[1394],3502,5,175,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,without_noise,,process_graphs,[2035],[2035],3502,5,175,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,with_noise_10,,process_graphs,[],[],3502,5,175,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_58_1692952437.xes,with_noise_10,,process_graphs,[1394],[1394],3502,5,175,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_58_1692952437.xes,with_noise_10,,process_graphs,[2035],[2035],3502,5,175,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,with_noise_5,,process_graphs,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_75_1692952522.xes,with_noise_5,,process_graphs,[1388],[1388],3495,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,with_noise_5,,process_graphs,[2031],[2031],3495,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,without_noise,,process_graphs,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_75_1692952522.xes,without_noise,,process_graphs,[1388],[1388],3495,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,without_noise,,process_graphs,[2031],[2031],3495,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,with_noise_10,,process_graphs,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_75_1692952522.xes,with_noise_10,,process_graphs,[1388],[1388],3495,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_75_1692952522.xes,with_noise_10,,process_graphs,[2031],[2031],3495,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_62_1692952457.xes,with_noise_5,,process_graphs,[],[],9616,5,480,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_62_1692952457.xes,with_noise_5,,process_graphs,"[1344, 3301, 5614, 7639]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_62_1692952457.xes,with_noise_5,,process_graphs,"[2257, 4214, 6547, 8311]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_62_1692952457.xes,without_noise,,process_graphs,"[5614, 6547, 7639, 8311]",[],9616,5,480,sudden,0,4,0,0.0,0.0,
+datasets_evaluation,log_62_1692952457.xes,without_noise,,process_graphs,"[1344, 3301]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_62_1692952457.xes,without_noise,,process_graphs,"[2257, 4214]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_62_1692952457.xes,with_noise_10,,process_graphs,[],[],9616,5,480,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_62_1692952457.xes,with_noise_10,,process_graphs,"[1344, 3301, 5614, 7639]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_62_1692952457.xes,with_noise_10,,process_graphs,"[2257, 4214, 6547, 8311]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,with_noise_5,,process_graphs,[3948],[3948],7168,5,358,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,with_noise_5,,process_graphs,"[1464, 5054]","[1464, 5054]",7168,5,358,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,with_noise_5,,process_graphs,"[2463, 5848]","[2463, 5848]",7168,5,358,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,without_noise,,process_graphs,[3948],[3948],7168,5,358,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,without_noise,,process_graphs,"[1464, 5054]","[1464, 5054]",7168,5,358,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,without_noise,,process_graphs,"[2463, 5848]","[2463, 5848]",7168,5,358,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_27_1692952285.xes,with_noise_10,,process_graphs,"[3948, 5054, 5848]",[3948],7168,5,358,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_27_1692952285.xes,with_noise_10,,process_graphs,[1464],"[1464, 5054]",7168,5,358,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_27_1692952285.xes,with_noise_10,,process_graphs,[2463],"[2463, 5848]",7168,5,358,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_87_1692952585.xes,with_noise_5,,process_graphs,[5393],[1372],8852,5,442,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_87_1692952585.xes,with_noise_5,,process_graphs,"[1372, 3391, 6760]","[2863, 4735, 6760]",8852,5,442,gradual_start,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_87_1692952585.xes,with_noise_5,,process_graphs,"[2863, 4735, 7388]","[3391, 5393, 7388]",8852,5,442,gradual_end,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_87_1692952585.xes,without_noise,,process_graphs,"[1372, 2863, 3391, 4735, 5393, 6760, 7388]",[1372],8852,5,442,sudden,1,6,1,0.14285714285714285,1.0,0.25
+datasets_evaluation,log_87_1692952585.xes,without_noise,,process_graphs,[],"[2863, 4735, 6760]",8852,5,442,gradual_start,0,0,3,0.0,0.0,
+datasets_evaluation,log_87_1692952585.xes,without_noise,,process_graphs,[],"[3391, 5393, 7388]",8852,5,442,gradual_end,0,0,3,0.0,0.0,
+datasets_evaluation,log_87_1692952585.xes,with_noise_10,,process_graphs,[7388],[1372],8852,5,442,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_87_1692952585.xes,with_noise_10,,process_graphs,"[1372, 3391, 5393]","[2863, 4735, 6760]",8852,5,442,gradual_start,0,3,3,0.0,0.0,
+datasets_evaluation,log_87_1692952585.xes,with_noise_10,,process_graphs,"[2863, 4735, 6760]","[3391, 5393, 7388]",8852,5,442,gradual_end,0,3,3,0.0,0.0,
+datasets_evaluation,log_14_1692952206.xes,with_noise_5,,process_graphs,"[5113, 6441, 7617, 8917]","[5113, 6441, 7617, 8917]",10369,5,518,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_14_1692952206.xes,with_noise_5,,process_graphs,"[1181, 3186]","[1181, 3186]",10369,5,518,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_14_1692952206.xes,with_noise_5,,process_graphs,"[2047, 3975]","[2047, 3975]",10369,5,518,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_14_1692952206.xes,without_noise,,process_graphs,"[3186, 3975, 5113, 6441, 7617, 8917]","[5113, 6441, 7617, 8917]",10369,5,518,sudden,4,2,4,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_14_1692952206.xes,without_noise,,process_graphs,[1181],"[1181, 3186]",10369,5,518,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_14_1692952206.xes,without_noise,,process_graphs,[2047],"[2047, 3975]",10369,5,518,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_14_1692952206.xes,with_noise_10,,process_graphs,"[5113, 6441, 7617, 8917]","[5113, 6441, 7617, 8917]",10369,5,518,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_14_1692952206.xes,with_noise_10,,process_graphs,"[1181, 3186]","[1181, 3186]",10369,5,518,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_14_1692952206.xes,with_noise_10,,process_graphs,"[2047, 3975]","[2047, 3975]",10369,5,518,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_5,,process_graphs,[1326],[1326],6437,5,321,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_5,,process_graphs,"[2439, 4414]","[2439, 4414]",6437,5,321,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_5,,process_graphs,"[3162, 5355]","[3162, 5355]",6437,5,321,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,without_noise,,process_graphs,[1326],[1326],6437,5,321,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,without_noise,,process_graphs,"[2439, 4414]","[2439, 4414]",6437,5,321,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,without_noise,,process_graphs,"[3162, 5355]","[3162, 5355]",6437,5,321,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_10,,process_graphs,[1326],[1326],6437,5,321,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_10,,process_graphs,"[2439, 4414]","[2439, 4414]",6437,5,321,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_65_1692952464.xes,with_noise_10,,process_graphs,"[3162, 5355]","[3162, 5355]",6437,5,321,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,with_noise_5,,process_graphs,[3547],[3547],11091,5,554,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,with_noise_5,,process_graphs,"[1161, 4627, 6514, 8737]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,with_noise_5,,process_graphs,"[2070, 5403, 7405, 9638]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,without_noise,,process_graphs,"[3547, 6514, 7405]",[3547],11091,5,554,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_98_1692952636.xes,without_noise,,process_graphs,"[1161, 4627, 8737]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_98_1692952636.xes,without_noise,,process_graphs,"[2070, 5403, 9638]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_98_1692952636.xes,with_noise_10,,process_graphs,[3547],[3547],11091,5,554,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,with_noise_10,,process_graphs,"[1161, 4627, 6514, 8737]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_98_1692952636.xes,with_noise_10,,process_graphs,"[2070, 5403, 7405, 9638]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_37_1692952363.xes,with_noise_5,,process_graphs,"[1282, 2321]","[1282, 2321]",3605,5,180,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_37_1692952363.xes,with_noise_5,,process_graphs,[],[],3605,5,180,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,with_noise_5,,process_graphs,[],[],3605,5,180,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,without_noise,,process_graphs,[],"[1282, 2321]",3605,5,180,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,without_noise,,process_graphs,[1282],[],3605,5,180,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,without_noise,,process_graphs,[2321],[],3605,5,180,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,with_noise_10,,process_graphs,"[1282, 2321]","[1282, 2321]",3605,5,180,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_37_1692952363.xes,with_noise_10,,process_graphs,[],[],3605,5,180,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_37_1692952363.xes,with_noise_10,,process_graphs,[],[],3605,5,180,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_93_1692952613.xes,with_noise_5,,process_graphs,"[2739, 6443]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_93_1692952613.xes,with_noise_5,,process_graphs,"[1019, 4083]",[1019],7645,5,382,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_93_1692952613.xes,with_noise_5,,process_graphs,"[1564, 5315]",[1564],7645,5,382,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_93_1692952613.xes,without_noise,,process_graphs,"[2739, 4083, 5315, 6443]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_93_1692952613.xes,without_noise,,process_graphs,[1019],[1019],7645,5,382,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_93_1692952613.xes,without_noise,,process_graphs,[1564],[1564],7645,5,382,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_93_1692952613.xes,with_noise_10,,process_graphs,"[2739, 4083, 5315, 6443]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_93_1692952613.xes,with_noise_10,,process_graphs,[1019],[1019],7645,5,382,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_93_1692952613.xes,with_noise_10,,process_graphs,[1564],[1564],7645,5,382,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_5,,process_graphs,[1211],[1211],6290,5,314,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_5,,process_graphs,"[2415, 4190]","[2415, 4190]",6290,5,314,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_5,,process_graphs,"[3134, 5042]","[3134, 5042]",6290,5,314,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,without_noise,,process_graphs,[1211],[1211],6290,5,314,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,without_noise,,process_graphs,"[2415, 4190]","[2415, 4190]",6290,5,314,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,without_noise,,process_graphs,"[3134, 5042]","[3134, 5042]",6290,5,314,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_10,,process_graphs,[1211],[1211],6290,5,314,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_10,,process_graphs,"[2415, 4190]","[2415, 4190]",6290,5,314,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_51_1692952412.xes,with_noise_10,,process_graphs,"[3134, 5042]","[3134, 5042]",6290,5,314,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_5,,process_graphs,"[7514, 12811]","[7514, 12811]",13830,5,691,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_5,,process_graphs,"[1464, 3773, 5637, 8662, 10998]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_5,,process_graphs,"[2335, 4539, 6477, 9652, 11610]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,without_noise,,process_graphs,"[7514, 12811]","[7514, 12811]",13830,5,691,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,without_noise,,process_graphs,"[1464, 3773, 5637, 8662, 10998]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,without_noise,,process_graphs,"[2335, 4539, 6477, 9652, 11610]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_10,,process_graphs,"[7514, 12811]","[7514, 12811]",13830,5,691,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_10,,process_graphs,"[1464, 3773, 5637, 8662, 10998]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_23_1692952259.xes,with_noise_10,,process_graphs,"[2335, 4539, 6477, 9652, 11610]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_99_1692952644.xes,with_noise_5,,process_graphs,"[1091, 2218, 3016]",[1091],8290,5,414,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_99_1692952644.xes,with_noise_5,,process_graphs,"[4029, 6397]","[2218, 4029, 6397]",8290,5,414,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_99_1692952644.xes,with_noise_5,,process_graphs,"[4956, 7026]","[3016, 4956, 7026]",8290,5,414,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_99_1692952644.xes,without_noise,,process_graphs,"[1091, 2218, 3016]",[1091],8290,5,414,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_99_1692952644.xes,without_noise,,process_graphs,"[4029, 6397]","[2218, 4029, 6397]",8290,5,414,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_99_1692952644.xes,without_noise,,process_graphs,"[4956, 7026]","[3016, 4956, 7026]",8290,5,414,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_99_1692952644.xes,with_noise_10,,process_graphs,"[1091, 2218, 3016]",[1091],8290,5,414,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_99_1692952644.xes,with_noise_10,,process_graphs,"[4029, 6397]","[2218, 4029, 6397]",8290,5,414,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_99_1692952644.xes,with_noise_10,,process_graphs,"[4956, 7026]","[3016, 4956, 7026]",8290,5,414,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_78_1692952551.xes,with_noise_5,,process_graphs,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_78_1692952551.xes,with_noise_5,,process_graphs,[1057],[1057],2926,5,146,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_78_1692952551.xes,with_noise_5,,process_graphs,[1576],[1576],2926,5,146,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_78_1692952551.xes,without_noise,,process_graphs,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_78_1692952551.xes,without_noise,,process_graphs,[1057],[1057],2926,5,146,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_78_1692952551.xes,without_noise,,process_graphs,[1576],[1576],2926,5,146,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_78_1692952551.xes,with_noise_10,,process_graphs,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_78_1692952551.xes,with_noise_10,,process_graphs,[1057],[1057],2926,5,146,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_78_1692952551.xes,with_noise_10,,process_graphs,[1576],[1576],2926,5,146,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_85_1692952576.xes,with_noise_5,,process_graphs,"[5074, 8310]","[3383, 8310]",9789,5,489,sudden,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_85_1692952576.xes,with_noise_5,,process_graphs,"[1459, 3383, 6148]","[1459, 4503, 6148]",9789,5,489,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_85_1692952576.xes,with_noise_5,,process_graphs,"[1990, 4503, 6878]","[1990, 5074, 6878]",9789,5,489,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_85_1692952576.xes,without_noise,,process_graphs,"[3383, 4503, 5074, 8310]","[3383, 8310]",9789,5,489,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_85_1692952576.xes,without_noise,,process_graphs,"[1459, 6148]","[1459, 4503, 6148]",9789,5,489,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_85_1692952576.xes,without_noise,,process_graphs,"[1990, 6878]","[1990, 5074, 6878]",9789,5,489,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_85_1692952576.xes,with_noise_10,,process_graphs,"[3383, 8310]","[3383, 8310]",9789,5,489,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_85_1692952576.xes,with_noise_10,,process_graphs,"[1459, 4503, 6148]","[1459, 4503, 6148]",9789,5,489,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_85_1692952576.xes,with_noise_10,,process_graphs,"[1990, 5074, 6878]","[1990, 5074, 6878]",9789,5,489,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_5,,process_graphs,"[3004, 5989]","[3004, 5989]",9714,5,485,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_5,,process_graphs,"[1116, 4092, 7446]","[1116, 4092, 7446]",9714,5,485,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_5,,process_graphs,"[1697, 4699, 8227]","[1697, 4699, 8227]",9714,5,485,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,without_noise,,process_graphs,"[3004, 5989]","[3004, 5989]",9714,5,485,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,without_noise,,process_graphs,"[1116, 4092, 7446]","[1116, 4092, 7446]",9714,5,485,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,without_noise,,process_graphs,"[1697, 4699, 8227]","[1697, 4699, 8227]",9714,5,485,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_10,,process_graphs,"[3004, 5989]","[3004, 5989]",9714,5,485,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_10,,process_graphs,"[1116, 4092, 7446]","[1116, 4092, 7446]",9714,5,485,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_15_1692952210.xes,with_noise_10,,process_graphs,"[1697, 4699, 8227]","[1697, 4699, 8227]",9714,5,485,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_66_1692952466.xes,with_noise_5,,process_graphs,"[3125, 6189, 11494]","[3125, 8601, 11494]",16467,5,823,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_66_1692952466.xes,with_noise_5,,process_graphs,"[1333, 4597, 7122, 9725, 12957, 14782]","[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_66_1692952466.xes,with_noise_5,,process_graphs,"[1858, 5145, 8601, 10332, 13775, 15396]","[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_66_1692952466.xes,without_noise,,process_graphs,"[3125, 6189, 11494]","[3125, 8601, 11494]",16467,5,823,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_66_1692952466.xes,without_noise,,process_graphs,"[1333, 4597, 7122, 9725, 12957, 14782]","[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_66_1692952466.xes,without_noise,,process_graphs,"[1858, 5145, 8601, 10332, 13775, 15396]","[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_66_1692952466.xes,with_noise_10,,process_graphs,"[3125, 6189, 11494]","[3125, 8601, 11494]",16467,5,823,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_66_1692952466.xes,with_noise_10,,process_graphs,"[1333, 4597, 7122, 9725, 12957, 14782]","[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_66_1692952466.xes,with_noise_10,,process_graphs,"[1858, 5145, 8601, 10332, 13775, 15396]","[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_52_1692952415.xes,with_noise_5,,process_graphs,[1490],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_52_1692952415.xes,with_noise_5,,process_graphs,[2522],[],4711,5,235,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_52_1692952415.xes,with_noise_5,,process_graphs,[3523],[],4711,5,235,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_52_1692952415.xes,without_noise,,process_graphs,[1490],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_52_1692952415.xes,without_noise,,process_graphs,[2522],[],4711,5,235,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_52_1692952415.xes,without_noise,,process_graphs,[3523],[],4711,5,235,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_52_1692952415.xes,with_noise_10,,process_graphs,[1490],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_52_1692952415.xes,with_noise_10,,process_graphs,[2522],[],4711,5,235,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_52_1692952415.xes,with_noise_10,,process_graphs,[3523],[],4711,5,235,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_79_1692952552.xes,with_noise_5,,process_graphs,[],"[1364, 2681]",5651,5,282,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_79_1692952552.xes,with_noise_5,,process_graphs,"[1364, 3924]",[3924],5651,5,282,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_79_1692952552.xes,with_noise_5,,process_graphs,"[2681, 4512]",[4512],5651,5,282,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_79_1692952552.xes,without_noise,,process_graphs,"[1364, 2681, 3924, 4512]","[1364, 2681]",5651,5,282,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_79_1692952552.xes,without_noise,,process_graphs,[],[3924],5651,5,282,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_79_1692952552.xes,without_noise,,process_graphs,[],[4512],5651,5,282,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_79_1692952552.xes,with_noise_10,,process_graphs,[],"[1364, 2681]",5651,5,282,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_79_1692952552.xes,with_noise_10,,process_graphs,"[1364, 3924]",[3924],5651,5,282,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_79_1692952552.xes,with_noise_10,,process_graphs,"[2681, 4512]",[4512],5651,5,282,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_39_1692952369.xes,with_noise_5,,process_graphs,"[1365, 4753]","[1365, 4753]",6145,5,307,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,with_noise_5,,process_graphs,[2662],[2662],6145,5,307,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,with_noise_5,,process_graphs,[3350],[3350],6145,5,307,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,without_noise,,process_graphs,"[1365, 4753]","[1365, 4753]",6145,5,307,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,without_noise,,process_graphs,[2662],[2662],6145,5,307,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,without_noise,,process_graphs,[3350],[3350],6145,5,307,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,with_noise_10,,process_graphs,"[1365, 4753]","[1365, 4753]",6145,5,307,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,with_noise_10,,process_graphs,[2662],[2662],6145,5,307,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_39_1692952369.xes,with_noise_10,,process_graphs,[3350],[3350],6145,5,307,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,with_noise_5,,process_graphs,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_100_1692952649.xes,with_noise_5,,process_graphs,[1399],[1399],3391,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,with_noise_5,,process_graphs,[2176],[2176],3391,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,without_noise,,process_graphs,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_100_1692952649.xes,without_noise,,process_graphs,[1399],[1399],3391,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,without_noise,,process_graphs,[2176],[2176],3391,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,with_noise_10,,process_graphs,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_100_1692952649.xes,with_noise_10,,process_graphs,[1399],[1399],3391,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_100_1692952649.xes,with_noise_10,,process_graphs,[2176],[2176],3391,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_80_1692952554.xes,with_noise_5,,process_graphs,[1043],[1043],5487,5,274,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_80_1692952554.xes,with_noise_5,,process_graphs,"[2139, 3922]","[2139, 3922]",5487,5,274,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_80_1692952554.xes,with_noise_5,,process_graphs,"[2799, 4435]","[2799, 4435]",5487,5,274,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_80_1692952554.xes,without_noise,,process_graphs,"[1043, 2139, 2799, 3922, 4435]",[1043],5487,5,274,sudden,1,4,1,0.2,1.0,0.33333333333333337
+datasets_evaluation,log_80_1692952554.xes,without_noise,,process_graphs,[],"[2139, 3922]",5487,5,274,gradual_start,0,0,2,0.0,0.0,
+datasets_evaluation,log_80_1692952554.xes,without_noise,,process_graphs,[],"[2799, 4435]",5487,5,274,gradual_end,0,0,2,0.0,0.0,
+datasets_evaluation,log_80_1692952554.xes,with_noise_10,,process_graphs,[4435],[1043],5487,5,274,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_80_1692952554.xes,with_noise_10,,process_graphs,"[1043, 2799]","[2139, 3922]",5487,5,274,gradual_start,0,2,2,0.0,0.0,
+datasets_evaluation,log_80_1692952554.xes,with_noise_10,,process_graphs,"[2139, 3922]","[2799, 4435]",5487,5,274,gradual_end,0,2,2,0.0,0.0,
+datasets_evaluation,log_11_1692952195.xes,with_noise_5,,process_graphs,[],[],3059,5,152,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_11_1692952195.xes,with_noise_5,,process_graphs,[1228],[1228],3059,5,152,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_11_1692952195.xes,with_noise_5,,process_graphs,[1853],[1853],3059,5,152,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_11_1692952195.xes,without_noise,,process_graphs,[],[],3059,5,152,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_11_1692952195.xes,without_noise,,process_graphs,[1228],[1228],3059,5,152,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_11_1692952195.xes,without_noise,,process_graphs,[1853],[1853],3059,5,152,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_11_1692952195.xes,with_noise_10,,process_graphs,[],[],3059,5,152,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_11_1692952195.xes,with_noise_10,,process_graphs,[1228],[1228],3059,5,152,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_11_1692952195.xes,with_noise_10,,process_graphs,[1853],[1853],3059,5,152,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,with_noise_5,,process_graphs,"[1140, 2294, 3652, 5073]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,with_noise_5,,process_graphs,[6291],[6291],8345,5,417,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,with_noise_5,,process_graphs,[6948],[6948],8345,5,417,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,without_noise,,process_graphs,"[1140, 5073]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_83_1692952563.xes,without_noise,,process_graphs,"[2294, 6291]",[6291],8345,5,417,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_83_1692952563.xes,without_noise,,process_graphs,"[3652, 6948]",[6948],8345,5,417,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_83_1692952563.xes,with_noise_10,,process_graphs,"[1140, 2294, 3652, 5073]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,with_noise_10,,process_graphs,[6291],[6291],8345,5,417,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_83_1692952563.xes,with_noise_10,,process_graphs,[6948],[6948],8345,5,417,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_5,,process_graphs,[1496],[1496],10548,5,527,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_5,,process_graphs,"[2990, 4700, 6515, 8576]","[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_5,,process_graphs,"[3497, 5462, 7455, 9153]","[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,without_noise,,process_graphs,[1496],[1496],10548,5,527,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,without_noise,,process_graphs,"[2990, 4700, 6515, 8576]","[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,without_noise,,process_graphs,"[3497, 5462, 7455, 9153]","[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_10,,process_graphs,[1496],[1496],10548,5,527,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_10,,process_graphs,"[2990, 4700, 6515, 8576]","[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_92_1692952610.xes,with_noise_10,,process_graphs,"[3497, 5462, 7455, 9153]","[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_69_1692952502.xes,with_noise_5,,process_graphs,"[3497, 4638, 5779, 6664, 7725]","[3497, 4638, 7725]",11125,5,556,sudden,3,2,3,0.6,1.0,0.7499999999999999
+datasets_evaluation,log_69_1692952502.xes,with_noise_5,,process_graphs,"[1487, 9125]","[1487, 5779, 9125]",11125,5,556,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_69_1692952502.xes,with_noise_5,,process_graphs,"[2098, 9901]","[2098, 6664, 9901]",11125,5,556,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_69_1692952502.xes,without_noise,,process_graphs,"[1487, 4638, 5779]","[3497, 4638, 7725]",11125,5,556,sudden,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_69_1692952502.xes,without_noise,,process_graphs,"[2098, 6664, 9125]","[1487, 5779, 9125]",11125,5,556,gradual_start,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_69_1692952502.xes,without_noise,,process_graphs,"[3497, 7725, 9901]","[2098, 6664, 9901]",11125,5,556,gradual_end,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_69_1692952502.xes,with_noise_10,,process_graphs,"[3497, 4638, 7725]","[3497, 4638, 7725]",11125,5,556,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_69_1692952502.xes,with_noise_10,,process_graphs,"[1487, 5779, 9125]","[1487, 5779, 9125]",11125,5,556,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_69_1692952502.xes,with_noise_10,,process_graphs,"[2098, 6664, 9901]","[2098, 6664, 9901]",11125,5,556,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_50_1692952409.xes,with_noise_5,,process_graphs,"[1116, 2317, 3370, 4443, 5099]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,3,2,5,0.6,0.6,0.6
+datasets_evaluation,log_50_1692952409.xes,with_noise_5,,process_graphs,[6419],[4443],9027,5,451,gradual_start,0,1,1,0.0,0.0,
+datasets_evaluation,log_50_1692952409.xes,with_noise_5,,process_graphs,[7919],[5099],9027,5,451,gradual_end,0,1,1,0.0,0.0,
+datasets_evaluation,log_50_1692952409.xes,without_noise,,process_graphs,"[1116, 2317, 3370, 4443, 5099]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,3,2,5,0.6,0.6,0.6
+datasets_evaluation,log_50_1692952409.xes,without_noise,,process_graphs,[6419],[4443],9027,5,451,gradual_start,0,1,1,0.0,0.0,
+datasets_evaluation,log_50_1692952409.xes,without_noise,,process_graphs,[7919],[5099],9027,5,451,gradual_end,0,1,1,0.0,0.0,
+datasets_evaluation,log_50_1692952409.xes,with_noise_10,,process_graphs,"[1116, 2317, 3370, 4443, 5099]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,3,2,5,0.6,0.6,0.6
+datasets_evaluation,log_50_1692952409.xes,with_noise_10,,process_graphs,[6419],[4443],9027,5,451,gradual_start,0,1,1,0.0,0.0,
+datasets_evaluation,log_50_1692952409.xes,with_noise_10,,process_graphs,[7919],[5099],9027,5,451,gradual_end,0,1,1,0.0,0.0,
+datasets_evaluation,log_72_1692952515.xes,with_noise_5,,process_graphs,"[1301, 4162, 5434, 6322, 7584, 8880, 10111]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,5,2,5,0.7142857142857143,1.0,0.8333333333333333
+datasets_evaluation,log_72_1692952515.xes,with_noise_5,,process_graphs,[2400],"[2400, 5434]",11337,5,566,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_72_1692952515.xes,with_noise_5,,process_graphs,[3024],"[3024, 6322]",11337,5,566,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_72_1692952515.xes,without_noise,,process_graphs,"[1301, 4162, 7584, 8880, 10111]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_72_1692952515.xes,without_noise,,process_graphs,"[2400, 5434]","[2400, 5434]",11337,5,566,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_72_1692952515.xes,without_noise,,process_graphs,"[3024, 6322]","[3024, 6322]",11337,5,566,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_72_1692952515.xes,with_noise_10,,process_graphs,"[1301, 4162, 5434, 6322, 7584, 8880, 10111]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,5,2,5,0.7142857142857143,1.0,0.8333333333333333
+datasets_evaluation,log_72_1692952515.xes,with_noise_10,,process_graphs,[2400],"[2400, 5434]",11337,5,566,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_72_1692952515.xes,with_noise_10,,process_graphs,[3024],"[3024, 6322]",11337,5,566,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_88_1692952587.xes,with_noise_5,,process_graphs,[],[],5245,5,262,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_88_1692952587.xes,with_noise_5,,process_graphs,"[1366, 3182]","[1366, 3182]",5245,5,262,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_88_1692952587.xes,with_noise_5,,process_graphs,"[2110, 3771]","[2110, 3771]",5245,5,262,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_88_1692952587.xes,without_noise,,process_graphs,"[1366, 2110]",[],5245,5,262,sudden,0,2,0,0.0,0.0,
+datasets_evaluation,log_88_1692952587.xes,without_noise,,process_graphs,[3182],"[1366, 3182]",5245,5,262,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_88_1692952587.xes,without_noise,,process_graphs,[3771],"[2110, 3771]",5245,5,262,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_88_1692952587.xes,with_noise_10,,process_graphs,[],[],5245,5,262,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_88_1692952587.xes,with_noise_10,,process_graphs,"[1366, 3182]","[1366, 3182]",5245,5,262,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_88_1692952587.xes,with_noise_10,,process_graphs,"[2110, 3771]","[2110, 3771]",5245,5,262,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,with_noise_5,,process_graphs,"[1079, 4492, 5972, 9293, 10347]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,with_noise_5,,process_graphs,"[2333, 6979]","[2333, 6979]",11511,5,575,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,with_noise_5,,process_graphs,"[3288, 7946]","[3288, 7946]",11511,5,575,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,without_noise,,process_graphs,"[1079, 4492, 5972, 6979, 7946, 9293, 10347]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,5,2,5,0.7142857142857143,1.0,0.8333333333333333
+datasets_evaluation,log_44_1692952384.xes,without_noise,,process_graphs,[2333],"[2333, 6979]",11511,5,575,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_44_1692952384.xes,without_noise,,process_graphs,[3288],"[3288, 7946]",11511,5,575,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_44_1692952384.xes,with_noise_10,,process_graphs,"[1079, 4492, 5972, 9293, 10347]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,with_noise_10,,process_graphs,"[2333, 6979]","[2333, 6979]",11511,5,575,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_44_1692952384.xes,with_noise_10,,process_graphs,"[3288, 7946]","[3288, 7946]",11511,5,575,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,with_noise_5,,process_graphs,"[1144, 4730]","[1144, 4730]",6037,5,301,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,with_noise_5,,process_graphs,[2334],[2334],6037,5,301,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,with_noise_5,,process_graphs,[3230],[3230],6037,5,301,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,without_noise,,process_graphs,"[1144, 2334, 3230, 4730]","[1144, 4730]",6037,5,301,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_24_1692952266.xes,without_noise,,process_graphs,[],[2334],6037,5,301,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_24_1692952266.xes,without_noise,,process_graphs,[],[3230],6037,5,301,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_24_1692952266.xes,with_noise_10,,process_graphs,"[1144, 4730]","[1144, 4730]",6037,5,301,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,with_noise_10,,process_graphs,[2334],[2334],6037,5,301,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_24_1692952266.xes,with_noise_10,,process_graphs,[3230],[3230],6037,5,301,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,with_noise_5,,process_graphs,[],[],12035,5,601,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_25_1692952268.xes,with_noise_5,,process_graphs,"[1268, 3460, 5712, 7809, 10077]","[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,with_noise_5,,process_graphs,"[1983, 4362, 6676, 8764, 10808]","[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,without_noise,,process_graphs,[],[],12035,5,601,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_25_1692952268.xes,without_noise,,process_graphs,"[1268, 3460, 5712, 7809, 10077]","[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,without_noise,,process_graphs,"[1983, 4362, 6676, 8764, 10808]","[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,with_noise_10,,process_graphs,[],[],12035,5,601,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_25_1692952268.xes,with_noise_10,,process_graphs,"[1268, 3460, 5712, 7809, 10077]","[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_25_1692952268.xes,with_noise_10,,process_graphs,"[1983, 4362, 6676, 8764, 10808]","[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_7_1692952178.xes,with_noise_5,,process_graphs,"[5681, 11681, 12486]","[5681, 6939, 8352]",18268,5,913,sudden,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_7_1692952178.xes,with_noise_5,,process_graphs,"[1311, 3605, 6939, 9584, 13960, 16422]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_7_1692952178.xes,with_noise_5,,process_graphs,"[2256, 4597, 8352, 10457, 14957, 17190]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_7_1692952178.xes,without_noise,,process_graphs,"[5681, 11681, 12486]","[5681, 6939, 8352]",18268,5,913,sudden,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_7_1692952178.xes,without_noise,,process_graphs,"[1311, 3605, 6939, 9584, 13960, 16422]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_7_1692952178.xes,without_noise,,process_graphs,"[2256, 4597, 8352, 10457, 14957, 17190]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_7_1692952178.xes,with_noise_10,,process_graphs,"[5681, 11681, 12486]","[5681, 6939, 8352]",18268,5,913,sudden,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+datasets_evaluation,log_7_1692952178.xes,with_noise_10,,process_graphs,"[1311, 3605, 6939, 9584, 13960, 16422]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_7_1692952178.xes,with_noise_10,,process_graphs,"[2256, 4597, 8352, 10457, 14957, 17190]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_28_1692952287.xes,with_noise_5,,process_graphs,"[1456, 2546, 5837]","[1456, 2546, 5837]",7138,5,356,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,with_noise_5,,process_graphs,[3808],[3808],7138,5,356,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,with_noise_5,,process_graphs,[4591],[4591],7138,5,356,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,without_noise,,process_graphs,"[1456, 2546, 5837]","[1456, 2546, 5837]",7138,5,356,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,without_noise,,process_graphs,[3808],[3808],7138,5,356,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,without_noise,,process_graphs,[4591],[4591],7138,5,356,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,with_noise_10,,process_graphs,"[1456, 2546, 5837]","[1456, 2546, 5837]",7138,5,356,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,with_noise_10,,process_graphs,[3808],[3808],7138,5,356,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_28_1692952287.xes,with_noise_10,,process_graphs,[4591],[4591],7138,5,356,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_76_1692952523.xes,with_noise_5,,process_graphs,"[3121, 4586, 5250]",[3121],8782,5,439,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_76_1692952523.xes,with_noise_5,,process_graphs,"[1179, 6506]","[1179, 4586, 6506]",8782,5,439,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_76_1692952523.xes,with_noise_5,,process_graphs,"[1765, 7495]","[1765, 5250, 7495]",8782,5,439,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_76_1692952523.xes,without_noise,,process_graphs,"[3121, 4586, 5250]",[3121],8782,5,439,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_76_1692952523.xes,without_noise,,process_graphs,"[1179, 6506]","[1179, 4586, 6506]",8782,5,439,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_76_1692952523.xes,without_noise,,process_graphs,"[1765, 7495]","[1765, 5250, 7495]",8782,5,439,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_76_1692952523.xes,with_noise_10,,process_graphs,"[3121, 4586, 7495]",[3121],8782,5,439,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_76_1692952523.xes,with_noise_10,,process_graphs,"[1179, 5250]","[1179, 4586, 6506]",8782,5,439,gradual_start,1,1,3,0.5,0.3333333333333333,0.4
+datasets_evaluation,log_76_1692952523.xes,with_noise_10,,process_graphs,"[1765, 6506]","[1765, 5250, 7495]",8782,5,439,gradual_end,1,1,3,0.5,0.3333333333333333,0.4
+datasets_evaluation,log_33_1692952312.xes,with_noise_5,,process_graphs,"[3325, 6899]","[1422, 6899]",8281,5,414,sudden,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_33_1692952312.xes,with_noise_5,,process_graphs,"[1422, 4734]","[2484, 4734]",8281,5,414,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_33_1692952312.xes,with_noise_5,,process_graphs,"[2484, 5708]","[3325, 5708]",8281,5,414,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_33_1692952312.xes,without_noise,,process_graphs,"[1422, 6899]","[1422, 6899]",8281,5,414,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_33_1692952312.xes,without_noise,,process_graphs,"[2484, 4734]","[2484, 4734]",8281,5,414,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_33_1692952312.xes,without_noise,,process_graphs,"[3325, 5708]","[3325, 5708]",8281,5,414,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_33_1692952312.xes,with_noise_10,,process_graphs,"[1422, 6899]","[1422, 6899]",8281,5,414,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_33_1692952312.xes,with_noise_10,,process_graphs,"[2484, 4734]","[2484, 4734]",8281,5,414,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_33_1692952312.xes,with_noise_10,,process_graphs,"[3325, 5708]","[3325, 5708]",8281,5,414,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_5,,process_graphs,[1165],[1165],4103,5,205,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_5,,process_graphs,[2205],[2205],4103,5,205,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_5,,process_graphs,[2867],[2867],4103,5,205,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,without_noise,,process_graphs,[1165],[1165],4103,5,205,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,without_noise,,process_graphs,[2205],[2205],4103,5,205,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,without_noise,,process_graphs,[2867],[2867],4103,5,205,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_10,,process_graphs,[1165],[1165],4103,5,205,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_10,,process_graphs,[2205],[2205],4103,5,205,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_34_1692952321.xes,with_noise_10,,process_graphs,[2867],[2867],4103,5,205,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,with_noise_5,,process_graphs,"[2868, 6404, 7812, 9139, 10570, 13397]","[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,with_noise_5,,process_graphs,"[1213, 4306, 11620]","[1213, 4306, 11620]",14473,5,723,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,with_noise_5,,process_graphs,"[1756, 5136, 12291]","[1756, 5136, 12291]",14473,5,723,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,without_noise,,process_graphs,"[2868, 6404, 7812, 9139, 10570, 13397]","[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,without_noise,,process_graphs,"[1213, 4306, 11620]","[1213, 4306, 11620]",14473,5,723,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,without_noise,,process_graphs,"[1756, 5136, 12291]","[1756, 5136, 12291]",14473,5,723,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_29_1692952298.xes,with_noise_10,,process_graphs,"[5136, 6404, 7812, 9139, 10570, 13397]","[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,5,1,6,0.8333333333333334,0.8333333333333334,0.8333333333333334
+datasets_evaluation,log_29_1692952298.xes,with_noise_10,,process_graphs,"[1213, 2868, 11620]","[1213, 4306, 11620]",14473,5,723,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_29_1692952298.xes,with_noise_10,,process_graphs,"[1756, 4306, 12291]","[1756, 5136, 12291]",14473,5,723,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_36_1692952355.xes,with_noise_5,,process_graphs,"[1333, 4416, 5763, 6390, 7822, 8817, 12843]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,2,5,5,0.2857142857142857,0.4,0.3333333333333333
+datasets_evaluation,log_36_1692952355.xes,with_noise_5,,process_graphs,"[2559, 10269, 13947]","[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,1,2,4,0.3333333333333333,0.25,0.28571428571428575
+datasets_evaluation,log_36_1692952355.xes,with_noise_5,,process_graphs,"[3693, 11730, 14938]","[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+datasets_evaluation,log_36_1692952355.xes,without_noise,,process_graphs,"[1333, 2559, 3693, 4416, 5763, 6390, 7822, 8817, 10269, 11730, 12843, 13947, 14938]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,5,8,5,0.38461538461538464,1.0,0.5555555555555556
+datasets_evaluation,log_36_1692952355.xes,without_noise,,process_graphs,[],"[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,0,0,4,0.0,0.0,
+datasets_evaluation,log_36_1692952355.xes,without_noise,,process_graphs,[],"[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,0,0,4,0.0,0.0,
+datasets_evaluation,log_36_1692952355.xes,with_noise_10,,process_graphs,"[1333, 4416, 5763, 6390, 12843]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,2,3,5,0.4,0.4,0.4000000000000001
+datasets_evaluation,log_36_1692952355.xes,with_noise_10,,process_graphs,"[2559, 7822, 10269, 13947]","[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,2,2,4,0.5,0.5,0.5
+datasets_evaluation,log_36_1692952355.xes,with_noise_10,,process_graphs,"[3693, 8817, 11730, 14938]","[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,3,1,4,0.75,0.75,0.75
+datasets_evaluation,log_59_1692952438.xes,with_noise_5,,process_graphs,"[1470, 2681]","[1470, 2681]",3999,5,199,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_59_1692952438.xes,with_noise_5,,process_graphs,[],[],3999,5,199,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_59_1692952438.xes,with_noise_5,,process_graphs,[],[],3999,5,199,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_59_1692952438.xes,without_noise,,process_graphs,"[1470, 2681]","[1470, 2681]",3999,5,199,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_59_1692952438.xes,without_noise,,process_graphs,[],[],3999,5,199,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_59_1692952438.xes,without_noise,,process_graphs,[],[],3999,5,199,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_59_1692952438.xes,with_noise_10,,process_graphs,"[1470, 2681]","[1470, 2681]",3999,5,199,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_59_1692952438.xes,with_noise_10,,process_graphs,[],[],3999,5,199,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_59_1692952438.xes,with_noise_10,,process_graphs,[],[],3999,5,199,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_68_1692952500.xes,with_noise_5,,process_graphs,"[1265, 4520, 5935]","[1265, 2633, 5935]",7110,5,355,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+datasets_evaluation,log_68_1692952500.xes,with_noise_5,,process_graphs,[2633],[3914],7110,5,355,gradual_start,0,1,1,0.0,0.0,
+datasets_evaluation,log_68_1692952500.xes,with_noise_5,,process_graphs,[3914],[4520],7110,5,355,gradual_end,0,1,1,0.0,0.0,
+datasets_evaluation,log_68_1692952500.xes,without_noise,,process_graphs,"[1265, 2633, 3914, 4520, 5935]","[1265, 2633, 5935]",7110,5,355,sudden,3,2,3,0.6,1.0,0.7499999999999999
+datasets_evaluation,log_68_1692952500.xes,without_noise,,process_graphs,[],[3914],7110,5,355,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_68_1692952500.xes,without_noise,,process_graphs,[],[4520],7110,5,355,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_68_1692952500.xes,with_noise_10,,process_graphs,"[1265, 2633, 5935]","[1265, 2633, 5935]",7110,5,355,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_68_1692952500.xes,with_noise_10,,process_graphs,[3914],[3914],7110,5,355,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_68_1692952500.xes,with_noise_10,,process_graphs,[4520],[4520],7110,5,355,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_38_1692952364.xes,with_noise_5,,process_graphs,[3000],[3000],10333,5,516,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_38_1692952364.xes,with_noise_5,,process_graphs,"[1028, 4010, 6335, 8449]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_38_1692952364.xes,with_noise_5,,process_graphs,"[1851, 4915, 7206, 9115]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_38_1692952364.xes,without_noise,,process_graphs,"[3000, 4010, 4915]",[3000],10333,5,516,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_38_1692952364.xes,without_noise,,process_graphs,"[1028, 6335, 8449]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_38_1692952364.xes,without_noise,,process_graphs,"[1851, 7206, 9115]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_38_1692952364.xes,with_noise_10,,process_graphs,"[3000, 4010, 4915]",[3000],10333,5,516,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_38_1692952364.xes,with_noise_10,,process_graphs,"[1028, 6335, 8449]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_38_1692952364.xes,with_noise_10,,process_graphs,"[1851, 7206, 9115]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_95_1692952617.xes,with_noise_5,,process_graphs,"[1156, 1959, 2970, 6797, 9689, 11170, 11993]","[2970, 4425, 5628]",13236,5,661,sudden,1,6,3,0.14285714285714285,0.3333333333333333,0.2
+datasets_evaluation,log_95_1692952617.xes,with_noise_5,,process_graphs,"[4425, 7689]","[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,0,2,4,0.0,0.0,
+datasets_evaluation,log_95_1692952617.xes,with_noise_5,,process_graphs,"[5628, 9067]","[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,1,1,4,0.5,0.25,0.3333333333333333
+datasets_evaluation,log_95_1692952617.xes,without_noise,,process_graphs,"[1156, 1959, 5628, 6797, 11993]","[2970, 4425, 5628]",13236,5,661,sudden,1,4,3,0.2,0.3333333333333333,0.25
+datasets_evaluation,log_95_1692952617.xes,without_noise,,process_graphs,"[2970, 7689, 9689]","[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,1,2,4,0.3333333333333333,0.25,0.28571428571428575
+datasets_evaluation,log_95_1692952617.xes,without_noise,,process_graphs,"[4425, 9067, 11170]","[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,1,2,4,0.3333333333333333,0.25,0.28571428571428575
+datasets_evaluation,log_95_1692952617.xes,with_noise_10,,process_graphs,"[1156, 1959, 2970, 9067, 9689, 11170, 11993]","[2970, 4425, 5628]",13236,5,661,sudden,1,6,3,0.14285714285714285,0.3333333333333333,0.2
+datasets_evaluation,log_95_1692952617.xes,with_noise_10,,process_graphs,"[4425, 6797]","[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,1,1,4,0.5,0.25,0.3333333333333333
+datasets_evaluation,log_95_1692952617.xes,with_noise_10,,process_graphs,"[5628, 7689]","[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,1,1,4,0.5,0.25,0.3333333333333333
+datasets_evaluation,log_60_1692952441.xes,with_noise_5,,process_graphs,"[2868, 3524, 5017, 8819, 10127]","[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,3,2,5,0.6,0.6,0.6
+datasets_evaluation,log_60_1692952441.xes,with_noise_5,,process_graphs,"[1176, 6406]","[1176, 2868]",11342,5,567,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_60_1692952441.xes,with_noise_5,,process_graphs,"[1816, 7452]","[1816, 3524]",11342,5,567,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_60_1692952441.xes,without_noise,,process_graphs,"[2868, 3524, 5017, 6406, 7452]","[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,3,2,5,0.6,0.6,0.6
+datasets_evaluation,log_60_1692952441.xes,without_noise,,process_graphs,"[1176, 8819]","[1176, 2868]",11342,5,567,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_60_1692952441.xes,without_noise,,process_graphs,"[1816, 10127]","[1816, 3524]",11342,5,567,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_60_1692952441.xes,with_noise_10,,process_graphs,[2868],"[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,0,1,5,0.0,0.0,
+datasets_evaluation,log_60_1692952441.xes,with_noise_10,,process_graphs,"[1176, 3524, 6406, 8819]","[1176, 2868]",11342,5,567,gradual_start,1,3,2,0.25,0.5,0.3333333333333333
+datasets_evaluation,log_60_1692952441.xes,with_noise_10,,process_graphs,"[1816, 5017, 7452, 10127]","[1816, 3524]",11342,5,567,gradual_end,1,3,2,0.25,0.5,0.3333333333333333
+datasets_evaluation,log_9_1692952188.xes,with_noise_5,,process_graphs,[1136],[1136],6292,5,314,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,with_noise_5,,process_graphs,"[2234, 4299]","[2234, 4299]",6292,5,314,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,with_noise_5,,process_graphs,"[3136, 4974]","[3136, 4974]",6292,5,314,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,without_noise,,process_graphs,[1136],[1136],6292,5,314,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,without_noise,,process_graphs,"[2234, 4299]","[2234, 4299]",6292,5,314,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,without_noise,,process_graphs,"[3136, 4974]","[3136, 4974]",6292,5,314,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_9_1692952188.xes,with_noise_10,,process_graphs,[3136],[1136],6292,5,314,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_9_1692952188.xes,with_noise_10,,process_graphs,"[1136, 4299]","[2234, 4299]",6292,5,314,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_9_1692952188.xes,with_noise_10,,process_graphs,"[2234, 4974]","[3136, 4974]",6292,5,314,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_35_1692952322.xes,with_noise_5,,process_graphs,"[6341, 7205]","[1452, 4954]",14533,5,726,sudden,0,2,2,0.0,0.0,
+datasets_evaluation,log_35_1692952322.xes,with_noise_5,,process_graphs,"[1452, 3554, 8282, 10355, 12328]","[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,4,1,5,0.8,0.8,0.8000000000000002
+datasets_evaluation,log_35_1692952322.xes,with_noise_5,,process_graphs,"[2862, 4954, 8926, 11253, 13284]","[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,4,1,5,0.8,0.8,0.8000000000000002
+datasets_evaluation,log_35_1692952322.xes,without_noise,,process_graphs,"[3554, 4954, 6341, 7205, 8282, 8926]","[1452, 4954]",14533,5,726,sudden,1,5,2,0.16666666666666666,0.5,0.25
+datasets_evaluation,log_35_1692952322.xes,without_noise,,process_graphs,"[1452, 10355, 12328]","[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,2,1,5,0.6666666666666666,0.4,0.5
+datasets_evaluation,log_35_1692952322.xes,without_noise,,process_graphs,"[2862, 11253, 13284]","[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,3,0,5,1.0,0.6,0.7499999999999999
+datasets_evaluation,log_35_1692952322.xes,with_noise_10,,process_graphs,[],"[1452, 4954]",14533,5,726,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_35_1692952322.xes,with_noise_10,,process_graphs,"[1452, 3554, 6341, 8282, 10355, 12328]","[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,5,1,5,0.8333333333333334,1.0,0.9090909090909091
+datasets_evaluation,log_35_1692952322.xes,with_noise_10,,process_graphs,"[2862, 4954, 7205, 8926, 11253, 13284]","[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,5,1,5,0.8333333333333334,1.0,0.9090909090909091
+datasets_evaluation,log_61_1692952452.xes,with_noise_5,,process_graphs,"[3644, 4850, 6300, 7761, 11400, 11926, 15446]","[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,5,2,5,0.7142857142857143,1.0,0.8333333333333333
+datasets_evaluation,log_61_1692952452.xes,with_noise_5,,process_graphs,"[1461, 9161, 13119]","[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_61_1692952452.xes,with_noise_5,,process_graphs,"[2278, 9996, 13979]","[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+datasets_evaluation,log_61_1692952452.xes,without_noise,,process_graphs,"[3644, 4850, 6300, 7761, 15446]","[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_61_1692952452.xes,without_noise,,process_graphs,"[1461, 9161, 11400, 13119]","[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_61_1692952452.xes,without_noise,,process_graphs,"[2278, 9996, 11926, 13979]","[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_61_1692952452.xes,with_noise_10,,process_graphs,"[3644, 4850, 6300, 7761, 15446]","[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_61_1692952452.xes,with_noise_10,,process_graphs,"[1461, 9161, 11400, 13119]","[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_61_1692952452.xes,with_noise_10,,process_graphs,"[2278, 9996, 11926, 13979]","[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_5_1692952170.xes,with_noise_5,,process_graphs,"[1303, 2347, 3538]","[1303, 2347, 3538]",4695,5,234,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_5_1692952170.xes,with_noise_5,,process_graphs,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_5_1692952170.xes,with_noise_5,,process_graphs,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_5_1692952170.xes,without_noise,,process_graphs,"[1303, 2347, 3538]","[1303, 2347, 3538]",4695,5,234,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_5_1692952170.xes,without_noise,,process_graphs,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_5_1692952170.xes,without_noise,,process_graphs,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_5_1692952170.xes,with_noise_10,,process_graphs,"[1303, 2347, 3538]","[1303, 2347, 3538]",4695,5,234,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_5_1692952170.xes,with_noise_10,,process_graphs,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_5_1692952170.xes,with_noise_10,,process_graphs,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_63_1692952460.xes,with_noise_5,,process_graphs,[],"[2997, 4472]",5747,5,287,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_63_1692952460.xes,with_noise_5,,process_graphs,"[1145, 2997]",[1145],5747,5,287,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_63_1692952460.xes,with_noise_5,,process_graphs,"[1912, 4472]",[1912],5747,5,287,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_63_1692952460.xes,without_noise,,process_graphs,"[2997, 4472]","[2997, 4472]",5747,5,287,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_63_1692952460.xes,without_noise,,process_graphs,[1145],[1145],5747,5,287,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_63_1692952460.xes,without_noise,,process_graphs,[1912],[1912],5747,5,287,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_63_1692952460.xes,with_noise_10,,process_graphs,"[2997, 4472]","[2997, 4472]",5747,5,287,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_63_1692952460.xes,with_noise_10,,process_graphs,[1145],[1145],5747,5,287,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_63_1692952460.xes,with_noise_10,,process_graphs,[1912],[1912],5747,5,287,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,with_noise_5,,process_graphs,[],[],3069,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_2_1692952163.xes,with_noise_5,,process_graphs,[1130],[1130],3069,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,with_noise_5,,process_graphs,[1950],[1950],3069,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,without_noise,,process_graphs,[],[],3069,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_2_1692952163.xes,without_noise,,process_graphs,[1130],[1130],3069,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,without_noise,,process_graphs,[1950],[1950],3069,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,with_noise_10,,process_graphs,[],[],3069,5,153,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_2_1692952163.xes,with_noise_10,,process_graphs,[1130],[1130],3069,5,153,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_2_1692952163.xes,with_noise_10,,process_graphs,[1950],[1950],3069,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_86_1692952579.xes,with_noise_5,,process_graphs,"[1451, 2814, 3789, 9456]","[1451, 9456]",10695,5,534,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_86_1692952579.xes,with_noise_5,,process_graphs,"[5069, 7177]","[2814, 5069, 7177]",10695,5,534,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_86_1692952579.xes,with_noise_5,,process_graphs,"[6015, 8153]","[3789, 6015, 8153]",10695,5,534,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_86_1692952579.xes,without_noise,,process_graphs,"[1451, 2814, 3789, 9456]","[1451, 9456]",10695,5,534,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_86_1692952579.xes,without_noise,,process_graphs,"[5069, 7177]","[2814, 5069, 7177]",10695,5,534,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_86_1692952579.xes,without_noise,,process_graphs,"[6015, 8153]","[3789, 6015, 8153]",10695,5,534,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_86_1692952579.xes,with_noise_10,,process_graphs,"[1451, 2814, 3789, 7177, 8153, 9456]","[1451, 9456]",10695,5,534,sudden,2,4,2,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_86_1692952579.xes,with_noise_10,,process_graphs,[5069],"[2814, 5069, 7177]",10695,5,534,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_86_1692952579.xes,with_noise_10,,process_graphs,[6015],"[3789, 6015, 8153]",10695,5,534,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_91_1692952607.xes,with_noise_5,,process_graphs,[5233],[5233],6262,5,313,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,with_noise_5,,process_graphs,"[1460, 3325]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,with_noise_5,,process_graphs,"[2204, 3998]","[2204, 3998]",6262,5,313,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,without_noise,,process_graphs,[5233],[5233],6262,5,313,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,without_noise,,process_graphs,"[1460, 3325]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,without_noise,,process_graphs,"[2204, 3998]","[2204, 3998]",6262,5,313,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,with_noise_10,,process_graphs,[5233],[5233],6262,5,313,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,with_noise_10,,process_graphs,"[1460, 3325]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_91_1692952607.xes,with_noise_10,,process_graphs,"[2204, 3998]","[2204, 3998]",6262,5,313,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_71_1692952512.xes,with_noise_5,,process_graphs,[],"[1414, 2489]",7673,5,383,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_71_1692952512.xes,with_noise_5,,process_graphs,"[1414, 3724, 5950]","[3724, 5950]",7673,5,383,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_71_1692952512.xes,with_noise_5,,process_graphs,"[2489, 4718, 6652]","[4718, 6652]",7673,5,383,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_71_1692952512.xes,without_noise,,process_graphs,"[1414, 2489]","[1414, 2489]",7673,5,383,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_71_1692952512.xes,without_noise,,process_graphs,"[3724, 5950]","[3724, 5950]",7673,5,383,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_71_1692952512.xes,without_noise,,process_graphs,"[4718, 6652]","[4718, 6652]",7673,5,383,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_71_1692952512.xes,with_noise_10,,process_graphs,[],"[1414, 2489]",7673,5,383,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_71_1692952512.xes,with_noise_10,,process_graphs,"[1414, 3724, 5950]","[3724, 5950]",7673,5,383,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_71_1692952512.xes,with_noise_10,,process_graphs,"[2489, 4718, 6652]","[4718, 6652]",7673,5,383,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_48_1692952401.xes,with_noise_5,,process_graphs,"[1100, 4584]","[1100, 4584]",6036,5,301,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,with_noise_5,,process_graphs,[2192],[2192],6036,5,301,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,with_noise_5,,process_graphs,[3088],[3088],6036,5,301,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,without_noise,,process_graphs,"[1100, 4584]","[1100, 4584]",6036,5,301,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,without_noise,,process_graphs,[2192],[2192],6036,5,301,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,without_noise,,process_graphs,[3088],[3088],6036,5,301,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_48_1692952401.xes,with_noise_10,,process_graphs,[],"[1100, 4584]",6036,5,301,sudden,0,0,2,0.0,0.0,
+datasets_evaluation,log_48_1692952401.xes,with_noise_10,,process_graphs,"[1100, 3088]",[2192],6036,5,301,gradual_start,0,2,1,0.0,0.0,
+datasets_evaluation,log_48_1692952401.xes,with_noise_10,,process_graphs,"[2192, 4584]",[3088],6036,5,301,gradual_end,0,2,1,0.0,0.0,
+datasets_evaluation,log_54_1692952418.xes,with_noise_5,,process_graphs,"[3203, 6354, 7395]","[3203, 6354, 7395]",8575,5,428,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_54_1692952418.xes,with_noise_5,,process_graphs,"[1215, 4514]","[1215, 4514]",8575,5,428,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_54_1692952418.xes,with_noise_5,,process_graphs,"[1983, 5254]","[1983, 5254]",8575,5,428,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_54_1692952418.xes,without_noise,,process_graphs,"[1215, 1983, 3203, 4514, 5254, 6354, 7395]","[3203, 6354, 7395]",8575,5,428,sudden,3,4,3,0.42857142857142855,1.0,0.6
+datasets_evaluation,log_54_1692952418.xes,without_noise,,process_graphs,[],"[1215, 4514]",8575,5,428,gradual_start,0,0,2,0.0,0.0,
+datasets_evaluation,log_54_1692952418.xes,without_noise,,process_graphs,[],"[1983, 5254]",8575,5,428,gradual_end,0,0,2,0.0,0.0,
+datasets_evaluation,log_54_1692952418.xes,with_noise_10,,process_graphs,"[3203, 6354, 7395]","[3203, 6354, 7395]",8575,5,428,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_54_1692952418.xes,with_noise_10,,process_graphs,"[1215, 4514]","[1215, 4514]",8575,5,428,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_54_1692952418.xes,with_noise_10,,process_graphs,"[1983, 5254]","[1983, 5254]",8575,5,428,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,with_noise_5,,process_graphs,[1087],[1087],7867,5,393,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,with_noise_5,,process_graphs,"[2286, 4084, 5962]","[2286, 4084, 5962]",7867,5,393,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,with_noise_5,,process_graphs,"[3016, 4958, 6779]","[3016, 4958, 6779]",7867,5,393,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,without_noise,,process_graphs,"[1087, 2286, 6779]",[1087],7867,5,393,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_96_1692952629.xes,without_noise,,process_graphs,"[3016, 4958]","[2286, 4084, 5962]",7867,5,393,gradual_start,0,2,3,0.0,0.0,
+datasets_evaluation,log_96_1692952629.xes,without_noise,,process_graphs,"[4084, 5962]","[3016, 4958, 6779]",7867,5,393,gradual_end,0,2,3,0.0,0.0,
+datasets_evaluation,log_96_1692952629.xes,with_noise_10,,process_graphs,[1087],[1087],7867,5,393,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,with_noise_10,,process_graphs,"[2286, 4084, 5962]","[2286, 4084, 5962]",7867,5,393,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_96_1692952629.xes,with_noise_10,,process_graphs,"[3016, 4958, 6779]","[3016, 4958, 6779]",7867,5,393,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,with_noise_5,,process_graphs,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_70_1692952508.xes,with_noise_5,,process_graphs,"[1422, 3140, 5285]","[1422, 3140, 5285]",7257,5,362,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,with_noise_5,,process_graphs,"[2050, 3964, 5909]","[2050, 3964, 5909]",7257,5,362,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,without_noise,,process_graphs,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_70_1692952508.xes,without_noise,,process_graphs,"[1422, 3140, 5285]","[1422, 3140, 5285]",7257,5,362,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,without_noise,,process_graphs,"[2050, 3964, 5909]","[2050, 3964, 5909]",7257,5,362,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,with_noise_10,,process_graphs,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_70_1692952508.xes,with_noise_10,,process_graphs,"[1422, 3140, 5285]","[1422, 3140, 5285]",7257,5,362,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_70_1692952508.xes,with_noise_10,,process_graphs,"[2050, 3964, 5909]","[2050, 3964, 5909]",7257,5,362,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_5,,process_graphs,"[1438, 4545, 5871]","[1438, 4545, 5871]",7173,5,358,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_5,,process_graphs,[2870],[2870],7173,5,358,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_5,,process_graphs,[3391],[3391],7173,5,358,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,without_noise,,process_graphs,"[1438, 4545, 5871]","[1438, 4545, 5871]",7173,5,358,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,without_noise,,process_graphs,[2870],[2870],7173,5,358,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,without_noise,,process_graphs,[3391],[3391],7173,5,358,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_10,,process_graphs,"[1438, 4545, 5871]","[1438, 4545, 5871]",7173,5,358,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_10,,process_graphs,[2870],[2870],7173,5,358,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_31_1692952304.xes,with_noise_10,,process_graphs,[3391],[3391],7173,5,358,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,with_noise_5,,process_graphs,[],[],3202,5,160,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_74_1692952521.xes,with_noise_5,,process_graphs,[1297],[1297],3202,5,160,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,with_noise_5,,process_graphs,[2133],[2133],3202,5,160,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,without_noise,,process_graphs,[],[],3202,5,160,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_74_1692952521.xes,without_noise,,process_graphs,[1297],[1297],3202,5,160,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,without_noise,,process_graphs,[2133],[2133],3202,5,160,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,with_noise_10,,process_graphs,[],[],3202,5,160,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_74_1692952521.xes,with_noise_10,,process_graphs,[1297],[1297],3202,5,160,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_74_1692952521.xes,with_noise_10,,process_graphs,[2133],[2133],3202,5,160,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_17_1692952221.xes,with_noise_5,,process_graphs,"[1444, 2772, 3489, 4826]","[1444, 4826]",8012,5,400,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_17_1692952221.xes,with_noise_5,,process_graphs,[6062],"[2772, 6062]",8012,5,400,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_17_1692952221.xes,with_noise_5,,process_graphs,[6751],"[3489, 6751]",8012,5,400,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_17_1692952221.xes,without_noise,,process_graphs,"[1444, 2772, 6062, 6751]","[1444, 4826]",8012,5,400,sudden,1,3,2,0.25,0.5,0.3333333333333333
+datasets_evaluation,log_17_1692952221.xes,without_noise,,process_graphs,[3489],"[2772, 6062]",8012,5,400,gradual_start,0,1,2,0.0,0.0,
+datasets_evaluation,log_17_1692952221.xes,without_noise,,process_graphs,[4826],"[3489, 6751]",8012,5,400,gradual_end,0,1,2,0.0,0.0,
+datasets_evaluation,log_17_1692952221.xes,with_noise_10,,process_graphs,"[1444, 2772]","[1444, 4826]",8012,5,400,sudden,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_17_1692952221.xes,with_noise_10,,process_graphs,"[3489, 6062]","[2772, 6062]",8012,5,400,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_17_1692952221.xes,with_noise_10,,process_graphs,"[4826, 6751]","[3489, 6751]",8012,5,400,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_41_1692952374.xes,with_noise_5,,process_graphs,[3066],[3066],6202,5,310,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,with_noise_5,,process_graphs,"[1249, 4209]","[1249, 4209]",6202,5,310,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,with_noise_5,,process_graphs,"[1950, 5141]","[1950, 5141]",6202,5,310,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,without_noise,,process_graphs,[3066],[3066],6202,5,310,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,without_noise,,process_graphs,"[1249, 4209]","[1249, 4209]",6202,5,310,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,without_noise,,process_graphs,"[1950, 5141]","[1950, 5141]",6202,5,310,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,with_noise_10,,process_graphs,[3066],[3066],6202,5,310,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,with_noise_10,,process_graphs,"[1249, 4209]","[1249, 4209]",6202,5,310,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_41_1692952374.xes,with_noise_10,,process_graphs,"[1950, 5141]","[1950, 5141]",6202,5,310,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_13_1692952198.xes,with_noise_5,,process_graphs,"[3509, 7324, 8391, 9657]","[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,4,0,6,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_13_1692952198.xes,with_noise_5,,process_graphs,"[1285, 4569]",[1285],10777,5,538,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_13_1692952198.xes,with_noise_5,,process_graphs,"[2064, 6017]",[2064],10777,5,538,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_13_1692952198.xes,without_noise,,process_graphs,"[3509, 7324, 8391, 9657]","[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,4,0,6,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_13_1692952198.xes,without_noise,,process_graphs,"[1285, 4569]",[1285],10777,5,538,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_13_1692952198.xes,without_noise,,process_graphs,"[2064, 6017]",[2064],10777,5,538,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_13_1692952198.xes,with_noise_10,,process_graphs,"[3509, 7324, 8391, 9657]","[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,4,0,6,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_13_1692952198.xes,with_noise_10,,process_graphs,"[1285, 4569]",[1285],10777,5,538,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_13_1692952198.xes,with_noise_10,,process_graphs,"[2064, 6017]",[2064],10777,5,538,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_97_1692952631.xes,with_noise_5,,process_graphs,"[1365, 2387, 5395]","[1365, 2387, 5395]",8199,5,409,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,with_noise_5,,process_graphs,"[3660, 6560]","[3660, 6560]",8199,5,409,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,with_noise_5,,process_graphs,"[4381, 7200]","[4381, 7200]",8199,5,409,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,without_noise,,process_graphs,"[1365, 2387, 5395]","[1365, 2387, 5395]",8199,5,409,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,without_noise,,process_graphs,"[3660, 6560]","[3660, 6560]",8199,5,409,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,without_noise,,process_graphs,"[4381, 7200]","[4381, 7200]",8199,5,409,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,with_noise_10,,process_graphs,"[1365, 2387, 5395]","[1365, 2387, 5395]",8199,5,409,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,with_noise_10,,process_graphs,"[3660, 6560]","[3660, 6560]",8199,5,409,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_97_1692952631.xes,with_noise_10,,process_graphs,"[4381, 7200]","[4381, 7200]",8199,5,409,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_5,,process_graphs,"[1312, 2743, 3889, 9147]","[1312, 2743, 3889, 9147]",10536,5,526,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_5,,process_graphs,"[5271, 7181]","[5271, 7181]",10536,5,526,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_5,,process_graphs,"[5852, 7712]","[5852, 7712]",10536,5,526,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,without_noise,,process_graphs,"[1312, 2743, 3889, 9147]","[1312, 2743, 3889, 9147]",10536,5,526,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,without_noise,,process_graphs,"[5271, 7181]","[5271, 7181]",10536,5,526,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,without_noise,,process_graphs,"[5852, 7712]","[5852, 7712]",10536,5,526,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_10,,process_graphs,"[1312, 2743, 3889, 9147]","[1312, 2743, 3889, 9147]",10536,5,526,sudden,4,0,4,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_10,,process_graphs,"[5271, 7181]","[5271, 7181]",10536,5,526,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_67_1692952494.xes,with_noise_10,,process_graphs,"[5852, 7712]","[5852, 7712]",10536,5,526,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_5,,process_graphs,"[1238, 2404]","[1238, 2404]",5621,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_5,,process_graphs,[3563],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_5,,process_graphs,[4310],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,without_noise,,process_graphs,"[1238, 2404]","[1238, 2404]",5621,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,without_noise,,process_graphs,[3563],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,without_noise,,process_graphs,[4310],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_10,,process_graphs,"[1238, 2404]","[1238, 2404]",5621,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_10,,process_graphs,[3563],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_64_1692952462.xes,with_noise_10,,process_graphs,[4310],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,with_noise_5,,process_graphs,[],[],3384,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_47_1692952397.xes,with_noise_5,,process_graphs,[1447],[1447],3384,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,with_noise_5,,process_graphs,[2257],[2257],3384,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,without_noise,,process_graphs,[],[],3384,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_47_1692952397.xes,without_noise,,process_graphs,[1447],[1447],3384,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,without_noise,,process_graphs,[2257],[2257],3384,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,with_noise_10,,process_graphs,[],[],3384,5,169,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_47_1692952397.xes,with_noise_10,,process_graphs,[1447],[1447],3384,5,169,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_47_1692952397.xes,with_noise_10,,process_graphs,[2257],[2257],3384,5,169,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_42_1692952376.xes,with_noise_5,,process_graphs,"[3805, 6808, 7871, 8414]","[3805, 6808]",13916,5,695,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_42_1692952376.xes,with_noise_5,,process_graphs,"[1465, 4827, 9656, 11897]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_42_1692952376.xes,with_noise_5,,process_graphs,"[2388, 5718, 10599, 12538]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_42_1692952376.xes,without_noise,,process_graphs,"[3805, 6808]","[3805, 6808]",13916,5,695,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_42_1692952376.xes,without_noise,,process_graphs,"[1465, 4827, 7871, 9656, 11897]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_42_1692952376.xes,without_noise,,process_graphs,"[2388, 5718, 8414, 10599, 12538]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_42_1692952376.xes,with_noise_10,,process_graphs,"[3805, 6808, 7871, 8414]","[3805, 6808]",13916,5,695,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_42_1692952376.xes,with_noise_10,,process_graphs,"[1465, 4827, 9656, 11897]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_42_1692952376.xes,with_noise_10,,process_graphs,"[2388, 5718, 10599, 12538]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_1_1692952162.xes,with_noise_5,,process_graphs,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_1_1692952162.xes,with_noise_5,,process_graphs,[1086],[1086],3182,5,159,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_1_1692952162.xes,with_noise_5,,process_graphs,[1956],[1956],3182,5,159,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_1_1692952162.xes,without_noise,,process_graphs,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_1_1692952162.xes,without_noise,,process_graphs,[1086],[1086],3182,5,159,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_1_1692952162.xes,without_noise,,process_graphs,[1956],[1956],3182,5,159,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_1_1692952162.xes,with_noise_10,,process_graphs,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_1_1692952162.xes,with_noise_10,,process_graphs,[1086],[1086],3182,5,159,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_1_1692952162.xes,with_noise_10,,process_graphs,[1956],[1956],3182,5,159,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_5,,process_graphs,"[2818, 4306]","[2818, 4306]",7405,5,370,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_5,,process_graphs,"[1029, 5516]","[1029, 5516]",7405,5,370,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_5,,process_graphs,"[1562, 6341]","[1562, 6341]",7405,5,370,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,without_noise,,process_graphs,"[2818, 4306]","[2818, 4306]",7405,5,370,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,without_noise,,process_graphs,"[1029, 5516]","[1029, 5516]",7405,5,370,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,without_noise,,process_graphs,"[1562, 6341]","[1562, 6341]",7405,5,370,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_10,,process_graphs,"[2818, 4306]","[2818, 4306]",7405,5,370,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_10,,process_graphs,"[1029, 5516]","[1029, 5516]",7405,5,370,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_10_1692952190.xes,with_noise_10,,process_graphs,"[1562, 6341]","[1562, 6341]",7405,5,370,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,with_noise_5,,process_graphs,"[3360, 4613]","[3360, 4613]",5956,5,297,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,with_noise_5,,process_graphs,[1146],[1146],5956,5,297,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,with_noise_5,,process_graphs,[2011],[2011],5956,5,297,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,without_noise,,process_graphs,"[1146, 2011, 3360, 4613]","[3360, 4613]",5956,5,297,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_84_1692952573.xes,without_noise,,process_graphs,[],[1146],5956,5,297,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_84_1692952573.xes,without_noise,,process_graphs,[],[2011],5956,5,297,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_84_1692952573.xes,with_noise_10,,process_graphs,"[3360, 4613]","[3360, 4613]",5956,5,297,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,with_noise_10,,process_graphs,[1146],[1146],5956,5,297,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_84_1692952573.xes,with_noise_10,,process_graphs,[2011],[2011],5956,5,297,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_30_1692952304.xes,with_noise_5,,process_graphs,[],[],3365,5,168,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_30_1692952304.xes,with_noise_5,,process_graphs,[1241],[1241],3365,5,168,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_30_1692952304.xes,with_noise_5,,process_graphs,[2080],[2080],3365,5,168,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_30_1692952304.xes,without_noise,,process_graphs,"[1241, 2080]",[],3365,5,168,sudden,0,2,0,0.0,0.0,
+datasets_evaluation,log_30_1692952304.xes,without_noise,,process_graphs,[],[1241],3365,5,168,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_30_1692952304.xes,without_noise,,process_graphs,[],[2080],3365,5,168,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_30_1692952304.xes,with_noise_10,,process_graphs,[],[],3365,5,168,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_30_1692952304.xes,with_noise_10,,process_graphs,[1241],[1241],3365,5,168,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_30_1692952304.xes,with_noise_10,,process_graphs,[2080],[2080],3365,5,168,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,with_noise_5,,process_graphs,[],[],2781,5,139,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_4_1692952168.xes,with_noise_5,,process_graphs,[1013],[1013],2781,5,139,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,with_noise_5,,process_graphs,[1583],[1583],2781,5,139,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,without_noise,,process_graphs,[],[],2781,5,139,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_4_1692952168.xes,without_noise,,process_graphs,[1013],[1013],2781,5,139,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,without_noise,,process_graphs,[1583],[1583],2781,5,139,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,with_noise_10,,process_graphs,[],[],2781,5,139,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_4_1692952168.xes,with_noise_10,,process_graphs,[1013],[1013],2781,5,139,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_4_1692952168.xes,with_noise_10,,process_graphs,[1583],[1583],2781,5,139,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,with_noise_5,,process_graphs,[],[],6878,5,343,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_73_1692952519.xes,with_noise_5,,process_graphs,"[1205, 2891, 4661]","[1205, 2891, 4661]",6878,5,343,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,with_noise_5,,process_graphs,"[1799, 3554, 5644]","[1799, 3554, 5644]",6878,5,343,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,without_noise,,process_graphs,[],[],6878,5,343,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_73_1692952519.xes,without_noise,,process_graphs,"[1205, 2891, 4661]","[1205, 2891, 4661]",6878,5,343,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,without_noise,,process_graphs,"[1799, 3554, 5644]","[1799, 3554, 5644]",6878,5,343,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,with_noise_10,,process_graphs,[],[],6878,5,343,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_73_1692952519.xes,with_noise_10,,process_graphs,"[1205, 2891, 4661]","[1205, 2891, 4661]",6878,5,343,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_73_1692952519.xes,with_noise_10,,process_graphs,"[1799, 3554, 5644]","[1799, 3554, 5644]",6878,5,343,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,with_noise_5,,process_graphs,"[10411, 11880, 12742]",[10411],13993,5,699,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_26_1692952272.xes,with_noise_5,,process_graphs,"[1263, 2996, 4914, 6650, 8328]","[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,5,0,6,1.0,0.8333333333333334,0.9090909090909091
+datasets_evaluation,log_26_1692952272.xes,with_noise_5,,process_graphs,"[1769, 3623, 5584, 7268, 9041]","[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,5,0,6,1.0,0.8333333333333334,0.9090909090909091
+datasets_evaluation,log_26_1692952272.xes,without_noise,,process_graphs,[10411],[10411],13993,5,699,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,without_noise,,process_graphs,"[1263, 2996, 4914, 6650, 8328, 11880]","[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,without_noise,,process_graphs,"[1769, 3623, 5584, 7268, 9041, 12742]","[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,with_noise_10,,process_graphs,[10411],[10411],13993,5,699,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,with_noise_10,,process_graphs,"[1263, 2996, 4914, 6650, 8328, 11880]","[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_26_1692952272.xes,with_noise_10,,process_graphs,"[1769, 3623, 5584, 7268, 9041, 12742]","[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,6,0,6,1.0,1.0,1.0
+datasets_evaluation,log_16_1692952213.xes,with_noise_5,,process_graphs,"[1356, 2761, 10631, 11912, 13144]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,5,0,7,1.0,0.7142857142857143,0.8333333333333333
+datasets_evaluation,log_16_1692952213.xes,with_noise_5,,process_graphs,"[3835, 5716, 8389]","[3835, 8389]",14309,5,715,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_16_1692952213.xes,with_noise_5,,process_graphs,"[4592, 6979, 9274]","[4592, 9274]",14309,5,715,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_16_1692952213.xes,without_noise,,process_graphs,"[5716, 6979, 10631, 11912, 13144]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,5,0,7,1.0,0.7142857142857143,0.8333333333333333
+datasets_evaluation,log_16_1692952213.xes,without_noise,,process_graphs,"[1356, 3835, 8389]","[3835, 8389]",14309,5,715,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_16_1692952213.xes,without_noise,,process_graphs,"[2761, 4592, 9274]","[4592, 9274]",14309,5,715,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_16_1692952213.xes,with_noise_10,,process_graphs,"[10631, 11912, 13144]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,3,0,7,1.0,0.42857142857142855,0.6
+datasets_evaluation,log_16_1692952213.xes,with_noise_10,,process_graphs,"[1356, 3835, 5716, 8389]","[3835, 8389]",14309,5,715,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_16_1692952213.xes,with_noise_10,,process_graphs,"[2761, 4592, 6979, 9274]","[4592, 9274]",14309,5,715,gradual_end,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_94_1692952615.xes,with_noise_5,,process_graphs,[1486],[1486],4744,5,237,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_94_1692952615.xes,with_noise_5,,process_graphs,[2734],[2734],4744,5,237,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_94_1692952615.xes,with_noise_5,,process_graphs,[3393],[3393],4744,5,237,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_94_1692952615.xes,without_noise,,process_graphs,"[1486, 2734, 3393]",[1486],4744,5,237,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_94_1692952615.xes,without_noise,,process_graphs,[],[2734],4744,5,237,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_94_1692952615.xes,without_noise,,process_graphs,[],[3393],4744,5,237,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_94_1692952615.xes,with_noise_10,,process_graphs,[1486],[1486],4744,5,237,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_94_1692952615.xes,with_noise_10,,process_graphs,[2734],[2734],4744,5,237,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_94_1692952615.xes,with_noise_10,,process_graphs,[3393],[3393],4744,5,237,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,with_noise_5,,process_graphs,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_82_1692952560.xes,with_noise_5,,process_graphs,"[1360, 3328, 5282]","[1360, 3328, 5282]",7045,5,352,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,with_noise_5,,process_graphs,"[1891, 4126, 6014]","[1891, 4126, 6014]",7045,5,352,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,without_noise,,process_graphs,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_82_1692952560.xes,without_noise,,process_graphs,"[1360, 3328, 5282]","[1360, 3328, 5282]",7045,5,352,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,without_noise,,process_graphs,"[1891, 4126, 6014]","[1891, 4126, 6014]",7045,5,352,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,with_noise_10,,process_graphs,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_82_1692952560.xes,with_noise_10,,process_graphs,"[1360, 3328, 5282]","[1360, 3328, 5282]",7045,5,352,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_82_1692952560.xes,with_noise_10,,process_graphs,"[1891, 4126, 6014]","[1891, 4126, 6014]",7045,5,352,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_89_1692952588.xes,with_noise_5,,process_graphs,"[3370, 4789]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,2,0,4,1.0,0.5,0.6666666666666666
+datasets_evaluation,log_89_1692952588.xes,with_noise_5,,process_graphs,"[1231, 6034, 8392, 10160, 12512, 14519]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,5,1,5,0.8333333333333334,1.0,0.9090909090909091
+datasets_evaluation,log_89_1692952588.xes,with_noise_5,,process_graphs,"[2194, 6961, 8969, 11100, 13171, 15691]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,5,1,5,0.8333333333333334,1.0,0.9090909090909091
+datasets_evaluation,log_89_1692952588.xes,without_noise,,process_graphs,"[3370, 4789, 12512, 13171, 14519, 15691]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,4,2,4,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_89_1692952588.xes,without_noise,,process_graphs,"[1231, 6034, 8392, 10160]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_89_1692952588.xes,without_noise,,process_graphs,"[2194, 6961, 8969, 11100]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_89_1692952588.xes,with_noise_10,,process_graphs,"[3370, 8969]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,1,1,4,0.5,0.25,0.3333333333333333
+datasets_evaluation,log_89_1692952588.xes,with_noise_10,,process_graphs,"[1231, 4789, 6961, 10160, 12512, 14519]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,3,3,5,0.5,0.6,0.5454545454545454
+datasets_evaluation,log_89_1692952588.xes,with_noise_10,,process_graphs,"[2194, 6034, 8392, 11100, 13171, 15691]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,4,2,5,0.6666666666666666,0.8,0.7272727272727272
+datasets_evaluation,log_18_1692952223.xes,with_noise_5,,process_graphs,"[5728, 7035, 7597, 8723, 9996]","[5728, 8723, 9996]",11493,5,574,sudden,3,2,3,0.6,1.0,0.7499999999999999
+datasets_evaluation,log_18_1692952223.xes,with_noise_5,,process_graphs,"[1389, 3635]","[1389, 3635, 7035]",11493,5,574,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_18_1692952223.xes,with_noise_5,,process_graphs,"[2280, 4421]","[2280, 4421, 7597]",11493,5,574,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_18_1692952223.xes,without_noise,,process_graphs,"[5728, 7035, 7597, 8723, 9996]","[5728, 8723, 9996]",11493,5,574,sudden,3,2,3,0.6,1.0,0.7499999999999999
+datasets_evaluation,log_18_1692952223.xes,without_noise,,process_graphs,"[1389, 3635]","[1389, 3635, 7035]",11493,5,574,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_18_1692952223.xes,without_noise,,process_graphs,"[2280, 4421]","[2280, 4421, 7597]",11493,5,574,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_18_1692952223.xes,with_noise_10,,process_graphs,"[5728, 7035, 7597, 8723, 9996]","[5728, 8723, 9996]",11493,5,574,sudden,3,2,3,0.6,1.0,0.7499999999999999
+datasets_evaluation,log_18_1692952223.xes,with_noise_10,,process_graphs,"[1389, 3635]","[1389, 3635, 7035]",11493,5,574,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_18_1692952223.xes,with_noise_10,,process_graphs,"[2280, 4421]","[2280, 4421, 7597]",11493,5,574,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_21_1692952246.xes,with_noise_5,,process_graphs,[],[],6924,5,346,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_21_1692952246.xes,with_noise_5,,process_graphs,"[1096, 3150, 5287]","[1096, 3150, 5287]",6924,5,346,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_21_1692952246.xes,with_noise_5,,process_graphs,"[1828, 4136, 5888]","[1828, 4136, 5888]",6924,5,346,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_21_1692952246.xes,without_noise,,process_graphs,"[5287, 5888]",[],6924,5,346,sudden,0,2,0,0.0,0.0,
+datasets_evaluation,log_21_1692952246.xes,without_noise,,process_graphs,"[1096, 3150]","[1096, 3150, 5287]",6924,5,346,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_21_1692952246.xes,without_noise,,process_graphs,"[1828, 4136]","[1828, 4136, 5888]",6924,5,346,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+datasets_evaluation,log_21_1692952246.xes,with_noise_10,,process_graphs,[],[],6924,5,346,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_21_1692952246.xes,with_noise_10,,process_graphs,"[1096, 3150, 5287]","[1096, 3150, 5287]",6924,5,346,gradual_start,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_21_1692952246.xes,with_noise_10,,process_graphs,"[1828, 4136, 5888]","[1828, 4136, 5888]",6924,5,346,gradual_end,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,with_noise_5,,process_graphs,[3306],[3306],6360,5,318,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,with_noise_5,,process_graphs,"[1129, 4382]","[1129, 4382]",6360,5,318,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,with_noise_5,,process_graphs,"[1871, 5293]","[1871, 5293]",6360,5,318,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,without_noise,,process_graphs,[3306],[3306],6360,5,318,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,without_noise,,process_graphs,"[1129, 4382]","[1129, 4382]",6360,5,318,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,without_noise,,process_graphs,"[1871, 5293]","[1871, 5293]",6360,5,318,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_40_1692952371.xes,with_noise_10,,process_graphs,[5293],[3306],6360,5,318,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_40_1692952371.xes,with_noise_10,,process_graphs,"[1129, 3306]","[1129, 4382]",6360,5,318,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_40_1692952371.xes,with_noise_10,,process_graphs,"[1871, 4382]","[1871, 5293]",6360,5,318,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_43_1692952382.xes,with_noise_5,,process_graphs,[3030],[3030],6048,5,302,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,with_noise_5,,process_graphs,"[1200, 4200]","[1200, 4200]",6048,5,302,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,with_noise_5,,process_graphs,"[1740, 5001]","[1740, 5001]",6048,5,302,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,without_noise,,process_graphs,[3030],[3030],6048,5,302,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,without_noise,,process_graphs,"[1200, 4200]","[1200, 4200]",6048,5,302,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,without_noise,,process_graphs,"[1740, 5001]","[1740, 5001]",6048,5,302,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,with_noise_10,,process_graphs,[3030],[3030],6048,5,302,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,with_noise_10,,process_graphs,"[1200, 4200]","[1200, 4200]",6048,5,302,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_43_1692952382.xes,with_noise_10,,process_graphs,"[1740, 5001]","[1740, 5001]",6048,5,302,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,with_noise_5,,process_graphs,[3254],[3254],6816,5,340,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,with_noise_5,,process_graphs,"[1163, 4677]","[1163, 4677]",6816,5,340,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,with_noise_5,,process_graphs,"[1887, 5533]","[1887, 5533]",6816,5,340,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,without_noise,,process_graphs,[3254],[3254],6816,5,340,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,without_noise,,process_graphs,"[1163, 4677]","[1163, 4677]",6816,5,340,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,without_noise,,process_graphs,"[1887, 5533]","[1887, 5533]",6816,5,340,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_55_1692952420.xes,with_noise_10,,process_graphs,[5533],[3254],6816,5,340,sudden,0,1,1,0.0,0.0,
+datasets_evaluation,log_55_1692952420.xes,with_noise_10,,process_graphs,"[1163, 3254]","[1163, 4677]",6816,5,340,gradual_start,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_55_1692952420.xes,with_noise_10,,process_graphs,"[1887, 4677]","[1887, 5533]",6816,5,340,gradual_end,1,1,2,0.5,0.5,0.5
+datasets_evaluation,log_53_1692952417.xes,with_noise_5,,process_graphs,[],[],3493,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_53_1692952417.xes,with_noise_5,,process_graphs,[1168],[1168],3493,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_53_1692952417.xes,with_noise_5,,process_graphs,[2007],[2007],3493,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_53_1692952417.xes,without_noise,,process_graphs,[],[],3493,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_53_1692952417.xes,without_noise,,process_graphs,[1168],[1168],3493,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_53_1692952417.xes,without_noise,,process_graphs,[2007],[2007],3493,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_53_1692952417.xes,with_noise_10,,process_graphs,[],[],3493,5,174,sudden,0,0,0,0.0,0.0,
+datasets_evaluation,log_53_1692952417.xes,with_noise_10,,process_graphs,[1168],[1168],3493,5,174,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_53_1692952417.xes,with_noise_10,,process_graphs,[2007],[2007],3493,5,174,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_5,,process_graphs,"[1127, 4480]","[1127, 4480]",5623,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_5,,process_graphs,[2438],[2438],5623,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_5,,process_graphs,[2995],[2995],5623,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,without_noise,,process_graphs,"[1127, 4480]","[1127, 4480]",5623,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,without_noise,,process_graphs,[2438],[2438],5623,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,without_noise,,process_graphs,[2995],[2995],5623,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_10,,process_graphs,"[1127, 4480]","[1127, 4480]",5623,5,281,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_10,,process_graphs,[2438],[2438],5623,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_45_1692952392.xes,with_noise_10,,process_graphs,[2995],[2995],5623,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,with_noise_5,,process_graphs,"[1244, 2280, 3281, 4625, 6029]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,with_noise_5,,process_graphs,"[7290, 9596]","[7290, 9596]",11616,5,580,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,with_noise_5,,process_graphs,"[8171, 10320]","[8171, 10320]",11616,5,580,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,without_noise,,process_graphs,"[1244, 2280, 3281, 4625, 6029]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,without_noise,,process_graphs,"[7290, 9596]","[7290, 9596]",11616,5,580,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,without_noise,,process_graphs,"[8171, 10320]","[8171, 10320]",11616,5,580,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_22_1692952248.xes,with_noise_10,,process_graphs,"[1244, 2280, 3281]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,3,0,5,1.0,0.6,0.7499999999999999
+datasets_evaluation,log_22_1692952248.xes,with_noise_10,,process_graphs,"[4625, 7290, 9596]","[7290, 9596]",11616,5,580,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_22_1692952248.xes,with_noise_10,,process_graphs,"[6029, 8171, 10320]","[8171, 10320]",11616,5,580,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+datasets_evaluation,log_49_1692952403.xes,with_noise_5,,process_graphs,[6865],[6865],12303,5,615,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_49_1692952403.xes,with_noise_5,,process_graphs,"[1207, 3260, 4852, 8311, 10017]","[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_49_1692952403.xes,with_noise_5,,process_graphs,"[2115, 3826, 5704, 8890, 10880]","[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_49_1692952403.xes,without_noise,,process_graphs,"[6865, 8311, 8890]",[6865],12303,5,615,sudden,1,2,1,0.3333333333333333,1.0,0.5
+datasets_evaluation,log_49_1692952403.xes,without_noise,,process_graphs,"[1207, 3260, 4852, 10017]","[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_49_1692952403.xes,without_noise,,process_graphs,"[2115, 3826, 5704, 10880]","[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+datasets_evaluation,log_49_1692952403.xes,with_noise_10,,process_graphs,[6865],[6865],12303,5,615,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_49_1692952403.xes,with_noise_10,,process_graphs,"[1207, 3260, 4852, 8311, 10017]","[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_49_1692952403.xes,with_noise_10,,process_graphs,"[2115, 3826, 5704, 8890, 10880]","[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,5,0,5,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,with_noise_5,,process_graphs,"[1318, 4538]","[1318, 4538]",5729,5,286,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,with_noise_5,,process_graphs,[2605],[2605],5729,5,286,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,with_noise_5,,process_graphs,[3295],[3295],5729,5,286,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,without_noise,,process_graphs,"[1318, 2605, 3295, 4538]","[1318, 4538]",5729,5,286,sudden,2,2,2,0.5,1.0,0.6666666666666666
+datasets_evaluation,log_8_1692952184.xes,without_noise,,process_graphs,[],[2605],5729,5,286,gradual_start,0,0,1,0.0,0.0,
+datasets_evaluation,log_8_1692952184.xes,without_noise,,process_graphs,[],[3295],5729,5,286,gradual_end,0,0,1,0.0,0.0,
+datasets_evaluation,log_8_1692952184.xes,with_noise_10,,process_graphs,"[1318, 4538]","[1318, 4538]",5729,5,286,sudden,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,with_noise_10,,process_graphs,[2605],[2605],5729,5,286,gradual_start,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_8_1692952184.xes,with_noise_10,,process_graphs,[3295],[3295],5729,5,286,gradual_end,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_5,,process_graphs,[4744],[4744],6085,5,304,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_5,,process_graphs,"[1054, 3064]","[1054, 3064]",6085,5,304,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_5,,process_graphs,"[1838, 3682]","[1838, 3682]",6085,5,304,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,without_noise,,process_graphs,[4744],[4744],6085,5,304,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,without_noise,,process_graphs,"[1054, 3064]","[1054, 3064]",6085,5,304,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,without_noise,,process_graphs,"[1838, 3682]","[1838, 3682]",6085,5,304,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_10,,process_graphs,[4744],[4744],6085,5,304,sudden,1,0,1,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_10,,process_graphs,"[1054, 3064]","[1054, 3064]",6085,5,304,gradual_start,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_57_1692952430.xes,with_noise_10,,process_graphs,"[1838, 3682]","[1838, 3682]",6085,5,304,gradual_end,2,0,2,1.0,1.0,1.0
+datasets_evaluation,log_46_1692952395.xes,with_noise_5,,process_graphs,[1416],"[1416, 2620, 3913]",5351,5,267,sudden,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_46_1692952395.xes,with_noise_5,,process_graphs,[2620],[],5351,5,267,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_46_1692952395.xes,with_noise_5,,process_graphs,[3913],[],5351,5,267,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_46_1692952395.xes,without_noise,,process_graphs,"[1416, 2620, 3913]","[1416, 2620, 3913]",5351,5,267,sudden,3,0,3,1.0,1.0,1.0
+datasets_evaluation,log_46_1692952395.xes,without_noise,,process_graphs,[],[],5351,5,267,gradual_start,0,0,0,0.0,0.0,
+datasets_evaluation,log_46_1692952395.xes,without_noise,,process_graphs,[],[],5351,5,267,gradual_end,0,0,0,0.0,0.0,
+datasets_evaluation,log_46_1692952395.xes,with_noise_10,,process_graphs,[3913],"[1416, 2620, 3913]",5351,5,267,sudden,1,0,3,1.0,0.3333333333333333,0.5
+datasets_evaluation,log_46_1692952395.xes,with_noise_10,,process_graphs,[1416],[],5351,5,267,gradual_start,0,1,0,0.0,0.0,
+datasets_evaluation,log_46_1692952395.xes,with_noise_10,,process_graphs,[2620],[],5351,5,267,gradual_end,0,1,0,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,with_noise_5,,process_graphs,"[1270, 2223, 3514, 4835, 5383]",[3514],6879,5,343,sudden,1,4,1,0.2,1.0,0.33333333333333337
+datasets_evaluation,log_81_1692952556.xes,with_noise_5,,process_graphs,[],"[1270, 4835]",6879,5,343,gradual_start,0,0,2,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,with_noise_5,,process_graphs,[],"[2223, 5383]",6879,5,343,gradual_end,0,0,2,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,without_noise,,process_graphs,"[1270, 2223, 3514, 4835, 5383]",[3514],6879,5,343,sudden,1,4,1,0.2,1.0,0.33333333333333337
+datasets_evaluation,log_81_1692952556.xes,without_noise,,process_graphs,[],"[1270, 4835]",6879,5,343,gradual_start,0,0,2,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,without_noise,,process_graphs,[],"[2223, 5383]",6879,5,343,gradual_end,0,0,2,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,with_noise_10,,process_graphs,"[1270, 2223, 3514, 4835, 5383]",[3514],6879,5,343,sudden,1,4,1,0.2,1.0,0.33333333333333337
+datasets_evaluation,log_81_1692952556.xes,with_noise_10,,process_graphs,[],"[1270, 4835]",6879,5,343,gradual_start,0,0,2,0.0,0.0,
+datasets_evaluation,log_81_1692952556.xes,with_noise_10,,process_graphs,[],"[2223, 5383]",6879,5,343,gradual_end,0,0,2,0.0,0.0,

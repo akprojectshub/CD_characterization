@@ -1,0 +1,4 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+0,with_noise_10,process_graphs,5,change_point,470,227,651,0.6743185078909613,0.7219662058371735,0.6973293768545993
+1,with_noise_5,process_graphs,5,change_point,496,256,651,0.6595744680851063,0.7619047619047619,0.7070563079116179
+2,without_noise,process_graphs,5,change_point,480,287,651,0.6258148631029987,0.7373271889400922,0.6770098730606487

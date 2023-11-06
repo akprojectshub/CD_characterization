@@ -1,5 +1,7 @@
 import os, sys
-from package.axillary_classes import ChangeMomentsInputFile
+
+import package.classes_axillary
+from package.classes_axillary import ChangeMomentsInputFile
 import pandas as pd
 from cdrift.evaluation import getTP_FP
 import numpy as np
@@ -383,7 +385,7 @@ def main():
     return None
 
 if __name__ == '__main__':
-    timing = util.ExecutionTiming()
+    timing = package.classes_axillary.ExecutionTiming()
     run = 'sudden'
     collection_name = 'set_A'
     path_to_gold_standard = Path("../../../input", collection_name, 'gold_standard.csv')

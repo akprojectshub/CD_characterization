@@ -1,5 +1,7 @@
 import sys
 import pandas as pd
+
+import package.classes_axillary
 from cdrift.evaluation import getTP_FP
 import numpy as np
 import itertools
@@ -278,7 +280,7 @@ def main():
     return None
 
 if __name__ == '__main__':
-    timing = util.ExecutionTiming()
+    timing = package.classes_axillary.ExecutionTiming()
     path_to_gold_standard = Path("../../../input", 'set_A', 'gold_standard.csv')
     dir_input = Path('../../../evaluation', 'approach', 'prodrift')
     dir_output = Path('../../../evaluation', 'approach', 'prodrift')

@@ -1,3 +1,10 @@
+# ----------------------------------------------
+# Author: Alexander Kraus
+# Date: 2023
+# Description: This script zips event logs into chunks that can be uploaded to the git repository.
+# ----------------------------------------------
+
+
 import os, sys
 import zipfile
 from pathlib import Path

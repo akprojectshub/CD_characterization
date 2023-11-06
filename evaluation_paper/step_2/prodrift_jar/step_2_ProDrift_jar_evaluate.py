@@ -1,5 +1,7 @@
 import sys
 import pandas as pd
+
+import package.classes_axillary
 from cdrift.evaluation import getTP_FP
 import numpy as np
 import itertools
@@ -548,7 +550,7 @@ def get_actual_and_detected_change_types():
     return evaluation_report
 
 if __name__ == '__main__':
-    timing = util.ExecutionTiming()
+    timing = package.classes_axillary.ExecutionTiming()
 
     subfolders = ['bose_j', 'emd', 'process_graphs', 'prodrift']
     data_collections = ['set_A']
