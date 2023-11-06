@@ -67,12 +67,18 @@ resulting in two change points (gradual start and end), leading to 651 change po
 The evaluation results are stored in the folder 'evaluation_paper'.
 
 ## Reproducibility
-To obtain our evaluation results:
+To obtain our evaluation results for Steps 2 and 3:
 1. Unpack the zipped event logs in the folder 'evaluation_paper/data_collection/datasets_evaluation'
 2. Set the parameter DEFAULT_INPUT_DIR in the file 'packages/configurations.py' to the path in Step 1
-3. Set the parameter APPROACH_STEPS in the file 'packages/configurations.py' to '1_2_3', '2_3', or '3', depending on which steps should be tested
-4. Run the project using <code>python main.py</code> to get the framework results
-5. Run additional scripts from the folder 'evaluation_paper/' to get evaluation results
+3. Run the project using <code>python main.py [arg]</code> to obtain evaluation results, setting 'arg' to:
+   - 'approach_step_3' to obtain results for Step 3 (Steps 1 and 2 use gold standard)
+   - 'approach_steps_2_3' to obtain results for Steps 2 and 3 (Step 1 uses gold standard)
+   - 'approach' to obtain end-to-end results
+4. Run the 'evaluate.py' and 'evaluate_groped' scripts from the folder 'evaluation_paper/' to get evaluation results
+
+To replicate results for Step 1, repeat the steps above for other change point detection techniques,
+replace the value 'process_graphs' in parameter 'STEP1' ('packages/configurations.py') with one of the following options:
+'emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j'.
 
 ## References
 * [PM4PY](https://pm4py.fit.fraunhofer.de)
