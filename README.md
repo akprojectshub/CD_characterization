@@ -57,14 +57,14 @@ The next steps describe how to apply the approach:
 3. Run the project using <code>python main.py</code>
 
 ## Evaluation
-To evaluate our work, we used CDLG tool to generate a dataset consisting of 100 event logs, with each log containing 
-between one and three drifts, of different types.
+To evaluate our work, we used [CDLG tool](https://gitlab.uni-mannheim.de/processanalytics/cdlg_tool) to generate a dataset consisting of 100 event logs, with each log containing 
+between one and three drifts, of different types. Using the [CDLG input paramter file](evaluation_paper/data_collection/CDLG_parameter_file), we generated a collection of 100 event logs.
 The 100 event logs contain a total of 198 drifts, with simple sudden and gradual drifts involving a single 
 process change and complex recurring and incremental drifts comprising three process changes, resulting in a total of
 426 process changes. Each process change can occur suddenly, resulting in a single change point, or gradually, 
 resulting in two change points (gradual start and end), leading to 651 change points in total.
 
-The evaluation results are stored in the folder 'evaluation_paper'.
+The evaluation results are stored in the folder ['evaluation_paper'](evaluation_paper/).
 
 ## Reproducibility
 To obtain our evaluation results for Steps 2 and 3:
