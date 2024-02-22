@@ -5,13 +5,20 @@
 # ----------------------------------------------
 
 import os, sys
+sys.path.append("/work/alexkrau/projects/concept-drift-characterization")
 
 import numpy as np
-import package.classes_axillary
-from package import utilities as util
+import pandas as pd
+
+from multiprocessing import Pool, cpu_count
+from functools import partial
+from tqdm import tqdm
+
 from pm4py.objects.log.importer.xes import importer as xes_importer
 from pm4py import get_event_attribute_values, get_variants
-import pandas as pd
+
+import package.classes_axillary
+import package.utilities as util
 
 
 def load_event_log(path_to_log):
@@ -82,26 +89,38 @@ def update_result_dict(result_dict, avg_trace_length, event_class_size, unique_t
     return result_dict
 
 
-def main():
-    measures = ['collection',
-                'noise_level',
-                'log_name',
-                'trace_length',
-                'event_class_size',
-                'unique_traces',
-                'log_size']
+def process_event_log(path_to_log, measures):
+    event_log = load_event_log(path_to_log)
+    avg_trace_length = get_average_trace_length(event_log)
+    event_class_size = get_size_of_event_class(event_log)
+    unique_traces = len(get_variants(event_log).keys())
+    log_size = len(event_log)
+    return [avg_trace_length, event_class_size, unique_traces, log_size, path_to_log]
 
+
+
+
+
+def main(num_cores=None):
+    measures = ['collection', 'noise_level', 'log_name', 'trace_length', 'event_class_size', 'unique_traces', 'log_size']
     result_dict = create_result_dict(measures)
 
-    all_paths = util.get_all_paths_to_event_logs(input_dir=dir_input ,file_endwith='.xes')
-    for i, path_to_log in enumerate(all_paths):
-        print(f"Case in progress: {len(all_paths)}/{i + 1}: {path_to_log}")
-        event_log = load_event_log(path_to_log)
-        avg_trace_length = get_average_trace_length(event_log)
-        event_class_size = get_size_of_event_class(event_log)
-        unique_traces = len(get_variants(event_log).keys())
-        log_size = len(event_log)
-        result_dict = update_result_dict(result_dict, avg_trace_length, event_class_size, unique_traces, log_size, path_to_log)
+    all_paths = util.get_all_paths_to_event_logs(input_dir=dir_input, file_endwith='.xes')
+
+    # Define a partial function with fixed arguments
+    partial_process_event_log = partial(process_event_log, measures=measures)
+
+    # Determine the number of CPU cores to use
+    if num_cores is None:
+        num_cores = cpu_count()-2 
+
+    with Pool(processes=num_cores) as pool:
+        # Use tqdm for progress bar
+        with tqdm(total=len(all_paths), desc="Processing Event Logs") as pbar:
+            for result in pool.imap_unordered(partial_process_event_log, all_paths):
+                avg_trace_length, event_class_size, unique_traces, log_size, path_to_log = result
+                result_dict = update_result_dict(result_dict, avg_trace_length, event_class_size, unique_traces, log_size, path_to_log)
+                pbar.update(1)
 
     result_df = pd.DataFrame(result_dict)
     result_dict_summary = calc_total_averages(result_dict)
@@ -113,10 +132,10 @@ def main():
 
 
 if __name__ == '__main__':
-    dir_input = os.path.join('', 'set_A', 'without_noise')
-    dir_output = os.path.join('', 'set_A')
+    dir_input = os.path.join('/work/alexkrau/projects/scdd/data/input2/test')
+    dir_output = os.path.join('/work/alexkrau/projects/scdd/data/input2/test')
     #dir_output = os.path.join('evaluation')
     timing = package.classes_axillary.ExecutionTiming()
-    main()
+    main(num_cores=50)
     timing.report_end()
     sys.exit()
