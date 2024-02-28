@@ -1,4 +1,6 @@
 import sys
+sys.path.append("/work/alexkrau/projects/concept-drift-characterization")
+
 from pathlib import Path
 from typing import Dict, List
 

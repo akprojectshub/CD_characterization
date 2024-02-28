@@ -1,7 +1,8 @@
 import sys
-import pandas as pd
+sys.path.append("/work/alexkrau/projects/concept-drift-characterization")
 
-import package.classes_axillary
+import pandas as pd
+import  package.classes_axillary
 from cdrift.evaluation import getTP_FP
 import numpy as np
 from package import utilities as util, configurations as config
@@ -48,7 +49,7 @@ def get_detected_change_point_and_type(results, eval_parameters):
         change_types_log_name = []
         change_drift_log_name = []
     else:
-        change_points_log_name = [int(x) for x in results[condition].calc_change_index.tolist()]
+        change_points_log_name = [int(float(x)) for x in results[condition].calc_change_index.tolist()]
         #change_points_log_name = [x if type(x) == int else round(eval(x)) for x in
         #                          results[condition].calc_change_index.tolist()]
         change_types_log_name = results[condition].calc_change_type.tolist()
@@ -542,17 +543,23 @@ def get_actual_and_detected_change_types():
 if __name__ == '__main__':
     timing = package.classes_axillary.ExecutionTiming()
 
-    evaluation_lags = [5] #[1, 5, 10]
-    data_collections = ['datasets_evaluation']
-    approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
+    #evaluation_lags = [1, 2.5, 5, 10, 15, 20] #[1, 5, 10]
+    evaluation_lags = [1, 2.5, 5]
+    data_collection = 'test'
+    change_point_techniques = ['emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j']
+    #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
+    approach_options = ['approach']
 
-    for data_collection in data_collections:
+    #for data_collection in data_collections:
+    for change_point_technique in change_point_techniques:
         for approach in approach_options:
-            print(f"WIP: data_collection: {data_collection}, approach {approach} ")
-            results_file_name = f'results_{data_collection}_{approach}.csv'
-            path_to_drift_info = Path('data_collection', data_collection, 'drift_info.csv')
-            dir_input = Path('../output')
-            dir_output = Path('../output')
+            print(f"WIP: {change_point_technique}, approach {approach} ")
+            results_file_name = f'results_{change_point_technique}_{data_collection}_{approach}.csv'
+
+
+            path_to_drift_info = Path('../scdd/data/input2', data_collection, 'drift_info.csv')
+            dir_input = Path('output')
+            dir_output = Path('output')
             #dir_output.mkdir(parents=True, exist_ok=True)
 
             if approach.endswith('step_3'):
@@ -562,8 +569,8 @@ if __name__ == '__main__':
                 main(step=3, lags=evaluation_lags)
             else:
                 main(step=1, lags=evaluation_lags)
-                main(step=2, lags=evaluation_lags)
-                main(step=3, lags=evaluation_lags)
+                #main(step=2, lags=evaluation_lags)
+                #main(step=3, lags=evaluation_lags)
 
             #get_actual_and_detected_change_types()
             #main_hyperparameter(step=1)
