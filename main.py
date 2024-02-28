@@ -242,7 +242,7 @@ def main_multiprocess(num_cores: int = None, approach: str = 'approach'):
 if __name__ == "__main__":
     timing = ExecutionTiming()
     # Default execution
-    main_multiprocess(approach='approach')
+    main_multiprocess(num_cores = config.NUM_CORES, approach='approach')
 
     # Evaluation
     #main_multiprocess(approach='approach_step_3')

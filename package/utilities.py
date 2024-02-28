@@ -325,7 +325,7 @@ def get_noise_level_from_folder_name(path_to_log, position: int = 2):
 
 
 def load_and_preprocess_drift_info(path_to_file):
-    drift_info = pd.read_csv(path_to_file)
+    drift_info = pd.read_csv(path_to_file, sep=";")
     drift_info_adjusted = gold_standard_preprocessing(drift_info)
 
     return drift_info_adjusted
