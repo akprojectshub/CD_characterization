@@ -1,0 +1,2 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+2,test,adwin_j,5.0,change_point,2079,522,4538,0.7993079584775087,0.45813133539003964,0.5824345146379044
