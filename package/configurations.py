@@ -5,17 +5,20 @@ from pathlib import Path
 # Default output directory
 DEFAULT_OUTPUT_DIR = Path("output")
 # Default input directory
-DEFAULT_INPUT_DIR = Path("input")
+#DEFAULT_INPUT_DIR = Path("input")
+DEFAULT_INPUT_DIR = Path("..", "scdd", "data", "input2", "test")
 
 # To reproduce evaluation results, set the input directory to the following path
 #DEFAULT_INPUT_DIR = Path("evaluation_paper", "data_collection", "datasets_evaluation")
 
+# Number of cores for multiprocessing (default cpu_count() - 2)
+NUM_CORES = 50
 
 ###################################################################
 # HYPER-PARAMETERS
 ###################################################################
 # STEP 1: Change point detection technique used in Step 1
-STEP1 = {'method': 'process_graphs'}
+STEP1 = {'method': 'prodrift'}
 
 # To obtain evaluation results of Step 1 for other techniques, replace use one of the following options:
 # 'emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j'
