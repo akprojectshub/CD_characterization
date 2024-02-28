@@ -7,9 +7,9 @@ from package import utilities as util, configurations as config
 
 
 def apply_process_graphs(event_log):
-    WINDOW_SIZE = 300
-    MAX_WINDOW_SIZE = 400
-    P_VALUE = 0.1
+    WINDOW_SIZE = 200
+    MAX_WINDOW_SIZE = 300
+    P_VALUE = 0.05
     cp = process_graph_metrics.detectChange(event_log, WINDOW_SIZE, MAX_WINDOW_SIZE, pvalue=P_VALUE)
     return cp
 
@@ -23,14 +23,14 @@ def apply_bose_j(event_log):
 
 
 def apply_zheng(event_log):
-    MRID = 600
-    EPSILON = 180
+    MRID = 300
+    EPSILON = 150
     change_points_detected = zheng.apply(event_log, MRID, EPSILON)
     return change_points_detected
 
 
 def apply_earthmover(event_log):
-    window_size = 150
+    window_size = 100
     traces = earthmover.extractTraces(event_log)
     em_dists = earthmover.calculateDistSeries(traces, window_size)
     change_points_detected = earthmover.visualInspection(em_dists, trim=window_size)
@@ -39,16 +39,16 @@ def apply_earthmover(event_log):
 
 
 def apply_LCDD(event_log):
-    complete_window_size = 400
-    detection_window_size = 400
+    complete_window_size = 300
+    detection_window_size = 300
     stable_period = 5
     change_points_detected = lcdd.calculate(event_log, complete_window_size, detection_window_size, stable_period)
     return change_points_detected
 
 
 def apply_martjushev_adwin_j(event_log):
-    min_window = 200
-    max_window = 700
+    min_window = 100
+    max_window = 600
     pvalue = 0.4
     step_size = 20
     cps_detected = martjushev.detectChange_ADWIN_JMeasure_KS(event_log, min_window, max_window, pvalue, step_size)
@@ -56,7 +56,7 @@ def apply_martjushev_adwin_j(event_log):
 
 
 def apply_prodrift(event_log):
-    window_size = 400
+    window_size = 200
     step_size = 2
     changepoints, pvalues = maaradji.detectChangepoints_Stride(event_log, window_size, step_size, return_pvalues=True)
     return changepoints
