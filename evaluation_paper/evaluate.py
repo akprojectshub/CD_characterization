@@ -12,7 +12,6 @@ from pathlib import Path
 import pickle
 from sklearn.metrics import confusion_matrix, f1_score, classification_report, precision_score, recall_score
 from typing import List
-import multiprocessing
 
 
 def extract_unique_sorted_integers(df, column_name):
@@ -193,7 +192,6 @@ def get_total_evaluation_results(evaluation_report):
         'FN_TP': 'sum'}
     # grouping = ['noise_level', 'complexity', 'method', 'window_size', 'lag', 'eval_focus']
     #grouping = ['noise_level', 'method', 'window_size', 'lag', 'eval_focus']
-    print(evaluation_report)
     grouping = ['noise_level', 'method', 'lag', 'eval_focus']
     evaluation_report_agg = evaluation_report.groupby(grouping).agg(aggregations)
 
@@ -204,11 +202,8 @@ def get_total_evaluation_results(evaluation_report):
     return evaluation_report_agg
 
 
-def evaluate_approach_step_1(step, evaluation_lags, gold_standard, results=None, save: bool = True, args=None):
+def evaluate_approach_step_1(step, evaluation_lags, results=None, save: bool = True):
     print(f"Evaluation Step 1: change point detection accuracy")
-
-    dir_input, dir_output, results_file_name = args
-
     if step == 1:
         eval_focus = ['change_point']
     elif step == 2:
@@ -222,6 +217,9 @@ def evaluate_approach_step_1(step, evaluation_lags, gold_standard, results=None,
     # trace global accuracy
     measures = ['TP', 'FP', 'FN_TP']
     accuracy_dict = create_global_accuracy_dict(eval_focus, measures)
+
+    # load gold standard and detected drifts
+    gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
 
     if results is None:
         results = pd.read_csv(Path(dir_input, results_file_name))
@@ -287,10 +285,8 @@ def evaluate_approach_step_1(step, evaluation_lags, gold_standard, results=None,
     return evaluation_report_agg
 
 
-def evaluate_approach_steps_1_2(step, evaluation_lags, gold_standard, results=None, save: bool = True, args=None):
+def evaluate_approach_steps_1_2(step, evaluation_lags, results=None, save: bool = True):
     print(f"Evaluation Step 2: change type detection accuracy")
-
-    dir_input, dir_output, results_file_name = args
     if step == 1:
         eval_focus = ['change_point']
     elif step == 2:
@@ -301,7 +297,8 @@ def evaluate_approach_steps_1_2(step, evaluation_lags, gold_standard, results=No
         print("Invalid value. Exiting...")
         sys.exit()
 
-
+    # load gold standard and detected drifts
+    gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
     if results is None:
         results = pd.read_csv(Path(dir_input, results_file_name))
 
@@ -369,12 +366,8 @@ def evaluate_approach_steps_1_2(step, evaluation_lags, gold_standard, results=No
     return evaluation_report_agg
 
 
-def evaluate_approach_steps_1_3(step, evaluation_lags, gold_standard, results=None, save: bool = True, args=None):
-
-    dir_input, dir_output, results_file_name = args
-
+def evaluate_approach_steps_1_3(step, evaluation_lags, results=None, save: bool = True):
     print(f"Evaluation Step 3: drift type detection accuracy")
-
     if step == 1:
         eval_focus = ['change_point']
     elif step == 2:
@@ -384,7 +377,8 @@ def evaluate_approach_steps_1_3(step, evaluation_lags, gold_standard, results=No
     else:
         print("Invalid value. Exiting...")
         sys.exit()
-
+    # load gold standard and detected drifts
+    gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
     if results is None:
         results = pd.read_csv(Path(dir_input, results_file_name))
 
@@ -450,17 +444,14 @@ def evaluate_approach_steps_1_3(step, evaluation_lags, gold_standard, results=No
     return evaluation_report_agg
 
 
-def main(step: int = 0, gold_standard = None, lags: List[int] = None, args: tuple = None, results=None, save=True):
-
-
-
+def main(step: int = 0, lags: List[int] = None, results=None, save=True):
 
     if step == 1:
-        report = evaluate_approach_step_1(step, lags, gold_standard, results, save, args)
+        report = evaluate_approach_step_1(step, lags, results, save)
     elif step == 2:
-        report = evaluate_approach_steps_1_2(step, lags, gold_standard, results, save, args)
+        report = evaluate_approach_steps_1_2(step, lags, results, save)
     elif step == 3:
-        report = evaluate_approach_steps_1_3(step, lags, gold_standard, results, save, args)
+        report = evaluate_approach_steps_1_3(step, lags, results, save)
     else:
         ValueError("Wrong argument in 'main_hyperparameter'")
         report = pd.DataFrame()
@@ -549,101 +540,44 @@ def get_actual_and_detected_change_types():
 
     return evaluation_report
 
-#if __name__ == '__main__':
-#    timing = package.classes_axillary.ExecutionTiming()
-#
-#    #evaluation_lags = [1, 2.5, 5, 10, 15, 20] #[1, 5, 10]
-#    evaluation_lags = [1, 2.5, 5]
-#    data_collection = 'test'
-#    change_point_techniques = ['emd', 'prodrift', 'zheng', 'bose_j', 'bose_wc', 'process_graphs', 'lcdd', 'adwin_j']
-#    #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
-#    approach_options = ['approach']
-#
-#    #for data_collection in data_collections:
-#    for change_point_technique in change_point_techniques:
-#        for approach in approach_options:
-#            print(f"WIP: {change_point_technique}, approach {approach} ")
-#            results_file_name = f'results_{change_point_technique}_{data_collection}_{approach}.csv'
-#
-#
-#            path_to_drift_info = Path('../scdd/data/input', data_collection, 'drift_info.csv')
-#            dir_input = Path('output')
-#            dir_output = Path('output')
-#            #dir_output.mkdir(parents=True, exist_ok=True)
-#
-#            if approach.endswith('step_3'):
-#                main(step=3, lags=evaluation_lags)
-#            elif approach.endswith('steps_2_3'):
-#                main(step=2, lags=evaluation_lags)
-#                main(step=3, lags=evaluation_lags)
-#            else:
-#                main(step=1, lags=evaluation_lags)
-#                #main(step=2, lags=evaluation_lags)
-#                #main(step=3, lags=evaluation_lags)
-#
-#            #get_actual_and_detected_change_types()
-#            #main_hyperparameter(step=1)
-#            #main_hyperparameter(step=2)
-#            #main_hyperparameter(step=3)
-#
-#            timing.report_interim()
-#
-#    timing.report_end()
-#    sys.exit()
-
-
-def process_task(args):
-    change_point_technique, approach, evaluation_lags, data_collectiom = args
-    results_file_name = f'results_{change_point_technique}_{data_collection}_{approach}.csv'
-    path_to_drift_info = Path('../scdd/data/input', data_collection, 'drift_info.csv')
-    dir_input = Path('output')
-    dir_output = Path('output')
-
-    args = (dir_input, dir_output, results_file_name)
-    # dir_output.mkdir(parents=True, exist_ok=True)
-
-    # load gold standard and detected drifts
-    gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
-
-
-    if approach.endswith('step_3'):
-        main(step=3, gold_standard=gold_standard, lags=evaluation_lags, args=args)
-    elif approach.endswith('steps_2_3'):
-        main(step=2, gold_standard=gold_standard, lags=evaluation_lags, args=args)
-        main(step=3, gold_standard=gold_standard, lags=evaluation_lags, args=args)
-    else:
-        main(step=1, gold_standard=gold_standard, lags=evaluation_lags, args=args)
-
-
 if __name__ == '__main__':
     timing = package.classes_axillary.ExecutionTiming()
 
-    evaluation_lags = [1, 2.5, 5, 10, 15, 20]
+    #evaluation_lags = [1, 2.5, 5, 10, 15, 20] #[1, 5, 10]
+    evaluation_lags = [1, 2.5, 5]
     data_collection = 'test'
-    change_point_techniques = ['emd', 'prodrift', 'zheng', 'bose_j', 'bose_wc', 'process_graphs', 'lcdd', 'adwin_j']
+    change_point_techniques = ['emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j']
+    #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
     approach_options = ['approach']
 
-    argument_combinations = [(technique, approach, evaluation_lags, collection)
-                         for technique in change_point_techniques
-                         for approach in approach_options
-                         for collection in [data_collection]]
-
-
-   # Get the number of CPU cores
-#    num_cores = multiprocessing.cpu_count() - 2
-    num_cores = 10
-    print(f"Number of CPU cores available: {num_cores}")
-
-    pool = multiprocessing.Pool()  # Initialize a multiprocessing Pool
-
+    #for data_collection in data_collections:
     for change_point_technique in change_point_techniques:
         for approach in approach_options:
-            print(f"WIP: {change_point_technique}, scope {approach} ")
-            # Distribute tasks across multiple processes
-            pool.map(process_task, argument_combinations)
+            print(f"WIP: {change_point_technique}, approach {approach} ")
+            results_file_name = f'results_{change_point_technique}_{data_collection}_{approach}.csv'
 
-    pool.close()  # Close the pool to prevent any more tasks from being submitted
-    pool.join()  # Wait for all processes to complete
+
+            path_to_drift_info = Path('../scdd/data/input2', data_collection, 'drift_info.csv')
+            dir_input = Path('output')
+            dir_output = Path('output')
+            #dir_output.mkdir(parents=True, exist_ok=True)
+
+            if approach.endswith('step_3'):
+                main(step=3, lags=evaluation_lags)
+            elif approach.endswith('steps_2_3'):
+                main(step=2, lags=evaluation_lags)
+                main(step=3, lags=evaluation_lags)
+            else:
+                main(step=1, lags=evaluation_lags)
+                #main(step=2, lags=evaluation_lags)
+                #main(step=3, lags=evaluation_lags)
+
+            #get_actual_and_detected_change_types()
+            #main_hyperparameter(step=1)
+            #main_hyperparameter(step=2)
+            #main_hyperparameter(step=3)
+
+            timing.report_interim()
 
     timing.report_end()
     sys.exit()
