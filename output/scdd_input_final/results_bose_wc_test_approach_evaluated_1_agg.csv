@@ -1,0 +1,4 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+0,test,bose_wc,1.0,change_point,0,0,8547,0.0,0.0,
+1,test,bose_wc,2.5,change_point,0,0,8547,0.0,0.0,
+2,test,bose_wc,5.0,change_point,0,0,8547,0.0,0.0,

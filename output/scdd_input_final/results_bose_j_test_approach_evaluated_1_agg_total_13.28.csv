@@ -1,0 +1,2 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+2,test,bose_j,5.0,change_point,695,1222,8547,0.36254564423578506,0.08131508131508132,0.13283639143730888
