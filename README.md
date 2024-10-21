@@ -74,7 +74,7 @@ To obtain our evaluation results for Steps 2 and 3:
    - 'approach_step_3' to obtain results for Step 3 (Steps 1 and 2 use gold standard)
    - 'approach_steps_2_3' to obtain results for Steps 2 and 3 (Step 1 uses gold standard)
    - 'approach' to obtain end-to-end results
-4. Run the 'evaluate.py' and 'evaluate_groped' scripts from the folder 'evaluation_paper/' to get evaluation results
+4. Run the 'evaluate.py' and 'evaluate_grouped' scripts from the folder 'evaluation_paper/' to get evaluation results
 
 To replicate results for Step 1, repeat the steps above for other change point detection techniques,
 replace the value 'process_graphs' in parameter 'STEP1' ('packages/configurations.py') with one of the following options:
