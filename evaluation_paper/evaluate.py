@@ -248,6 +248,13 @@ def evaluate_approach_step_1(step, evaluation_lags, results=None, save: bool = T
                     precision = get_precision(TP, FP)
                     recall = get_recall(TP, FN_TP)
                     f1_score = get_f1_score(precision, recall)
+
+                    n_drifts = len(set(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_id"].values[0]))
+                    n_change_points = len(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "change_point"].values[0])
+
+                    n_gradual = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("gradual")
+                    n_sudden = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("sudden")
+
                     evaluation_row = {'collection_name': eval_parameters['collection_name'],
                                       'log_name': eval_parameters['log_name'],
                                       'noise_level': eval_parameters['noise_level'],
@@ -256,6 +263,10 @@ def evaluate_approach_step_1(step, evaluation_lags, results=None, save: bool = T
                                       #'window_size': eval_parameters['window_size'],
                                       'detected_cp': detected_cp_selected,
                                       'actual_cp': actual_cp_selected,
+                                      'n_drifts': n_drifts,
+                                      'n_change_points': n_change_points,
+                                      'n_sudden': n_sudden,
+                                      'n_gradual': n_gradual, 
                                       'log_size': log_size,
                                       'lag': lag,
                                       'lag_indices': lag_acc,
@@ -330,6 +341,13 @@ def evaluate_approach_steps_1_2(step, evaluation_lags, results=None, save: bool 
                 recall = get_recall(TP, FN_TP)
                 f1_score = get_f1_score(precision, recall)
 
+                n_drifts = len(set(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_id"].values[0]))
+                n_change_points = len(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "change_point"].values[0])
+
+                n_gradual = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("gradual")
+                n_sudden = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("sudden")
+
+
                 evaluation_row = {'collection_name': eval_parameters['collection_name'],
                                   'log_name': eval_parameters['log_name'],
                                   'noise_level': eval_parameters['noise_level'],
@@ -338,6 +356,10 @@ def evaluate_approach_steps_1_2(step, evaluation_lags, results=None, save: bool 
                                   #'window_size': eval_parameters['window_size'],
                                   'detected_cp': detected_cp_selected,
                                   'actual_cp': actual_cp_selected,
+                                  'n_drifts': n_drifts,
+                                  'n_change_points': n_change_points,
+                                  'n_sudden': n_sudden,
+                                  'n_gradual': n_gradual, 
                                   'log_size': log_size,
                                   'lag': lag,
                                   'lag_indices': lag_acc,
@@ -408,6 +430,12 @@ def evaluate_approach_steps_1_3(step, evaluation_lags, results=None, save: bool 
                 recall = get_recall(TP, FN_TP)
                 f1_score = get_f1_score(precision, recall)
 
+                n_drifts = len(set(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_id"].values[0]))
+                n_change_points = len(gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "change_point"].values[0])
+
+                n_gradual = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("gradual")
+                n_sudden = gold_standard.loc[gold_standard["log_name"] == eval_parameters["log_name"], "drift_type"].values[0].count("sudden")
+
                 evaluation_row = {'collection_name': eval_parameters['collection_name'],
                                   'log_name': eval_parameters['log_name'],
                                   'noise_level': eval_parameters['noise_level'],
@@ -416,6 +444,10 @@ def evaluate_approach_steps_1_3(step, evaluation_lags, results=None, save: bool 
                                   #'window_size': eval_parameters['window_size'],
                                   'detected_cp': detected_cp_selected,
                                   'actual_cp': actual_cp_selected,
+                                  'n_drifts': n_drifts,
+                                  'n_change_points': n_change_points,
+                                  'n_sudden': n_sudden,
+                                  'n_gradual': n_gradual, 
                                   'log_size': log_size,
                                   'lag': lag,
                                   'lag_indices': lag_acc,
@@ -544,7 +576,7 @@ if __name__ == '__main__':
     timing = package.classes_axillary.ExecutionTiming()
 
     #evaluation_lags = [1, 2.5, 5, 10, 15, 20] #[1, 5, 10]
-    evaluation_lags = [1, 2.5, 5]
+    evaluation_lags = [1, 2.5, 5, 10, 15, 20]
     data_collection = 'test'
     change_point_techniques = ['emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j']
     #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
@@ -557,7 +589,7 @@ if __name__ == '__main__':
             results_file_name = f'results_{change_point_technique}_{data_collection}_{approach}.csv'
 
 
-            path_to_drift_info = Path('../scdd/data/input2', data_collection, 'drift_info.csv')
+            path_to_drift_info = Path('../scdd/data/input', data_collection, 'drift_info.csv')
             dir_input = Path('output')
             dir_output = Path('output')
             #dir_output.mkdir(parents=True, exist_ok=True)

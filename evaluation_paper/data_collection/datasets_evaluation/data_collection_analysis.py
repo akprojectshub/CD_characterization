@@ -124,7 +124,8 @@ def main(num_cores=None):
 
     result_df = pd.DataFrame(result_dict)
     result_dict_summary = calc_total_averages(result_dict)
-    result_df = result_df.append(result_dict_summary, ignore_index=True)
+#    result_df = result_df.append(result_dict_summary, ignore_index=True)
+    result_df = pd.concat([result_df, pd.DataFrame([result_dict_summary])], ignore_index=True)
     result_df.to_csv(os.path.join(dir_output,
                                   f'data_collection_analysis.csv'), index=True)
 
@@ -132,10 +133,10 @@ def main(num_cores=None):
 
 
 if __name__ == '__main__':
-    dir_input = os.path.join('/work/alexkrau/projects/scdd/data/input2/test')
-    dir_output = os.path.join('/work/alexkrau/projects/scdd/data/input2/test')
+    dir_input = os.path.join('/work/alexkrau/projects/scdd/data/input/train')
+    dir_output = os.path.join('/work/alexkrau/projects/scdd/data/input/train')
     #dir_output = os.path.join('evaluation')
     timing = package.classes_axillary.ExecutionTiming()
-    main(num_cores=50)
+    main(num_cores=80)
     timing.report_end()
     sys.exit()

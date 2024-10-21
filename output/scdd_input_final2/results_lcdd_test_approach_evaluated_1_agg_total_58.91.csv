@@ -1,0 +1,2 @@
+,noise_level,method,lag,eval_focus,TP,FP,FN_TP,Precision,Recall,F1_score
+2,test,lcdd,5.0,change_point,5792,5324,8547,0.5210507376754228,0.6776646776646776,0.5891267863499974
