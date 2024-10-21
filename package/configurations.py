@@ -5,10 +5,10 @@ from pathlib import Path
 # Default output directory
 DEFAULT_OUTPUT_DIR = Path("output")
 # Default input directory
-DEFAULT_INPUT_DIR = Path("input")
+#DEFAULT_INPUT_DIR = Path("input")
 
 # To reproduce evaluation results, set the input directory to the following path
-#DEFAULT_INPUT_DIR = Path("evaluation_paper", "data_collection", "datasets_evaluation")
+DEFAULT_INPUT_DIR = Path("evaluation_paper", "data_collection", "datasets_evaluation")
 
 
 ###################################################################

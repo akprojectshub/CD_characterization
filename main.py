@@ -213,27 +213,30 @@ def main_multiprocess(num_cores: int = None, approach: str = 'approach'):
     paths = get_all_paths_to_event_logs(input_dir=config.DEFAULT_INPUT_DIR, file_endwith='.xes')
     arguments = create_arguments(paths, approach)
 
-    # Set output file name/path and create the directory
-    output_file_name = f"results_{config.STEP1['method']}_{config.DEFAULT_INPUT_DIR.parts[-1]}_{approach}.csv"
-    config.DEFAULT_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    output_path = Path(config.DEFAULT_OUTPUT_DIR, output_file_name)
+    all_step_1_approaches = ['emd', 'prodrift', 'zheng', 'bose_j', 'process_graphs', 'lcdd', 'adwin_j']
+    for step_1_approach in all_step_1_approaches:
+        config.STEP1['method'] = step_1_approach
+        # Set output file name/path and create the directory
+        output_file_name = f"results_{config.STEP1['method']}_{config.DEFAULT_INPUT_DIR.parts[-1]}_{approach}.csv"
+        config.DEFAULT_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+        output_path = Path(config.DEFAULT_OUTPUT_DIR, output_file_name)
 
-    # Multiprocessing
-    freeze_support()  # for windows support
-    tqdm.set_lock(RLock())  # for managing output contention
-    results = pd.DataFrame()
+        # Multiprocessing
+        freeze_support()  # for windows support
+        tqdm.set_lock(RLock())  # for managing output contention
+        results = pd.DataFrame()
 
-    with Pool(num_cores, initializer=tqdm.set_lock, initargs=(tqdm.get_lock(),)) as p:
-        count_temp = 0
-        for result in tqdm(p.imap(callFunction, arguments),
-                           desc="Calculation in progress...",
-                           total=len(arguments)):
-            results = pd.concat([results, result], ignore_index=True)
-            count_temp += 1
-            if count_temp % 100 == 0:
-                results.to_csv(output_path, index=False)
+        with Pool(num_cores, initializer=tqdm.set_lock, initargs=(tqdm.get_lock(),)) as p:
+            count_temp = 0
+            for result in tqdm(p.imap(callFunction, arguments),
+                               desc="Calculation in progress...",
+                               total=len(arguments)):
+                results = pd.concat([results, result], ignore_index=True)
+                count_temp += 1
+                if count_temp % 100 == 0:
+                    results.to_csv(output_path, index=False)
 
-    results.to_csv(output_path, index=False)
+        results.to_csv(output_path, index=False)
 
     return None
 
