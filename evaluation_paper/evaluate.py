@@ -544,7 +544,17 @@ if __name__ == '__main__':
 
     evaluation_lags = [5] #[1, 5, 10]
     data_collections = ['datasets_evaluation']
-    approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
+    #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
+    approach_options = ['approach']
+    file_names = [
+        "results_adwin_j_datasets_evaluation_approach.csv",
+        "results_bose_j_datasets_evaluation_approach.csv",
+        "results_emd_datasets_evaluation_approach.csv",
+        "results_lcdd_datasets_evaluation_approach.csv",
+        "results_process_graphs_datasets_evaluation_approach.csv",
+        "results_prodrift_datasets_evaluation_approach.csv",
+        "results_zheng_datasets_evaluation_approach.csv"
+    ]
 
     for data_collection in data_collections:
         for approach in approach_options:
@@ -561,9 +571,10 @@ if __name__ == '__main__':
                 main(step=2, lags=evaluation_lags)
                 main(step=3, lags=evaluation_lags)
             else:
-                main(step=1, lags=evaluation_lags)
-                main(step=2, lags=evaluation_lags)
-                main(step=3, lags=evaluation_lags)
+                for file_name in file_names:
+                    main(step=1, lags=evaluation_lags, results=file_name)
+                #main(step=2, lags=evaluation_lags)
+                #main(step=3, lags=evaluation_lags)
 
             #get_actual_and_detected_change_types()
             #main_hyperparameter(step=1)
