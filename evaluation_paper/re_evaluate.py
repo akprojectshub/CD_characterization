@@ -2,7 +2,7 @@ import os
 import sys
 import pandas as pd
 import package.classes_axillary
-from cdrift.evaluation import getTP_FP
+from cdrift.evaluation import getTP_FP, assign_changepoints
 import numpy as np
 from package import utilities as util, configurations as config
 from package.utilities import create_eval_parameters, create_configuration_set
@@ -10,7 +10,7 @@ from pathlib import Path
 import pickle
 from sklearn.metrics import confusion_matrix, f1_score, classification_report, precision_score, recall_score
 from typing import List
-
+from package import extract_change_patterns as ext_change_patterns
 #project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 #sys.path.append(project_dir)
 
@@ -186,14 +186,11 @@ def main_hyperparameter(step):
     return best_group_name, best_weighted_F1_avg
 
 
-def get_total_evaluation_results(evaluation_report):
+def get_total_evaluation_results(evaluation_report, grouping = ['noise_level', 'method', 'lag', 'eval_focus']):
     aggregations = {
         'TP': 'sum',
         'FP': 'sum',
         'FN_TP': 'sum'}
-    # grouping = ['noise_level', 'complexity', 'method', 'window_size', 'lag', 'eval_focus']
-    #grouping = ['noise_level', 'method', 'window_size', 'lag', 'eval_focus']
-    grouping = ['noise_level', 'method', 'lag', 'eval_focus']
     evaluation_report_agg = evaluation_report.groupby(grouping).agg(aggregations)
 
     evaluation_report_agg = evaluation_report_agg.assign(Precision=lambda x: get_precision(x['TP'], x['FP']))
@@ -201,6 +198,131 @@ def get_total_evaluation_results(evaluation_report):
     evaluation_report_agg = evaluation_report_agg.assign(F1_score=lambda x: get_f1_score(x['Precision'], x['Recall']))
 
     return evaluation_report_agg
+
+
+def create_matching_tuples(cp_detected, cp_actual, lag_acc):
+    # Get the matched changepoints using the provided assign_changepoints function
+    cp_matched = assign_changepoints(cp_detected, cp_actual, lag_window=lag_acc)
+
+    # Extract the detected and actual changepoints that are already matched
+    detected_matched = {v[0] for v in cp_matched}
+    actual_matched = {v[1] for v in cp_matched}
+
+    # Collect changepoints from cp_detected that are not matched
+    unmatched_detected = [(cp, np.NaN) for cp in cp_detected if cp not in detected_matched]
+
+    # Collect changepoints from cp_actual that are not matched
+    unmatched_actual = [(np.NaN, cp) for cp in cp_actual if cp not in actual_matched]
+
+    # Combine unmatched detected, unmatched actual, and matched changepoints
+    all_assignments = unmatched_detected + unmatched_actual + cp_matched
+
+    return all_assignments
+
+
+def get_TP_FP_FN_TP(match):
+    if not np.isnan(match[0]) and not np.isnan(match[1]):
+        return 1, 0, 1  # TP = 1, FP = 0, FN_TP = 1
+    elif np.isnan(match[0]) and not np.isnan(match[1]):
+        return 0, 0, 1  # TP = 0, FP = 0, FN_TP = 1
+    elif not np.isnan(match[0]) and np.isnan(match[1]):
+        return 0, 1, 0  # TP = 0, FP = 1, FN_TP = 0
+    return 0, 0, 0  # Default case, in case of (np.nan, np.nan)
+
+
+def add_change_patterns(change_points_and_types_actual, change_pattern):
+    """Add change pattern values to change points, handling 'gradual_end' appropriately."""
+    result = []
+    index = 0
+    for i, (point, point_type, point_type_desc) in enumerate(change_points_and_types_actual):
+        if point_type == 'gradual_end':
+            # Use the value from the previous tuple
+            if result:  # Ensure that there is a previous value
+                result.append(result[-1])
+                index += 1# Append the last value
+        else:
+            # Add the current change pattern value
+            result.append(change_pattern[i-index])
+
+    # Combine the results with the original tuples
+    final_result = [
+        (point, point_type, point_type_desc, change)
+        for (point, point_type, point_type_desc), change in zip(change_points_and_types_actual, result)
+    ]
+
+    return final_result
+
+
+def evaluate_approach_step_1_by_pattern(step, evaluation_lags, results=None):
+    print(f"Evaluation Step 1: change point detection accuracy (by change pattern)")
+
+    # load gold standard and detected drifts
+    gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
+
+    # load change patterns
+    change_patterns = ext_change_patterns.generate_change_patterns_csv(path_to_drift_info)
+
+    if results is None:
+        results = pd.read_csv(Path(dir_input, results_file_name))
+
+    evaluation_report = pd.DataFrame()
+
+    eval_configs = create_configuration_set(gold_standard, results)
+
+    for i, eval_config in enumerate(eval_configs):
+        print(f"Evaluation in progress: {len(eval_configs)}/{i + 1}: {eval_config}")
+        eval_parameters = create_eval_parameters(eval_config, results)
+        if eval_parameters is not None:
+            change_points_and_types_detected = get_detected_change_point_and_type(results, eval_parameters)
+            change_points_and_types_actual = get_actual_change_point_and_type(gold_standard, eval_parameters)
+            change_pattern = change_patterns.loc[eval_parameters['log_name'], 'change_pattern'] if eval_parameters['log_name'] in change_patterns.index else []
+            change_points_and_types_actual = add_change_patterns(change_points_and_types_actual, change_pattern)
+            detected_cp_selected = [item[0] for item in change_points_and_types_detected]
+            actual_cp_selected = [item[0] for item in change_points_and_types_actual]
+            for lag in evaluation_lags:
+                log_size = calc_log_size(results, eval_parameters['log_name'])
+                lag_acc = int(log_size / 100 * lag)
+                matches = create_matching_tuples(detected_cp_selected, actual_cp_selected, lag_acc)
+                for match in matches:
+                    TP, FP, FN_TP = get_TP_FP_FN_TP(match)
+                    if np.isnan(match[1]):
+                        change_pattern_type = "na"
+                    else:
+                        change_pattern_type = [item[3] for item in change_points_and_types_actual if item[0] == match[1]][0]
+                    precision = get_precision(TP, FP)
+                    recall = get_recall(TP, FN_TP)
+                    f1_score = get_f1_score(precision, recall)
+                    evaluation_row = {'collection_name': eval_parameters['collection_name'],
+                                      'log_name': eval_parameters['log_name'],
+                                      'noise_level': eval_parameters['noise_level'],
+                                      'complexity': eval_parameters['complexity'],
+                                      'method': eval_parameters['method'],
+                                      #'window_size': eval_parameters['window_size'],
+                                      'detected_cp': match[0],
+                                      'actual_cp': match[1],
+                                      'change_pattern': change_pattern_type,
+                                      'log_size': log_size,
+                                      'lag': lag,
+                                      'lag_indices': lag_acc,
+                                      'TP': TP,
+                                      'FP': FP,
+                                      'FN_TP': FN_TP,
+                                      'precision': precision,
+                                      'recall': recall,
+                                      'F1_score': f1_score}
+                    evaluation_report = pd.concat([evaluation_report, pd.DataFrame.from_records([evaluation_row])],
+                                                  ignore_index=True)
+
+    evaluation_report.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}.csv'), index=False)
+
+    #groupings = [['method'], ['method', 'change_pattern'], ['method', 'change_pattern', 'noise_level']]
+    groupings = [['method', 'change_pattern']]
+    for group in groupings:
+        evaluation_report_agg = get_total_evaluation_results(evaluation_report, grouping=group)
+        evaluation_report_agg.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}_agg_group_{len(group)}.csv'),
+                                     index=True)
+    return evaluation_report_agg
+
 
 
 def evaluate_approach_step_1(step, evaluation_lags, results=None, save: bool = True):
@@ -453,6 +575,8 @@ def main(step: int = 0, lags: List[int] = None, results=None, save=True):
         report = evaluate_approach_steps_1_2(step, lags, results, save)
     elif step == 3:
         report = evaluate_approach_steps_1_3(step, lags, results, save)
+    elif step == 4:
+        report = evaluate_approach_step_1_by_pattern(step, lags, results)
     else:
         ValueError("Wrong argument in 'main_hyperparameter'")
         report = pd.DataFrame()
@@ -547,7 +671,7 @@ if __name__ == '__main__':
     evaluation_lags = [5] #[1, 5, 10]
     data_collections = ['datasets_evaluation']
     #approach_options = ['approach', 'approach_step_3', 'approach_steps_2_3']
-    approach_options = ['approach']
+    approach_options = ['step_1_by_pattern']
     file_names = [
         "results_adwin_j_datasets_evaluation_approach.csv",
         "results_bose_j_datasets_evaluation_approach.csv",
@@ -557,7 +681,7 @@ if __name__ == '__main__':
         "results_prodrift_datasets_evaluation_approach.csv",
         "results_zheng_datasets_evaluation_approach.csv"
     ]
-    dir_input = Path('../output')
+    dir_input = Path('../output/reproduced')
     dir_output = Path('../output')
     #dir_input = Path('output')
     #dir_output = Path('output')
@@ -571,7 +695,7 @@ if __name__ == '__main__':
                 print(f"WIP: data_collection: {data_collection}, approach {approach} ")
                 #results_file_name = f'results_{data_collection}_{approach}.csv'
                 #dir_output.mkdir(parents=True, exist_ok=True)
-                results = pd.read_csv(f'../output/{results_file_name}')
+                results = pd.read_csv(f'{dir_input}/{results_file_name}')
                 #results = pd.read_csv(f'{project_dir}/output/{results_file_name}')
 
                 if approach.endswith('step_3'):
@@ -579,6 +703,8 @@ if __name__ == '__main__':
                 elif approach.endswith('steps_2_3'):
                     main(step=2, lags=evaluation_lags)
                     main(step=3, lags=evaluation_lags)
+                elif approach.endswith('step_1_by_pattern'):
+                    main(step=4, lags=evaluation_lags)
                 else:
                     main(step=1, lags=evaluation_lags, results=results)
                     main(step=2, lags=evaluation_lags, results=results)
