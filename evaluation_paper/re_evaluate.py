@@ -11,8 +11,10 @@ import pickle
 from sklearn.metrics import confusion_matrix, f1_score, classification_report, precision_score, recall_score
 from typing import List
 from package import extract_change_patterns as ext_change_patterns
+from package import extract_change_severity as ext_change_severity
 #project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 #sys.path.append(project_dir)
+import ast
 
 
 def extract_unique_sorted_integers(df, column_name):
@@ -253,14 +255,18 @@ def add_change_patterns(change_points_and_types_actual, change_pattern):
     return final_result
 
 
-def evaluate_approach_step_1_by_pattern(step, evaluation_lags, results=None):
+def evaluate_approach_step_1_by_pattern(step, evaluation_lags, results=None, option: str = 'change_pattern'):
     print(f"Evaluation Step 1: change point detection accuracy (by change pattern)")
 
     # load gold standard and detected drifts
     gold_standard = util.create_and_save_gold_standard_from_drift_info(path_to_drift_info)
 
     # load change patterns
-    change_patterns = ext_change_patterns.generate_change_patterns_csv(path_to_drift_info)
+    if option == 'change_severity':
+        additional_change_info = ext_change_severity.generate_change_severity_csv(path_to_drift_info, output_file="change_severity_10_groups.csv")
+    else:
+        additional_change_info = ext_change_patterns.generate_change_patterns_csv(path_to_drift_info)
+    additional_change_info = additional_change_info.set_index("log_name")
 
     if results is None:
         results = pd.read_csv(Path(dir_input, results_file_name))
@@ -275,8 +281,9 @@ def evaluate_approach_step_1_by_pattern(step, evaluation_lags, results=None):
         if eval_parameters is not None:
             change_points_and_types_detected = get_detected_change_point_and_type(results, eval_parameters)
             change_points_and_types_actual = get_actual_change_point_and_type(gold_standard, eval_parameters)
-            change_pattern = change_patterns.loc[eval_parameters['log_name'], 'change_pattern'] if eval_parameters['log_name'] in change_patterns.index else []
-            change_points_and_types_actual = add_change_patterns(change_points_and_types_actual, change_pattern)
+            change_info_additional = additional_change_info.loc[eval_parameters['log_name'], option] if eval_parameters['log_name'] in additional_change_info.index else []
+            change_info_additional = ast.literal_eval(change_info_additional)
+            change_points_and_types_actual = add_change_patterns(change_points_and_types_actual, change_info_additional)
             detected_cp_selected = [item[0] for item in change_points_and_types_detected]
             actual_cp_selected = [item[0] for item in change_points_and_types_actual]
             for lag in evaluation_lags:
@@ -313,13 +320,13 @@ def evaluate_approach_step_1_by_pattern(step, evaluation_lags, results=None):
                     evaluation_report = pd.concat([evaluation_report, pd.DataFrame.from_records([evaluation_row])],
                                                   ignore_index=True)
 
-    evaluation_report.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}.csv'), index=False)
+    evaluation_report.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}_{option}.csv'), index=False)
 
     #groupings = [['method'], ['method', 'change_pattern'], ['method', 'change_pattern', 'noise_level']]
     groupings = [['method', 'change_pattern']]
     for group in groupings:
         evaluation_report_agg = get_total_evaluation_results(evaluation_report, grouping=group)
-        evaluation_report_agg.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}_agg_group_{len(group)}.csv'),
+        evaluation_report_agg.to_csv(Path(dir_output, f'{results_file_name[:-4]}_evaluated_{step}_{option}_agg_group_{len(group)}.csv'),
                                      index=True)
     return evaluation_report_agg
 
@@ -576,7 +583,7 @@ def main(step: int = 0, lags: List[int] = None, results=None, save=True):
     elif step == 3:
         report = evaluate_approach_steps_1_3(step, lags, results, save)
     elif step == 4:
-        report = evaluate_approach_step_1_by_pattern(step, lags, results)
+        report = evaluate_approach_step_1_by_pattern(step, lags, results, option='change_severity')
     else:
         ValueError("Wrong argument in 'main_hyperparameter'")
         report = pd.DataFrame()

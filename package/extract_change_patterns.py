@@ -69,9 +69,13 @@ def assign_category(row):
 
 
 def generate_change_patterns_csv(file_path, output_file="change_patterns.csv"):
-    """Detect change patterns from the given CSV file and generate an output CSV."""
-    df = detect_change_patterns(file_path)
-    df['change_pattern'] = df.apply(assign_category, axis=1)
-    df = df.groupby('log_name').agg({'change_pattern': list})
-    df.to_csv(f"{os.path.dirname(file_path)}/{output_file}", index=True)
+    try:
+        df = pd.read_csv(f"{os.path.dirname(file_path)}/{output_file}")
+    except:
+        """Detect change patterns from the given CSV file and generate an output CSV."""
+        df = detect_change_patterns(file_path)
+        #df = df.sort_values(by=df.columns[:3].tolist())
+        df['change_pattern'] = df.apply(assign_category, axis=1)
+        df = df.groupby('log_name').agg({'change_pattern': list})
+        df.to_csv(f"{os.path.dirname(file_path)}/{output_file}", index=True)
     return df
