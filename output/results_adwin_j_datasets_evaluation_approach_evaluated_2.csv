@@ -1,0 +1,901 @@
+collection_name,log_name,noise_level,complexity,method,detected_cp,actual_cp,log_size,lag,lag_indices,eval_focus,TP,FP,FN_TP,precision,recall,F1_score
+with_noise_5,log_71_1692952512.xes,without_noise,,adwin_j,[1416],"[1414, 2489]",7673,5,383,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_71_1692952512.xes,without_noise,,adwin_j,"[2450, 5958]","[3724, 5950]",7673,5,383,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_71_1692952512.xes,without_noise,,adwin_j,"[4031, 6223]","[4718, 6652]",7673,5,383,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_71_1692952512.xes,with_noise_10,,adwin_j,[4231],"[1414, 2489]",7673,5,383,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_71_1692952512.xes,with_noise_10,,adwin_j,"[1451, 5951]","[3724, 5950]",7673,5,383,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_71_1692952512.xes,with_noise_10,,adwin_j,"[2550, 6263]","[4718, 6652]",7673,5,383,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_71_1692952512.xes,with_noise_5,,adwin_j,[4111],"[1414, 2489]",7673,5,383,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_71_1692952512.xes,with_noise_5,,adwin_j,"[1416, 5959]","[3724, 5950]",7673,5,383,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_71_1692952512.xes,with_noise_5,,adwin_j,"[2480, 6263]","[4718, 6652]",7673,5,383,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_34_1692952321.xes,without_noise,,adwin_j,"[1161, 2202]",[1165],4103,5,205,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_34_1692952321.xes,without_noise,,adwin_j,[],[2205],4103,5,205,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_34_1692952321.xes,without_noise,,adwin_j,[],[2867],4103,5,205,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_34_1692952321.xes,with_noise_10,,adwin_j,[1161],[1165],4103,5,205,sudden,1,0,1,1.0,1.0,1.0
+with_noise_5,log_34_1692952321.xes,with_noise_10,,adwin_j,[2198],[2205],4103,5,205,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_34_1692952321.xes,with_noise_10,,adwin_j,[2621],[2867],4103,5,205,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_34_1692952321.xes,with_noise_5,,adwin_j,"[1161, 2206]",[1165],4103,5,205,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_34_1692952321.xes,with_noise_5,,adwin_j,[],[2205],4103,5,205,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_34_1692952321.xes,with_noise_5,,adwin_j,[],[2867],4103,5,205,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_21_1692952246.xes,without_noise,,adwin_j,[],[],6924,5,346,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_21_1692952246.xes,without_noise,,adwin_j,[1189],"[1096, 3150, 5287]",6924,5,346,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_21_1692952246.xes,without_noise,,adwin_j,[1660],"[1828, 4136, 5888]",6924,5,346,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_21_1692952246.xes,with_noise_10,,adwin_j,[],[],6924,5,346,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_21_1692952246.xes,with_noise_10,,adwin_j,[1049],"[1096, 3150, 5287]",6924,5,346,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_21_1692952246.xes,with_noise_10,,adwin_j,[1600],"[1828, 4136, 5888]",6924,5,346,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_21_1692952246.xes,with_noise_5,,adwin_j,[],[],6924,5,346,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_21_1692952246.xes,with_noise_5,,adwin_j,[1189],"[1096, 3150, 5287]",6924,5,346,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_21_1692952246.xes,with_noise_5,,adwin_j,[1660],"[1828, 4136, 5888]",6924,5,346,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_30_1692952304.xes,without_noise,,adwin_j,[2041],[],3365,5,168,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_30_1692952304.xes,without_noise,,adwin_j,[1254],[1241],3365,5,168,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_30_1692952304.xes,without_noise,,adwin_j,[1740],[2080],3365,5,168,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_30_1692952304.xes,with_noise_10,,adwin_j,[2081],[],3365,5,168,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_30_1692952304.xes,with_noise_10,,adwin_j,[1284],[1241],3365,5,168,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_30_1692952304.xes,with_noise_10,,adwin_j,[1780],[2080],3365,5,168,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_30_1692952304.xes,with_noise_5,,adwin_j,[2041],[],3365,5,168,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_30_1692952304.xes,with_noise_5,,adwin_j,[1254],[1241],3365,5,168,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_30_1692952304.xes,with_noise_5,,adwin_j,[1740],[2080],3365,5,168,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,without_noise,,adwin_j,[],[1087],7867,5,393,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,without_noise,,adwin_j,[],"[2286, 4084, 5962]",7867,5,393,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,without_noise,,adwin_j,[],"[3016, 4958, 6779]",7867,5,393,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_10,,adwin_j,[],[1087],7867,5,393,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_10,,adwin_j,[],"[2286, 4084, 5962]",7867,5,393,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_10,,adwin_j,[],"[3016, 4958, 6779]",7867,5,393,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_5,,adwin_j,[],[1087],7867,5,393,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_5,,adwin_j,[],"[2286, 4084, 5962]",7867,5,393,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_96_1692952629.xes,with_noise_5,,adwin_j,[],"[3016, 4958, 6779]",7867,5,393,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,without_noise,,adwin_j,[],[3121],8782,5,439,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,without_noise,,adwin_j,[],"[1179, 4586, 6506]",8782,5,439,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,without_noise,,adwin_j,[],"[1765, 5250, 7495]",8782,5,439,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_10,,adwin_j,[],[3121],8782,5,439,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_10,,adwin_j,[],"[1179, 4586, 6506]",8782,5,439,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_10,,adwin_j,[],"[1765, 5250, 7495]",8782,5,439,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_5,,adwin_j,[],[3121],8782,5,439,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_5,,adwin_j,[],"[1179, 4586, 6506]",8782,5,439,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_76_1692952523.xes,with_noise_5,,adwin_j,[],"[1765, 5250, 7495]",8782,5,439,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,without_noise,,adwin_j,[],[1043],5487,5,274,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,without_noise,,adwin_j,[3959],"[2139, 3922]",5487,5,274,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_80_1692952554.xes,without_noise,,adwin_j,[4320],"[2799, 4435]",5487,5,274,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_80_1692952554.xes,with_noise_10,,adwin_j,"[3460, 4130]",[1043],5487,5,274,sudden,0,2,1,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,with_noise_10,,adwin_j,[],"[2139, 3922]",5487,5,274,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,with_noise_10,,adwin_j,[],"[2799, 4435]",5487,5,274,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,with_noise_5,,adwin_j,[],[1043],5487,5,274,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_80_1692952554.xes,with_noise_5,,adwin_j,[3994],"[2139, 3922]",5487,5,274,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_80_1692952554.xes,with_noise_5,,adwin_j,[4360],"[2799, 4435]",5487,5,274,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_75_1692952522.xes,without_noise,,adwin_j,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,without_noise,,adwin_j,[],[1388],3495,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,without_noise,,adwin_j,[],[2031],3495,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_10,,adwin_j,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_10,,adwin_j,[],[1388],3495,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_10,,adwin_j,[],[2031],3495,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_5,,adwin_j,[],[],3495,5,174,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_5,,adwin_j,[],[1388],3495,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_75_1692952522.xes,with_noise_5,,adwin_j,[],[2031],3495,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,without_noise,,adwin_j,"[2661, 4862, 5183]",[3514],6879,5,343,sudden,0,3,1,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,without_noise,,adwin_j,[3500],"[1270, 4835]",6879,5,343,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,without_noise,,adwin_j,[3881],"[2223, 5383]",6879,5,343,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_10,,adwin_j,"[2661, 4862, 5183, 5684]",[3514],6879,5,343,sudden,0,4,1,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_10,,adwin_j,[3500],"[1270, 4835]",6879,5,343,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_10,,adwin_j,[3776],"[2223, 5383]",6879,5,343,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_5,,adwin_j,[5123],[3514],6879,5,343,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_5,,adwin_j,"[2781, 4161]","[1270, 4835]",6879,5,343,gradual_start,0,2,2,0.0,0.0,
+with_noise_5,log_81_1692952556.xes,with_noise_5,,adwin_j,"[3540, 4682]","[2223, 5383]",6879,5,343,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,without_noise,,adwin_j,[],[1211],6290,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,without_noise,,adwin_j,[],"[2415, 4190]",6290,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,without_noise,,adwin_j,[],"[3134, 5042]",6290,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_10,,adwin_j,[],[1211],6290,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_10,,adwin_j,[],"[2415, 4190]",6290,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_10,,adwin_j,[],"[3134, 5042]",6290,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_5,,adwin_j,[],[1211],6290,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_5,,adwin_j,[],"[2415, 4190]",6290,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_51_1692952412.xes,with_noise_5,,adwin_j,[],"[3134, 5042]",6290,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,without_noise,,adwin_j,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,without_noise,,adwin_j,[],"[1422, 3140, 5285]",7257,5,362,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,without_noise,,adwin_j,[],"[2050, 3964, 5909]",7257,5,362,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_10,,adwin_j,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_10,,adwin_j,[],"[1422, 3140, 5285]",7257,5,362,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_10,,adwin_j,[],"[2050, 3964, 5909]",7257,5,362,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_5,,adwin_j,[],[],7257,5,362,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_5,,adwin_j,[],"[1422, 3140, 5285]",7257,5,362,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_70_1692952508.xes,with_noise_5,,adwin_j,[],"[2050, 3964, 5909]",7257,5,362,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,without_noise,,adwin_j,[5584],"[2818, 4306]",7405,5,370,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,without_noise,,adwin_j,[],"[1029, 5516]",7405,5,370,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,without_noise,,adwin_j,[],"[1562, 6341]",7405,5,370,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_10,,adwin_j,[5584],"[2818, 4306]",7405,5,370,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_10,,adwin_j,[],"[1029, 5516]",7405,5,370,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_10,,adwin_j,[],"[1562, 6341]",7405,5,370,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_5,,adwin_j,[5584],"[2818, 4306]",7405,5,370,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_5,,adwin_j,[],"[1029, 5516]",7405,5,370,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_10_1692952190.xes,with_noise_5,,adwin_j,[],"[1562, 6341]",7405,5,370,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_6_1692952173.xes,without_noise,,adwin_j,"[4583, 6171, 7205, 7632, 8127, 9348]","[3342, 6173, 9350]",10604,5,530,sudden,2,4,3,0.3333333333333333,0.6666666666666666,0.4444444444444444
+with_noise_5,log_6_1692952173.xes,without_noise,,adwin_j,"[1451, 3342]","[1350, 4346, 7280]",10604,5,530,gradual_start,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_6_1692952173.xes,without_noise,,adwin_j,"[1760, 4347]","[1920, 5008, 8196]",10604,5,530,gradual_end,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_6_1692952173.xes,with_noise_10,,adwin_j,"[4583, 7826, 9359]","[3342, 6173, 9350]",10604,5,530,sudden,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+with_noise_5,log_6_1692952173.xes,with_noise_10,,adwin_j,"[1344, 3342, 6169]","[1350, 4346, 7280]",10604,5,530,gradual_start,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+with_noise_5,log_6_1692952173.xes,with_noise_10,,adwin_j,"[1760, 4212, 7265]","[1920, 5008, 8196]",10604,5,530,gradual_end,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+with_noise_5,log_6_1692952173.xes,with_noise_5,,adwin_j,"[3342, 6174, 9348]","[3342, 6173, 9350]",10604,5,530,sudden,3,0,3,1.0,1.0,1.0
+with_noise_5,log_6_1692952173.xes,with_noise_5,,adwin_j,"[1344, 4344, 7265]","[1350, 4346, 7280]",10604,5,530,gradual_start,3,0,3,1.0,1.0,1.0
+with_noise_5,log_6_1692952173.xes,with_noise_5,,adwin_j,"[1760, 4738, 7826]","[1920, 5008, 8196]",10604,5,530,gradual_end,3,0,3,1.0,1.0,1.0
+with_noise_5,log_94_1692952615.xes,without_noise,,adwin_j,"[1486, 2732]",[1486],4744,5,237,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_94_1692952615.xes,without_noise,,adwin_j,[],[2734],4744,5,237,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_94_1692952615.xes,without_noise,,adwin_j,[],[3393],4744,5,237,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_94_1692952615.xes,with_noise_10,,adwin_j,"[1484, 2731, 3001]",[1486],4744,5,237,sudden,1,2,1,0.3333333333333333,1.0,0.5
+with_noise_5,log_94_1692952615.xes,with_noise_10,,adwin_j,[],[2734],4744,5,237,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_94_1692952615.xes,with_noise_10,,adwin_j,[],[3393],4744,5,237,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_94_1692952615.xes,with_noise_5,,adwin_j,"[1486, 2730]",[1486],4744,5,237,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_94_1692952615.xes,with_noise_5,,adwin_j,[],[2734],4744,5,237,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_94_1692952615.xes,with_noise_5,,adwin_j,[],[3393],4744,5,237,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,without_noise,,adwin_j,[],"[2970, 4425, 5628]",13236,5,661,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,without_noise,,adwin_j,[],"[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,without_noise,,adwin_j,[],"[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_10,,adwin_j,[],"[2970, 4425, 5628]",13236,5,661,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_10,,adwin_j,[],"[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_10,,adwin_j,[],"[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_5,,adwin_j,[],"[2970, 4425, 5628]",13236,5,661,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_5,,adwin_j,[],"[1156, 6797, 9067, 11170]",13236,5,661,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_95_1692952617.xes,with_noise_5,,adwin_j,[],"[1959, 7689, 9689, 11993]",13236,5,661,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,without_noise,,adwin_j,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,without_noise,,adwin_j,[],[1057],2926,5,146,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,without_noise,,adwin_j,[],[1576],2926,5,146,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_10,,adwin_j,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_10,,adwin_j,[],[1057],2926,5,146,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_10,,adwin_j,[],[1576],2926,5,146,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_5,,adwin_j,[],[],2926,5,146,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_5,,adwin_j,[],[1057],2926,5,146,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_78_1692952551.xes,with_noise_5,,adwin_j,[],[1576],2926,5,146,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_87_1692952585.xes,without_noise,,adwin_j,"[1371, 6759, 6901, 7302]",[1372],8852,5,442,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_87_1692952585.xes,without_noise,,adwin_j,[],"[2863, 4735, 6760]",8852,5,442,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_87_1692952585.xes,without_noise,,adwin_j,[],"[3391, 5393, 7388]",8852,5,442,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_87_1692952585.xes,with_noise_10,,adwin_j,"[1369, 7302]",[1372],8852,5,442,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_87_1692952585.xes,with_noise_10,,adwin_j,[6756],"[2863, 4735, 6760]",8852,5,442,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_87_1692952585.xes,with_noise_10,,adwin_j,[7001],"[3391, 5393, 7388]",8852,5,442,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_87_1692952585.xes,with_noise_5,,adwin_j,"[1369, 7302]",[1372],8852,5,442,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_87_1692952585.xes,with_noise_5,,adwin_j,[6756],"[2863, 4735, 6760]",8852,5,442,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_87_1692952585.xes,with_noise_5,,adwin_j,[7001],"[3391, 5393, 7388]",8852,5,442,gradual_end,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_66_1692952466.xes,without_noise,,adwin_j,[11523],"[3125, 8601, 11494]",16467,5,823,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_66_1692952466.xes,without_noise,,adwin_j,"[6181, 10191]","[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,2,0,6,1.0,0.3333333333333333,0.5
+with_noise_5,log_66_1692952466.xes,without_noise,,adwin_j,"[8605, 10802]","[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,1,1,6,0.5,0.16666666666666666,0.25
+with_noise_5,log_66_1692952466.xes,with_noise_10,,adwin_j,"[9224, 10752]","[3125, 8601, 11494]",16467,5,823,sudden,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_66_1692952466.xes,with_noise_10,,adwin_j,[],"[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,0,0,6,0.0,0.0,
+with_noise_5,log_66_1692952466.xes,with_noise_10,,adwin_j,[],"[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,0,0,6,0.0,0.0,
+with_noise_5,log_66_1692952466.xes,with_noise_5,,adwin_j,"[10701, 11502]","[3125, 8601, 11494]",16467,5,823,sudden,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_66_1692952466.xes,with_noise_5,,adwin_j,[6181],"[1333, 4597, 6189, 9725, 12957, 14782]",16467,5,823,gradual_start,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_66_1692952466.xes,with_noise_5,,adwin_j,[9402],"[1858, 5145, 7122, 10332, 13775, 15396]",16467,5,823,gradual_end,0,1,6,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,without_noise,,adwin_j,[2501],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_52_1692952415.xes,without_noise,,adwin_j,[],[],4711,5,235,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,without_noise,,adwin_j,[],[],4711,5,235,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,with_noise_10,,adwin_j,[2521],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_52_1692952415.xes,with_noise_10,,adwin_j,[],[],4711,5,235,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,with_noise_10,,adwin_j,[],[],4711,5,235,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,with_noise_5,,adwin_j,[2521],"[1490, 2522, 3523]",4711,5,235,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_52_1692952415.xes,with_noise_5,,adwin_j,[],[],4711,5,235,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_52_1692952415.xes,with_noise_5,,adwin_j,[],[],4711,5,235,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_24_1692952266.xes,without_noise,,adwin_j,"[1142, 2334, 2701, 2902, 4729]","[1144, 4730]",6037,5,301,sudden,2,3,2,0.4,1.0,0.5714285714285715
+with_noise_5,log_24_1692952266.xes,without_noise,,adwin_j,[],[2334],6037,5,301,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_24_1692952266.xes,without_noise,,adwin_j,[],[3230],6037,5,301,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_24_1692952266.xes,with_noise_10,,adwin_j,"[1142, 2334, 4729]","[1144, 4730]",6037,5,301,sudden,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_24_1692952266.xes,with_noise_10,,adwin_j,[2701],[2334],6037,5,301,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_24_1692952266.xes,with_noise_10,,adwin_j,[3002],[3230],6037,5,301,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_24_1692952266.xes,with_noise_5,,adwin_j,"[1142, 2334, 4729]","[1144, 4730]",6037,5,301,sudden,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_24_1692952266.xes,with_noise_5,,adwin_j,[2651],[2334],6037,5,301,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_24_1692952266.xes,with_noise_5,,adwin_j,[2902],[3230],6037,5,301,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_27_1692952285.xes,without_noise,,adwin_j,[4881],[3948],7168,5,358,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_27_1692952285.xes,without_noise,,adwin_j,[1369],"[1464, 5054]",7168,5,358,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_27_1692952285.xes,without_noise,,adwin_j,[3965],"[2463, 5848]",7168,5,358,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_27_1692952285.xes,with_noise_10,,adwin_j,[3951],[3948],7168,5,358,sudden,1,0,1,1.0,1.0,1.0
+with_noise_5,log_27_1692952285.xes,with_noise_10,,adwin_j,"[1349, 4942]","[1464, 5054]",7168,5,358,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_27_1692952285.xes,with_noise_10,,adwin_j,"[2400, 5743]","[2463, 5848]",7168,5,358,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_27_1692952285.xes,with_noise_5,,adwin_j,[4941],[3948],7168,5,358,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_27_1692952285.xes,with_noise_5,,adwin_j,[1329],"[1464, 5054]",7168,5,358,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_27_1692952285.xes,with_noise_5,,adwin_j,[4142],"[2463, 5848]",7168,5,358,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,without_noise,,adwin_j,[5891],"[1265, 2633, 5935]",7110,5,355,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_68_1692952500.xes,without_noise,,adwin_j,[],[3914],7110,5,355,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,without_noise,,adwin_j,[],[4520],7110,5,355,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,with_noise_10,,adwin_j,[5921],"[1265, 2633, 5935]",7110,5,355,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_68_1692952500.xes,with_noise_10,,adwin_j,[],[3914],7110,5,355,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,with_noise_10,,adwin_j,[],[4520],7110,5,355,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,with_noise_5,,adwin_j,[5891],"[1265, 2633, 5935]",7110,5,355,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_68_1692952500.xes,with_noise_5,,adwin_j,[],[3914],7110,5,355,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_68_1692952500.xes,with_noise_5,,adwin_j,[],[4520],7110,5,355,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,without_noise,,adwin_j,[],[1136],6292,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,without_noise,,adwin_j,[],"[2234, 4299]",6292,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,without_noise,,adwin_j,[],"[3136, 4974]",6292,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_10,,adwin_j,[],[1136],6292,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_10,,adwin_j,[],"[2234, 4299]",6292,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_10,,adwin_j,[],"[3136, 4974]",6292,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_5,,adwin_j,[],[1136],6292,5,314,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_5,,adwin_j,[],"[2234, 4299]",6292,5,314,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_9_1692952188.xes,with_noise_5,,adwin_j,[],"[3136, 4974]",6292,5,314,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,without_noise,,adwin_j,"[1229, 5755, 6971, 10632, 11383, 13154]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,6,0,7,1.0,0.8571428571428571,0.923076923076923
+with_noise_5,log_16_1692952213.xes,without_noise,,adwin_j,[],"[3835, 8389]",14309,5,715,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,without_noise,,adwin_j,[],"[4592, 9274]",14309,5,715,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,with_noise_10,,adwin_j,"[1269, 5765, 6971, 10632, 11383, 12984]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,6,0,7,1.0,0.8571428571428571,0.923076923076923
+with_noise_5,log_16_1692952213.xes,with_noise_10,,adwin_j,[],"[3835, 8389]",14309,5,715,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,with_noise_10,,adwin_j,[],"[4592, 9274]",14309,5,715,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,with_noise_5,,adwin_j,"[1249, 10637, 11383, 13154]","[1356, 2761, 5716, 6979, 10631, 11912, 13144]",14309,5,715,sudden,4,0,7,1.0,0.5714285714285714,0.7272727272727273
+with_noise_5,log_16_1692952213.xes,with_noise_5,,adwin_j,[5630],"[3835, 8389]",14309,5,715,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_16_1692952213.xes,with_noise_5,,adwin_j,[7011],"[4592, 9274]",14309,5,715,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,without_noise,,adwin_j,[],[3066],6202,5,310,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,without_noise,,adwin_j,[],"[1249, 4209]",6202,5,310,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,without_noise,,adwin_j,[],"[1950, 5141]",6202,5,310,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_10,,adwin_j,[],[3066],6202,5,310,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_10,,adwin_j,[],"[1249, 4209]",6202,5,310,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_10,,adwin_j,[],"[1950, 5141]",6202,5,310,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_5,,adwin_j,[],[3066],6202,5,310,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_5,,adwin_j,[],"[1249, 4209]",6202,5,310,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_41_1692952374.xes,with_noise_5,,adwin_j,[],"[1950, 5141]",6202,5,310,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_64_1692952462.xes,without_noise,,adwin_j,"[1236, 2407]","[1238, 2404]",5621,5,281,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,without_noise,,adwin_j,[3531],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,without_noise,,adwin_j,[4082],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,with_noise_10,,adwin_j,"[659, 2407]","[1238, 2404]",5621,5,281,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_64_1692952462.xes,with_noise_10,,adwin_j,[3531],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,with_noise_10,,adwin_j,[4082],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,with_noise_5,,adwin_j,"[659, 2389]","[1238, 2404]",5621,5,281,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_64_1692952462.xes,with_noise_5,,adwin_j,[3531],[3563],5621,5,281,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_64_1692952462.xes,with_noise_5,,adwin_j,[4082],[4310],5621,5,281,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_86_1692952579.xes,without_noise,,adwin_j,"[2741, 9402]","[1451, 9456]",10695,5,534,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_86_1692952579.xes,without_noise,,adwin_j,[],"[2814, 5069, 7177]",10695,5,534,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_86_1692952579.xes,without_noise,,adwin_j,[],"[3789, 6015, 8153]",10695,5,534,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_86_1692952579.xes,with_noise_10,,adwin_j,"[2801, 9432]","[1451, 9456]",10695,5,534,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_86_1692952579.xes,with_noise_10,,adwin_j,[],"[2814, 5069, 7177]",10695,5,534,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_86_1692952579.xes,with_noise_10,,adwin_j,[],"[3789, 6015, 8153]",10695,5,534,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_86_1692952579.xes,with_noise_5,,adwin_j,"[2801, 9432]","[1451, 9456]",10695,5,534,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_86_1692952579.xes,with_noise_5,,adwin_j,[],"[2814, 5069, 7177]",10695,5,534,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_86_1692952579.xes,with_noise_5,,adwin_j,[],"[3789, 6015, 8153]",10695,5,534,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_91_1692952607.xes,without_noise,,adwin_j,"[2141, 5229]",[5233],6262,5,313,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_91_1692952607.xes,without_noise,,adwin_j,"[1531, 3352]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_91_1692952607.xes,without_noise,,adwin_j,"[1690, 3658]","[2204, 3998]",6262,5,313,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_91_1692952607.xes,with_noise_10,,adwin_j,[5229],[5233],6262,5,313,sudden,1,0,1,1.0,1.0,1.0
+with_noise_5,log_91_1692952607.xes,with_noise_10,,adwin_j,"[1591, 3433]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_91_1692952607.xes,with_noise_10,,adwin_j,"[1920, 3872]","[2204, 3998]",6262,5,313,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_91_1692952607.xes,with_noise_5,,adwin_j,"[4103, 5231]",[5233],6262,5,313,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_91_1692952607.xes,with_noise_5,,adwin_j,"[1556, 3393]","[1460, 3325]",6262,5,313,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_91_1692952607.xes,with_noise_5,,adwin_j,"[1980, 3632]","[2204, 3998]",6262,5,313,gradual_end,1,1,2,0.5,0.5,0.5
+with_noise_5,log_98_1692952636.xes,without_noise,,adwin_j,"[3519, 7386, 9449]",[3547],11091,5,554,sudden,1,2,1,0.3333333333333333,1.0,0.5
+with_noise_5,log_98_1692952636.xes,without_noise,,adwin_j,"[1374, 4732, 6479, 8742]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,4,0,4,1.0,1.0,1.0
+with_noise_5,log_98_1692952636.xes,without_noise,,adwin_j,"[1860, 5343, 6825, 9048]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,2,2,4,0.5,0.5,0.5
+with_noise_5,log_98_1692952636.xes,with_noise_10,,adwin_j,"[3534, 9478]",[3547],11091,5,554,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_98_1692952636.xes,with_noise_10,,adwin_j,"[1374, 4732, 6479, 8743]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,4,0,4,1.0,1.0,1.0
+with_noise_5,log_98_1692952636.xes,with_noise_10,,adwin_j,"[1900, 5343, 6825, 9107]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,3,1,4,0.75,0.75,0.75
+with_noise_5,log_98_1692952636.xes,with_noise_5,,adwin_j,"[3519, 9438]",[3547],11091,5,554,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_98_1692952636.xes,with_noise_5,,adwin_j,"[1149, 4702, 6514, 8723]","[1161, 4627, 6514, 8737]",11091,5,554,gradual_start,4,0,4,1.0,1.0,1.0
+with_noise_5,log_98_1692952636.xes,with_noise_5,,adwin_j,"[1860, 5323, 6905, 9047]","[2070, 5403, 7405, 9638]",11091,5,554,gradual_end,3,1,4,0.75,0.75,0.75
+with_noise_5,log_88_1692952587.xes,without_noise,,adwin_j,[4203],[],5245,5,262,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_88_1692952587.xes,without_noise,,adwin_j,"[1434, 3168]","[1366, 3182]",5245,5,262,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_88_1692952587.xes,without_noise,,adwin_j,"[1880, 3522]","[2110, 3771]",5245,5,262,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_88_1692952587.xes,with_noise_10,,adwin_j,[3161],[],5245,5,262,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_88_1692952587.xes,with_noise_10,,adwin_j,[1229],"[1366, 3182]",5245,5,262,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_88_1692952587.xes,with_noise_10,,adwin_j,[2040],"[2110, 3771]",5245,5,262,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_88_1692952587.xes,with_noise_5,,adwin_j,[4203],[],5245,5,262,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_88_1692952587.xes,with_noise_5,,adwin_j,"[1434, 3179]","[1366, 3182]",5245,5,262,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_88_1692952587.xes,with_noise_5,,adwin_j,"[1940, 3562]","[2110, 3771]",5245,5,262,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_72_1692952515.xes,without_noise,,adwin_j,"[1129, 4042]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_72_1692952515.xes,without_noise,,adwin_j,"[2710, 5123]","[2400, 5434]",11337,5,566,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_72_1692952515.xes,without_noise,,adwin_j,"[3381, 8965]","[3024, 6322]",11337,5,566,gradual_end,1,1,2,0.5,0.5,0.5
+with_noise_5,log_72_1692952515.xes,with_noise_10,,adwin_j,"[5601, 7312]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_72_1692952515.xes,with_noise_10,,adwin_j,[1209],"[2400, 5434]",11337,5,566,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_72_1692952515.xes,with_noise_10,,adwin_j,[4242],"[3024, 6322]",11337,5,566,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_72_1692952515.xes,with_noise_5,,adwin_j,"[1109, 2870, 4021, 5482, 10085]","[1301, 4162, 7584, 8880, 10111]",11337,5,566,sudden,3,2,5,0.6,0.6,0.6
+with_noise_5,log_72_1692952515.xes,with_noise_5,,adwin_j,[7193],"[2400, 5434]",11337,5,566,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_72_1692952515.xes,with_noise_5,,adwin_j,[8994],"[3024, 6322]",11337,5,566,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_26_1692952272.xes,without_noise,,adwin_j,"[3320, 6862, 8313, 10479, 11815]",[10411],13993,5,699,sudden,1,4,1,0.2,1.0,0.33333333333333337
+with_noise_5,log_26_1692952272.xes,without_noise,,adwin_j,[4120],"[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,0,1,6,0.0,0.0,
+with_noise_5,log_26_1692952272.xes,without_noise,,adwin_j,[5511],"[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_26_1692952272.xes,with_noise_10,,adwin_j,"[3420, 8492, 10508, 11854]",[10411],13993,5,699,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_26_1692952272.xes,with_noise_10,,adwin_j,[6482],"[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_26_1692952272.xes,with_noise_10,,adwin_j,[7101],"[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_26_1692952272.xes,with_noise_5,,adwin_j,"[3320, 6752, 8353, 10351, 11815]",[10411],13993,5,699,sudden,1,4,1,0.2,1.0,0.33333333333333337
+with_noise_5,log_26_1692952272.xes,with_noise_5,,adwin_j,[4120],"[1263, 2996, 4914, 6650, 8328, 11880]",13993,5,699,gradual_start,0,1,6,0.0,0.0,
+with_noise_5,log_26_1692952272.xes,with_noise_5,,adwin_j,[5511],"[1769, 3623, 5584, 7268, 9041, 12742]",13993,5,699,gradual_end,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_65_1692952464.xes,without_noise,,adwin_j,[],[1326],6437,5,321,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,without_noise,,adwin_j,[],"[2439, 4414]",6437,5,321,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,without_noise,,adwin_j,[],"[3162, 5355]",6437,5,321,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_10,,adwin_j,[],[1326],6437,5,321,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_10,,adwin_j,[],"[2439, 4414]",6437,5,321,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_10,,adwin_j,[],"[3162, 5355]",6437,5,321,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_5,,adwin_j,[],[1326],6437,5,321,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_5,,adwin_j,[],"[2439, 4414]",6437,5,321,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_65_1692952464.xes,with_noise_5,,adwin_j,[],"[3162, 5355]",6437,5,321,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,without_noise,,adwin_j,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,without_noise,,adwin_j,[],"[1360, 3328, 5282]",7045,5,352,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,without_noise,,adwin_j,[],"[1891, 4126, 6014]",7045,5,352,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_10,,adwin_j,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_10,,adwin_j,[],"[1360, 3328, 5282]",7045,5,352,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_10,,adwin_j,[],"[1891, 4126, 6014]",7045,5,352,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_5,,adwin_j,[],[],7045,5,352,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_5,,adwin_j,[],"[1360, 3328, 5282]",7045,5,352,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_82_1692952560.xes,with_noise_5,,adwin_j,[],"[1891, 4126, 6014]",7045,5,352,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,without_noise,,adwin_j,[],[1496],10548,5,527,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,without_noise,,adwin_j,[],"[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,without_noise,,adwin_j,[],"[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_10,,adwin_j,[],[1496],10548,5,527,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_10,,adwin_j,[],"[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_10,,adwin_j,[],"[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_5,,adwin_j,[],[1496],10548,5,527,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_5,,adwin_j,[],"[2990, 4700, 6515, 8576]",10548,5,527,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_92_1692952610.xes,with_noise_5,,adwin_j,[],"[3497, 5462, 7455, 9153]",10548,5,527,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_43_1692952382.xes,without_noise,,adwin_j,"[3031, 4944]",[3030],6048,5,302,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_43_1692952382.xes,without_noise,,adwin_j,"[1224, 4272]","[1200, 4200]",6048,5,302,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_43_1692952382.xes,without_noise,,adwin_j,"[1600, 4793]","[1740, 5001]",6048,5,302,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_43_1692952382.xes,with_noise_10,,adwin_j,[4798],[3030],6048,5,302,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_43_1692952382.xes,with_noise_10,,adwin_j,"[1224, 3027]","[1200, 4200]",6048,5,302,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_43_1692952382.xes,with_noise_10,,adwin_j,"[1600, 4347]","[1740, 5001]",6048,5,302,gradual_end,1,1,2,0.5,0.5,0.5
+with_noise_5,log_43_1692952382.xes,with_noise_5,,adwin_j,"[3031, 5044]",[3030],6048,5,302,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_43_1692952382.xes,with_noise_5,,adwin_j,"[1224, 4272]","[1200, 4200]",6048,5,302,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_43_1692952382.xes,with_noise_5,,adwin_j,"[1600, 4793]","[1740, 5001]",6048,5,302,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_97_1692952631.xes,without_noise,,adwin_j,"[1366, 2362, 6065]","[1365, 2387, 5395]",8199,5,409,sudden,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_97_1692952631.xes,without_noise,,adwin_j,"[3868, 5390, 6554]","[3660, 6560]",8199,5,409,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_97_1692952631.xes,without_noise,,adwin_j,"[4222, 5644, 6927]","[4381, 7200]",8199,5,409,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_97_1692952631.xes,with_noise_10,,adwin_j,"[3061, 5407]","[1365, 2387, 5395]",8199,5,409,sudden,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_97_1692952631.xes,with_noise_10,,adwin_j,"[1346, 3582, 6541]","[3660, 6560]",8199,5,409,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_97_1692952631.xes,with_noise_10,,adwin_j,"[2490, 4083, 6966]","[4381, 7200]",8199,5,409,gradual_end,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_97_1692952631.xes,with_noise_5,,adwin_j,"[699, 4244, 6047]","[1365, 2387, 5395]",8199,5,409,sudden,0,3,3,0.0,0.0,
+with_noise_5,log_97_1692952631.xes,with_noise_5,,adwin_j,"[2275, 3442, 5397, 6560]","[3660, 6560]",8199,5,409,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+with_noise_5,log_97_1692952631.xes,with_noise_5,,adwin_j,"[3021, 3843, 5646, 6929]","[4381, 7200]",8199,5,409,gradual_end,1,3,2,0.25,0.5,0.3333333333333333
+with_noise_5,log_33_1692952312.xes,without_noise,,adwin_j,[4629],"[1422, 6899]",8281,5,414,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,without_noise,,adwin_j,[5220],"[2484, 4734]",8281,5,414,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,without_noise,,adwin_j,[6791],"[3325, 5708]",8281,5,414,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,with_noise_10,,adwin_j,[4629],"[1422, 6899]",8281,5,414,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,with_noise_10,,adwin_j,[],"[2484, 4734]",8281,5,414,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,with_noise_10,,adwin_j,[],"[3325, 5708]",8281,5,414,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_33_1692952312.xes,with_noise_5,,adwin_j,"[3400, 6802]","[1422, 6899]",8281,5,414,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_33_1692952312.xes,with_noise_5,,adwin_j,[4540],"[2484, 4734]",8281,5,414,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_33_1692952312.xes,with_noise_5,,adwin_j,[5641],"[3325, 5708]",8281,5,414,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_44_1692952384.xes,without_noise,,adwin_j,"[6041, 6920, 9246, 10282]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_44_1692952384.xes,without_noise,,adwin_j,[],"[2333, 6979]",11511,5,575,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_44_1692952384.xes,without_noise,,adwin_j,[],"[3288, 7946]",11511,5,575,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_44_1692952384.xes,with_noise_10,,adwin_j,"[6940, 9285]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_44_1692952384.xes,with_noise_10,,adwin_j,[],"[2333, 6979]",11511,5,575,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_44_1692952384.xes,with_noise_10,,adwin_j,[],"[3288, 7946]",11511,5,575,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_44_1692952384.xes,with_noise_5,,adwin_j,"[6041, 6920, 9266, 10322]","[1079, 4492, 5972, 9293, 10347]",11511,5,575,sudden,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_44_1692952384.xes,with_noise_5,,adwin_j,[],"[2333, 6979]",11511,5,575,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_44_1692952384.xes,with_noise_5,,adwin_j,[],"[3288, 7946]",11511,5,575,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_99_1692952644.xes,without_noise,,adwin_j,"[1086, 2218, 3283, 6937]",[1091],8290,5,414,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_99_1692952644.xes,without_noise,,adwin_j,"[2481, 3864, 4926, 6008]","[2218, 4029, 6397]",8290,5,414,gradual_start,3,1,3,0.75,1.0,0.8571428571428571
+with_noise_5,log_99_1692952644.xes,without_noise,,adwin_j,"[2882, 4465, 5367, 6649]","[3016, 4956, 7026]",8290,5,414,gradual_end,3,1,3,0.75,1.0,0.8571428571428571
+with_noise_5,log_99_1692952644.xes,with_noise_10,,adwin_j,"[1086, 2211, 3323, 4926]",[1091],8290,5,414,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_99_1692952644.xes,with_noise_10,,adwin_j,"[2421, 3864, 6432]","[2218, 4029, 6397]",8290,5,414,gradual_start,3,0,3,1.0,1.0,1.0
+with_noise_5,log_99_1692952644.xes,with_noise_10,,adwin_j,"[2822, 4425, 6848]","[3016, 4956, 7026]",8290,5,414,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_99_1692952644.xes,with_noise_5,,adwin_j,"[1086, 2210, 3283, 5046]",[1091],8290,5,414,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_99_1692952644.xes,with_noise_5,,adwin_j,"[2481, 3864, 6257]","[2218, 4029, 6397]",8290,5,414,gradual_start,3,0,3,1.0,1.0,1.0
+with_noise_5,log_99_1692952644.xes,with_noise_5,,adwin_j,"[2882, 4505, 6768]","[3016, 4956, 7026]",8290,5,414,gradual_end,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_93_1692952613.xes,without_noise,,adwin_j,"[2738, 5315, 6442]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_93_1692952613.xes,without_noise,,adwin_j,[],[1019],7645,5,382,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_93_1692952613.xes,without_noise,,adwin_j,[],[1564],7645,5,382,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_93_1692952613.xes,with_noise_10,,adwin_j,"[1169, 2736, 5307, 6443]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,3,1,4,0.75,0.75,0.75
+with_noise_5,log_93_1692952613.xes,with_noise_10,,adwin_j,[],[1019],7645,5,382,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_93_1692952613.xes,with_noise_10,,adwin_j,[],[1564],7645,5,382,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_93_1692952613.xes,with_noise_5,,adwin_j,"[2738, 5315, 6442]","[2739, 4083, 5315, 6443]",7645,5,382,sudden,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_93_1692952613.xes,with_noise_5,,adwin_j,[],[1019],7645,5,382,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_93_1692952613.xes,with_noise_5,,adwin_j,[],[1564],7645,5,382,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_35_1692952322.xes,without_noise,,adwin_j,[],"[1452, 4954]",14533,5,726,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_35_1692952322.xes,without_noise,,adwin_j,"[6310, 12251]","[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_35_1692952322.xes,without_noise,,adwin_j,"[7000, 13892]","[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_35_1692952322.xes,with_noise_10,,adwin_j,[6310],"[1452, 4954]",14533,5,726,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_35_1692952322.xes,with_noise_10,,adwin_j,[12025],"[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_35_1692952322.xes,with_noise_10,,adwin_j,[13891],"[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_35_1692952322.xes,with_noise_5,,adwin_j,[],"[1452, 4954]",14533,5,726,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_35_1692952322.xes,with_noise_5,,adwin_j,"[6310, 12251]","[2862, 6341, 8282, 10355, 12328]",14533,5,726,gradual_start,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_35_1692952322.xes,with_noise_5,,adwin_j,"[7000, 13892]","[3554, 7205, 8926, 11253, 13284]",14533,5,726,gradual_end,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_85_1692952576.xes,without_noise,,adwin_j,"[6663, 8307]","[3383, 8310]",9789,5,489,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_85_1692952576.xes,without_noise,,adwin_j,"[3376, 4781]","[1459, 4503, 6148]",9789,5,489,gradual_start,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_85_1692952576.xes,without_noise,,adwin_j,"[4525, 6202]","[1990, 5074, 6878]",9789,5,489,gradual_end,0,2,3,0.0,0.0,
+with_noise_5,log_85_1692952576.xes,with_noise_10,,adwin_j,"[3376, 8310]","[3383, 8310]",9789,5,489,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_85_1692952576.xes,with_noise_10,,adwin_j,"[4697, 6247]","[1459, 4503, 6148]",9789,5,489,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_85_1692952576.xes,with_noise_10,,adwin_j,"[4961, 6603]","[1990, 5074, 6878]",9789,5,489,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_85_1692952576.xes,with_noise_5,,adwin_j,"[3376, 8310]","[3383, 8310]",9789,5,489,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_85_1692952576.xes,with_noise_5,,adwin_j,"[4565, 6232]","[1459, 4503, 6148]",9789,5,489,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_85_1692952576.xes,with_noise_5,,adwin_j,"[4841, 6603]","[1990, 5074, 6878]",9789,5,489,gradual_end,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_69_1692952502.xes,without_noise,,adwin_j,"[4609, 5710]","[3497, 4638, 7725]",11125,5,556,sudden,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_69_1692952502.xes,without_noise,,adwin_j,[],"[1487, 5779, 9125]",11125,5,556,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_69_1692952502.xes,without_noise,,adwin_j,[],"[2098, 6664, 9901]",11125,5,556,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_69_1692952502.xes,with_noise_10,,adwin_j,"[4629, 5750]","[3497, 4638, 7725]",11125,5,556,sudden,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_69_1692952502.xes,with_noise_10,,adwin_j,[],"[1487, 5779, 9125]",11125,5,556,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_69_1692952502.xes,with_noise_10,,adwin_j,[],"[2098, 6664, 9901]",11125,5,556,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_69_1692952502.xes,with_noise_5,,adwin_j,"[4609, 5740]","[3497, 4638, 7725]",11125,5,556,sudden,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_69_1692952502.xes,with_noise_5,,adwin_j,[],"[1487, 5779, 9125]",11125,5,556,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_69_1692952502.xes,with_noise_5,,adwin_j,[],"[2098, 6664, 9901]",11125,5,556,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_54_1692952418.xes,without_noise,,adwin_j,"[1284, 1680, 3198, 4509, 4863, 5164, 6352, 7393]","[3203, 6354, 7395]",8575,5,428,sudden,3,5,3,0.375,1.0,0.5454545454545454
+with_noise_5,log_54_1692952418.xes,without_noise,,adwin_j,[],"[1215, 4514]",8575,5,428,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_54_1692952418.xes,without_noise,,adwin_j,[],"[1983, 5254]",8575,5,428,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_54_1692952418.xes,with_noise_10,,adwin_j,"[3198, 5164, 6356, 7397]","[3203, 6354, 7395]",8575,5,428,sudden,3,1,3,0.75,1.0,0.8571428571428571
+with_noise_5,log_54_1692952418.xes,with_noise_10,,adwin_j,"[1344, 4512]","[1215, 4514]",8575,5,428,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_54_1692952418.xes,with_noise_10,,adwin_j,"[1760, 4663]","[1983, 5254]",8575,5,428,gradual_end,1,1,2,0.5,0.5,0.5
+with_noise_5,log_54_1692952418.xes,with_noise_5,,adwin_j,"[3196, 4512, 6356, 7397]","[3203, 6354, 7395]",8575,5,428,sudden,3,1,3,0.75,1.0,0.8571428571428571
+with_noise_5,log_54_1692952418.xes,with_noise_5,,adwin_j,"[1314, 4863]","[1215, 4514]",8575,5,428,gradual_start,2,0,2,1.0,1.0,1.0
+with_noise_5,log_54_1692952418.xes,with_noise_5,,adwin_j,"[1820, 5164]","[1983, 5254]",8575,5,428,gradual_end,2,0,2,1.0,1.0,1.0
+with_noise_5,log_60_1692952441.xes,without_noise,,adwin_j,"[1309, 7434]","[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_60_1692952441.xes,without_noise,,adwin_j,"[2910, 6408]","[1176, 2868]",11342,5,567,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_60_1692952441.xes,without_noise,,adwin_j,"[5006, 6843]","[1816, 3524]",11342,5,567,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_60_1692952441.xes,with_noise_10,,adwin_j,[1369],"[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,0,1,5,0.0,0.0,
+with_noise_5,log_60_1692952441.xes,with_noise_10,,adwin_j,"[2910, 6002]","[1176, 2868]",11342,5,567,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_60_1692952441.xes,with_noise_10,,adwin_j,"[4966, 7444]","[1816, 3524]",11342,5,567,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_60_1692952441.xes,with_noise_5,,adwin_j,"[1329, 7434]","[5017, 6406, 7452, 8819, 10127]",11342,5,567,sudden,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_60_1692952441.xes,with_noise_5,,adwin_j,"[2920, 5982]","[1176, 2868]",11342,5,567,gradual_start,1,1,2,0.5,0.5,0.5
+with_noise_5,log_60_1692952441.xes,with_noise_5,,adwin_j,"[5006, 6843]","[1816, 3524]",11342,5,567,gradual_end,0,2,2,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,without_noise,,adwin_j,[1764],[],3384,5,169,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,without_noise,,adwin_j,[],[1447],3384,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,without_noise,,adwin_j,[],[2257],3384,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_10,,adwin_j,[1726],[],3384,5,169,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_10,,adwin_j,[],[1447],3384,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_10,,adwin_j,[],[2257],3384,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_5,,adwin_j,[1764],[],3384,5,169,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_5,,adwin_j,[],[1447],3384,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_47_1692952397.xes,with_noise_5,,adwin_j,[],[2257],3384,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_42_1692952376.xes,without_noise,,adwin_j,"[2361, 3802, 5685, 6808, 7871, 8028, 10551]","[3805, 6808]",13916,5,695,sudden,2,5,2,0.2857142857142857,1.0,0.4444444444444445
+with_noise_5,log_42_1692952376.xes,without_noise,,adwin_j,"[1494, 4928, 9746, 11877]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+with_noise_5,log_42_1692952376.xes,without_noise,,adwin_j,"[1860, 5184, 10150, 12353]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+with_noise_5,log_42_1692952376.xes,with_noise_10,,adwin_j,"[3803, 5644, 6805, 7870, 8027, 10970]","[3805, 6808]",13916,5,695,sudden,2,4,2,0.3333333333333333,1.0,0.5
+with_noise_5,log_42_1692952376.xes,with_noise_10,,adwin_j,"[1592, 4892, 9703, 11998]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,4,0,5,1.0,0.8,0.888888888888889
+with_noise_5,log_42_1692952376.xes,with_noise_10,,adwin_j,"[2000, 5143, 10149, 12352]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,4,0,5,1.0,0.8,0.888888888888889
+with_noise_5,log_42_1692952376.xes,with_noise_5,,adwin_j,"[2441, 3805, 5685, 6808, 10531]","[3805, 6808]",13916,5,695,sudden,2,3,2,0.4,1.0,0.5714285714285715
+with_noise_5,log_42_1692952376.xes,with_noise_5,,adwin_j,"[1524, 4928, 7867, 9704, 11922]","[1465, 4827, 7871, 9656, 11897]",13916,5,695,gradual_start,5,0,5,1.0,1.0,1.0
+with_noise_5,log_42_1692952376.xes,with_noise_5,,adwin_j,"[1900, 5184, 8028, 10130, 12393]","[2388, 5718, 8414, 10599, 12538]",13916,5,695,gradual_end,5,0,5,1.0,1.0,1.0
+with_noise_5,log_38_1692952364.xes,without_noise,,adwin_j,"[2998, 3944]",[3000],10333,5,516,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_38_1692952364.xes,without_noise,,adwin_j,"[899, 1801, 4605, 8452]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,2,2,4,0.5,0.5,0.5
+with_noise_5,log_38_1692952364.xes,without_noise,,adwin_j,"[1400, 2202, 6296, 8928]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,2,2,4,0.5,0.5,0.5
+with_noise_5,log_38_1692952364.xes,with_noise_10,,adwin_j,"[1801, 2993]",[3000],10333,5,516,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_38_1692952364.xes,with_noise_10,,adwin_j,"[899, 3973, 8580]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_38_1692952364.xes,with_noise_10,,adwin_j,"[1400, 6389, 9046]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+with_noise_5,log_38_1692952364.xes,with_noise_5,,adwin_j,"[1801, 2202, 3003, 3974]",[3000],10333,5,516,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_38_1692952364.xes,with_noise_5,,adwin_j,"[599, 4685, 8572]","[1028, 4010, 6335, 8449]",10333,5,516,gradual_start,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+with_noise_5,log_38_1692952364.xes,with_noise_5,,adwin_j,"[1400, 6416, 9048]","[1851, 4915, 7206, 9115]",10333,5,516,gradual_end,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+with_noise_5,log_28_1692952287.xes,without_noise,,adwin_j,[1249],"[1456, 2546, 5837]",7138,5,356,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_28_1692952287.xes,without_noise,,adwin_j,[2360],[3808],7138,5,356,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_28_1692952287.xes,without_noise,,adwin_j,[5838],[4591],7138,5,356,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_28_1692952287.xes,with_noise_10,,adwin_j,[5831],"[1456, 2546, 5837]",7138,5,356,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_28_1692952287.xes,with_noise_10,,adwin_j,[1249],[3808],7138,5,356,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_28_1692952287.xes,with_noise_10,,adwin_j,[4442],[4591],7138,5,356,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_28_1692952287.xes,with_noise_5,,adwin_j,[5827],"[1456, 2546, 5837]",7138,5,356,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_28_1692952287.xes,with_noise_5,,adwin_j,[1249],[3808],7138,5,356,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_28_1692952287.xes,with_noise_5,,adwin_j,[4422],[4591],7138,5,356,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_8_1692952184.xes,without_noise,,adwin_j,"[1249, 2910]","[1318, 4538]",5729,5,286,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_8_1692952184.xes,without_noise,,adwin_j,[],[2605],5729,5,286,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,without_noise,,adwin_j,[],[3295],5729,5,286,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,with_noise_10,,adwin_j,[],"[1318, 4538]",5729,5,286,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,with_noise_10,,adwin_j,"[1249, 3601]",[2605],5729,5,286,gradual_start,0,2,1,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,with_noise_10,,adwin_j,"[2910, 4932]",[3295],5729,5,286,gradual_end,0,2,1,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,with_noise_5,,adwin_j,"[1249, 2910]","[1318, 4538]",5729,5,286,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_8_1692952184.xes,with_noise_5,,adwin_j,[],[2605],5729,5,286,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_8_1692952184.xes,with_noise_5,,adwin_j,[],[3295],5729,5,286,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_90_1692952603.xes,without_noise,,adwin_j,"[4603, 7991]","[2855, 7991]",9169,5,458,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_90_1692952603.xes,without_noise,,adwin_j,"[659, 2321, 5679]","[1042, 4089, 5847]",9169,5,458,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_90_1692952603.xes,without_noise,,adwin_j,"[1520, 4207, 6425]","[1748, 4623, 6623]",9169,5,458,gradual_end,3,0,3,1.0,1.0,1.0
+with_noise_5,log_90_1692952603.xes,with_noise_10,,adwin_j,"[2856, 6544, 7988]","[2855, 7991]",9169,5,458,sudden,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_90_1692952603.xes,with_noise_10,,adwin_j,"[1069, 4012]","[1042, 4089, 5847]",9169,5,458,gradual_start,2,0,3,1.0,0.6666666666666666,0.8
+with_noise_5,log_90_1692952603.xes,with_noise_10,,adwin_j,"[1660, 5815]","[1748, 4623, 6623]",9169,5,458,gradual_end,1,1,3,0.5,0.3333333333333333,0.4
+with_noise_5,log_90_1692952603.xes,with_noise_5,,adwin_j,[7987],"[2855, 7991]",9169,5,458,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_90_1692952603.xes,with_noise_5,,adwin_j,"[679, 2321, 5840]","[1042, 4089, 5847]",9169,5,458,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_90_1692952603.xes,with_noise_5,,adwin_j,"[1560, 4197, 6704]","[1748, 4623, 6623]",9169,5,458,gradual_end,3,0,3,1.0,1.0,1.0
+with_noise_5,log_14_1692952206.xes,without_noise,,adwin_j,"[5110, 6439]","[5113, 6441, 7617, 8917]",10369,5,518,sudden,2,0,4,1.0,0.5,0.6666666666666666
+with_noise_5,log_14_1692952206.xes,without_noise,,adwin_j,[],"[1181, 3186]",10369,5,518,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_14_1692952206.xes,without_noise,,adwin_j,[],"[2047, 3975]",10369,5,518,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_14_1692952206.xes,with_noise_10,,adwin_j,[5116],"[5113, 6441, 7617, 8917]",10369,5,518,sudden,1,0,4,1.0,0.25,0.4
+with_noise_5,log_14_1692952206.xes,with_noise_10,,adwin_j,[5560],"[1181, 3186]",10369,5,518,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_14_1692952206.xes,with_noise_10,,adwin_j,[6441],"[2047, 3975]",10369,5,518,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_14_1692952206.xes,with_noise_5,,adwin_j,[6441],"[5113, 6441, 7617, 8917]",10369,5,518,sudden,1,0,4,1.0,0.25,0.4
+with_noise_5,log_14_1692952206.xes,with_noise_5,,adwin_j,[5116],"[1181, 3186]",10369,5,518,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_14_1692952206.xes,with_noise_5,,adwin_j,[5560],"[2047, 3975]",10369,5,518,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_48_1692952401.xes,without_noise,,adwin_j,[1069],"[1100, 4584]",6036,5,301,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_48_1692952401.xes,without_noise,,adwin_j,[2080],[2192],6036,5,301,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_48_1692952401.xes,without_noise,,adwin_j,[4593],[3088],6036,5,301,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_48_1692952401.xes,with_noise_10,,adwin_j,[4643],"[1100, 4584]",6036,5,301,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_48_1692952401.xes,with_noise_10,,adwin_j,[1109],[2192],6036,5,301,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_48_1692952401.xes,with_noise_10,,adwin_j,[2510],[3088],6036,5,301,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_48_1692952401.xes,with_noise_5,,adwin_j,[4643],"[1100, 4584]",6036,5,301,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_48_1692952401.xes,with_noise_5,,adwin_j,[1069],[2192],6036,5,301,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_48_1692952401.xes,with_noise_5,,adwin_j,[2490],[3088],6036,5,301,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,without_noise,,adwin_j,[],"[5728, 8723, 9996]",11493,5,574,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,without_noise,,adwin_j,[7059],"[1389, 3635, 7035]",11493,5,574,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_18_1692952223.xes,without_noise,,adwin_j,[9902],"[2280, 4421, 7597]",11493,5,574,gradual_end,0,1,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,with_noise_10,,adwin_j,[6860],"[5728, 8723, 9996]",11493,5,574,sudden,0,1,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,with_noise_10,,adwin_j,[],"[1389, 3635, 7035]",11493,5,574,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,with_noise_10,,adwin_j,[],"[2280, 4421, 7597]",11493,5,574,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,with_noise_5,,adwin_j,[],"[5728, 8723, 9996]",11493,5,574,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_18_1692952223.xes,with_noise_5,,adwin_j,[7059],"[1389, 3635, 7035]",11493,5,574,gradual_start,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_18_1692952223.xes,with_noise_5,,adwin_j,[9962],"[2280, 4421, 7597]",11493,5,574,gradual_end,0,1,3,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,without_noise,,adwin_j,"[5504, 7430]","[1312, 2743, 3889, 9147]",10536,5,526,sudden,0,2,4,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,without_noise,,adwin_j,[],"[5271, 7181]",10536,5,526,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,without_noise,,adwin_j,[],"[5852, 7712]",10536,5,526,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,with_noise_10,,adwin_j,[],"[1312, 2743, 3889, 9147]",10536,5,526,sudden,0,0,4,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,with_noise_10,,adwin_j,[5564],"[5271, 7181]",10536,5,526,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_67_1692952494.xes,with_noise_10,,adwin_j,[8982],"[5852, 7712]",10536,5,526,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,with_noise_5,,adwin_j,[5484],"[1312, 2743, 3889, 9147]",10536,5,526,sudden,0,1,4,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,with_noise_5,,adwin_j,[],"[5271, 7181]",10536,5,526,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_67_1692952494.xes,with_noise_5,,adwin_j,[],"[5852, 7712]",10536,5,526,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,without_noise,,adwin_j,[2661],"[1470, 2681]",3999,5,199,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_59_1692952438.xes,without_noise,,adwin_j,[1329],[],3999,5,199,gradual_start,0,1,0,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,without_noise,,adwin_j,[2260],[],3999,5,199,gradual_end,0,1,0,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,with_noise_10,,adwin_j,[1349],"[1470, 2681]",3999,5,199,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_59_1692952438.xes,with_noise_10,,adwin_j,[2260],[],3999,5,199,gradual_start,0,1,0,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,with_noise_10,,adwin_j,[2721],[],3999,5,199,gradual_end,0,1,0,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,with_noise_5,,adwin_j,"[1369, 2610]","[1470, 2681]",3999,5,199,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_59_1692952438.xes,with_noise_5,,adwin_j,[],[],3999,5,199,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_59_1692952438.xes,with_noise_5,,adwin_j,[],[],3999,5,199,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,without_noise,,adwin_j,[],"[3004, 5989]",9714,5,485,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,without_noise,,adwin_j,[],"[1116, 4092, 7446]",9714,5,485,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,without_noise,,adwin_j,[],"[1697, 4699, 8227]",9714,5,485,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_10,,adwin_j,[],"[3004, 5989]",9714,5,485,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_10,,adwin_j,[],"[1116, 4092, 7446]",9714,5,485,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_10,,adwin_j,[],"[1697, 4699, 8227]",9714,5,485,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_5,,adwin_j,[],"[3004, 5989]",9714,5,485,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_5,,adwin_j,[],"[1116, 4092, 7446]",9714,5,485,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_15_1692952210.xes,with_noise_5,,adwin_j,[],"[1697, 4699, 8227]",9714,5,485,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_77_1692952527.xes,without_noise,,adwin_j,[10485],"[4990, 8267, 9297, 10336]",11493,5,574,sudden,1,0,4,1.0,0.25,0.4
+with_noise_5,log_77_1692952527.xes,without_noise,,adwin_j,"[1209, 5846, 9273]","[1150, 3258, 6332]",11493,5,574,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_77_1692952527.xes,without_noise,,adwin_j,"[3505, 8158, 9924]","[2081, 3936, 7232]",11493,5,574,gradual_end,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+with_noise_5,log_77_1692952527.xes,with_noise_10,,adwin_j,[10405],"[4990, 8267, 9297, 10336]",11493,5,574,sudden,1,0,4,1.0,0.25,0.4
+with_noise_5,log_77_1692952527.xes,with_noise_10,,adwin_j,"[1409, 5806, 9303]","[1150, 3258, 6332]",11493,5,574,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_77_1692952527.xes,with_noise_10,,adwin_j,"[3310, 8158, 9944]","[2081, 3936, 7232]",11493,5,574,gradual_end,0,3,3,0.0,0.0,
+with_noise_5,log_77_1692952527.xes,with_noise_5,,adwin_j,[10485],"[4990, 8267, 9297, 10336]",11493,5,574,sudden,1,0,4,1.0,0.25,0.4
+with_noise_5,log_77_1692952527.xes,with_noise_5,,adwin_j,"[1209, 5866, 9303]","[1150, 3258, 6332]",11493,5,574,gradual_start,2,1,3,0.6666666666666666,0.6666666666666666,0.6666666666666666
+with_noise_5,log_77_1692952527.xes,with_noise_5,,adwin_j,"[3525, 8158, 9944]","[2081, 3936, 7232]",11493,5,574,gradual_end,1,2,3,0.3333333333333333,0.3333333333333333,0.3333333333333333
+with_noise_5,log_17_1692952221.xes,without_noise,,adwin_j,[6101],"[1444, 4826]",8012,5,400,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,without_noise,,adwin_j,[],"[2772, 6062]",8012,5,400,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,without_noise,,adwin_j,[],"[3489, 6751]",8012,5,400,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_10,,adwin_j,[6081],"[1444, 4826]",8012,5,400,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_10,,adwin_j,[],"[2772, 6062]",8012,5,400,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_10,,adwin_j,[],"[3489, 6751]",8012,5,400,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_5,,adwin_j,[6081],"[1444, 4826]",8012,5,400,sudden,0,1,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_5,,adwin_j,[],"[2772, 6062]",8012,5,400,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_17_1692952221.xes,with_noise_5,,adwin_j,[],"[3489, 6751]",8012,5,400,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,without_noise,,adwin_j,[1169],[],3069,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,without_noise,,adwin_j,[],[1130],3069,5,153,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,without_noise,,adwin_j,[],[1950],3069,5,153,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_10,,adwin_j,[1169],[],3069,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_10,,adwin_j,[],[1130],3069,5,153,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_10,,adwin_j,[],[1950],3069,5,153,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_5,,adwin_j,[1169],[],3069,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_5,,adwin_j,[],[1130],3069,5,153,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_2_1692952163.xes,with_noise_5,,adwin_j,[],[1950],3069,5,153,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,without_noise,,adwin_j,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,without_noise,,adwin_j,[],[1399],3391,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,without_noise,,adwin_j,[],[2176],3391,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_10,,adwin_j,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_10,,adwin_j,[],[1399],3391,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_10,,adwin_j,[],[2176],3391,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_5,,adwin_j,[],[],3391,5,169,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_5,,adwin_j,[],[1399],3391,5,169,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_100_1692952649.xes,with_noise_5,,adwin_j,[],[2176],3391,5,169,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,without_noise,,adwin_j,[],"[1282, 2321]",3605,5,180,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,without_noise,,adwin_j,[],[],3605,5,180,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,without_noise,,adwin_j,[],[],3605,5,180,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_10,,adwin_j,[],"[1282, 2321]",3605,5,180,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_10,,adwin_j,[],[],3605,5,180,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_10,,adwin_j,[],[],3605,5,180,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_5,,adwin_j,[],"[1282, 2321]",3605,5,180,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_5,,adwin_j,[],[],3605,5,180,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_37_1692952363.xes,with_noise_5,,adwin_j,[],[],3605,5,180,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,without_noise,,adwin_j,"[3240, 4220]",[3254],6816,5,340,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_55_1692952420.xes,without_noise,,adwin_j,[],"[1163, 4677]",6816,5,340,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,without_noise,,adwin_j,[],"[1887, 5533]",6816,5,340,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_10,,adwin_j,[4159],[3254],6816,5,340,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_10,,adwin_j,[],"[1163, 4677]",6816,5,340,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_10,,adwin_j,[],"[1887, 5533]",6816,5,340,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_5,,adwin_j,[4159],[3254],6816,5,340,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_5,,adwin_j,[],"[1163, 4677]",6816,5,340,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_55_1692952420.xes,with_noise_5,,adwin_j,[],"[1887, 5533]",6816,5,340,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,without_noise,,adwin_j,[6780],"[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_20_1692952238.xes,without_noise,,adwin_j,[],"[1357, 3482, 11904]",15047,5,752,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,without_noise,,adwin_j,[],"[2105, 4422, 12802]",15047,5,752,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,with_noise_10,,adwin_j,[],"[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,0,0,6,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,with_noise_10,,adwin_j,[],"[1357, 3482, 11904]",15047,5,752,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,with_noise_10,,adwin_j,[],"[2105, 4422, 12802]",15047,5,752,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,with_noise_5,,adwin_j,[6780],"[5484, 6787, 8017, 9381, 10872, 13833]",15047,5,752,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_20_1692952238.xes,with_noise_5,,adwin_j,[],"[1357, 3482, 11904]",15047,5,752,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_20_1692952238.xes,with_noise_5,,adwin_j,[],"[2105, 4422, 12802]",15047,5,752,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,without_noise,,adwin_j,[2501],[],3073,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,without_noise,,adwin_j,[179],[1035],3073,5,153,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,without_noise,,adwin_j,[1610],[1760],3073,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_3_1692952167.xes,with_noise_10,,adwin_j,[2461],[],3073,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,with_noise_10,,adwin_j,[239],[1035],3073,5,153,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,with_noise_10,,adwin_j,[1610],[1760],3073,5,153,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_3_1692952167.xes,with_noise_5,,adwin_j,[239],[],3073,5,153,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,with_noise_5,,adwin_j,[1610],[1035],3073,5,153,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_3_1692952167.xes,with_noise_5,,adwin_j,[2481],[1760],3073,5,153,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,without_noise,,adwin_j,[299],[],3059,5,152,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,without_noise,,adwin_j,[],[1228],3059,5,152,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,without_noise,,adwin_j,[],[1853],3059,5,152,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_10,,adwin_j,[299],[],3059,5,152,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_10,,adwin_j,[],[1228],3059,5,152,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_10,,adwin_j,[],[1853],3059,5,152,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_5,,adwin_j,[299],[],3059,5,152,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_5,,adwin_j,[],[1228],3059,5,152,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_11_1692952195.xes,with_noise_5,,adwin_j,[],[1853],3059,5,152,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,without_noise,,adwin_j,"[1417, 2618, 3911]","[1416, 2620, 3913]",5351,5,267,sudden,3,0,3,1.0,1.0,1.0
+with_noise_5,log_46_1692952395.xes,without_noise,,adwin_j,[],[],5351,5,267,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,without_noise,,adwin_j,[],[],5351,5,267,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,with_noise_10,,adwin_j,[3911],"[1416, 2620, 3913]",5351,5,267,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_46_1692952395.xes,with_noise_10,,adwin_j,[1417],[],5351,5,267,gradual_start,0,1,0,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,with_noise_10,,adwin_j,[2623],[],5351,5,267,gradual_end,0,1,0,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,with_noise_5,,adwin_j,[1417],"[1416, 2620, 3913]",5351,5,267,sudden,1,0,3,1.0,0.3333333333333333,0.5
+with_noise_5,log_46_1692952395.xes,with_noise_5,,adwin_j,[2623],[],5351,5,267,gradual_start,0,1,0,0.0,0.0,
+with_noise_5,log_46_1692952395.xes,with_noise_5,,adwin_j,[3911],[],5351,5,267,gradual_end,0,1,0,0.0,0.0,
+with_noise_5,log_40_1692952371.xes,without_noise,,adwin_j,"[1389, 3305]",[3306],6360,5,318,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_40_1692952371.xes,without_noise,,adwin_j,[4551],"[1129, 4382]",6360,5,318,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_40_1692952371.xes,without_noise,,adwin_j,[5302],"[1871, 5293]",6360,5,318,gradual_end,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_40_1692952371.xes,with_noise_10,,adwin_j,[],[3306],6360,5,318,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_40_1692952371.xes,with_noise_10,,adwin_j,[3200],"[1129, 4382]",6360,5,318,gradual_start,0,1,2,0.0,0.0,
+with_noise_5,log_40_1692952371.xes,with_noise_10,,adwin_j,[4730],"[1871, 5293]",6360,5,318,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_40_1692952371.xes,with_noise_5,,adwin_j,[4711],[3306],6360,5,318,sudden,0,1,1,0.0,0.0,
+with_noise_5,log_40_1692952371.xes,with_noise_5,,adwin_j,[1309],"[1129, 4382]",6360,5,318,gradual_start,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_40_1692952371.xes,with_noise_5,,adwin_j,[3295],"[1871, 5293]",6360,5,318,gradual_end,0,1,2,0.0,0.0,
+with_noise_5,log_63_1692952460.xes,without_noise,,adwin_j,[],"[2997, 4472]",5747,5,287,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_63_1692952460.xes,without_noise,,adwin_j,[2989],[1145],5747,5,287,gradual_start,0,1,1,0.0,0.0,
+with_noise_5,log_63_1692952460.xes,without_noise,,adwin_j,[4473],[1912],5747,5,287,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_63_1692952460.xes,with_noise_10,,adwin_j,[4477],"[2997, 4472]",5747,5,287,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_63_1692952460.xes,with_noise_10,,adwin_j,[1329],[1145],5747,5,287,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_63_1692952460.xes,with_noise_10,,adwin_j,[3011],[1912],5747,5,287,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_63_1692952460.xes,with_noise_5,,adwin_j,[4463],"[2997, 4472]",5747,5,287,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_63_1692952460.xes,with_noise_5,,adwin_j,[1329],[1145],5747,5,287,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_63_1692952460.xes,with_noise_5,,adwin_j,[3010],[1912],5747,5,287,gradual_end,0,1,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,without_noise,,adwin_j,[1049],[],2781,5,139,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,without_noise,,adwin_j,[],[1013],2781,5,139,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,without_noise,,adwin_j,[],[1583],2781,5,139,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_10,,adwin_j,[1049],[],2781,5,139,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_10,,adwin_j,[],[1013],2781,5,139,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_10,,adwin_j,[],[1583],2781,5,139,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_5,,adwin_j,[1049],[],2781,5,139,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_5,,adwin_j,[],[1013],2781,5,139,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_4_1692952168.xes,with_noise_5,,adwin_j,[],[1583],2781,5,139,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,without_noise,,adwin_j,[7064],"[3492, 7050]",8136,5,406,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_19_1692952228.xes,without_noise,,adwin_j,[],"[1474, 4788]",8136,5,406,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,without_noise,,adwin_j,[],"[2389, 5647]",8136,5,406,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,with_noise_10,,adwin_j,"[1804, 7072]","[3492, 7050]",8136,5,406,sudden,1,1,2,0.5,0.5,0.5
+with_noise_5,log_19_1692952228.xes,with_noise_10,,adwin_j,[],"[1474, 4788]",8136,5,406,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,with_noise_10,,adwin_j,[],"[2389, 5647]",8136,5,406,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,with_noise_5,,adwin_j,[7064],"[3492, 7050]",8136,5,406,sudden,1,0,2,1.0,0.5,0.6666666666666666
+with_noise_5,log_19_1692952228.xes,with_noise_5,,adwin_j,[],"[1474, 4788]",8136,5,406,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_19_1692952228.xes,with_noise_5,,adwin_j,[],"[2389, 5647]",8136,5,406,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,without_noise,,adwin_j,[],"[1438, 4545, 5871]",7173,5,358,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,without_noise,,adwin_j,[],[2870],7173,5,358,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,without_noise,,adwin_j,[],[3391],7173,5,358,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_10,,adwin_j,[],"[1438, 4545, 5871]",7173,5,358,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_10,,adwin_j,[],[2870],7173,5,358,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_10,,adwin_j,[],[3391],7173,5,358,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_5,,adwin_j,[],"[1438, 4545, 5871]",7173,5,358,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_5,,adwin_j,[],[2870],7173,5,358,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_31_1692952304.xes,with_noise_5,,adwin_j,[],[3391],7173,5,358,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_7_1692952178.xes,without_noise,,adwin_j,"[11678, 14806]","[5681, 6939, 8352]",18268,5,913,sudden,0,2,3,0.0,0.0,
+with_noise_5,log_7_1692952178.xes,without_noise,,adwin_j,"[6936, 11962, 14086, 16529]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,3,1,6,0.75,0.5,0.6
+with_noise_5,log_7_1692952178.xes,without_noise,,adwin_j,"[8350, 12363, 14361, 16948]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,3,1,6,0.75,0.5,0.6
+with_noise_5,log_7_1692952178.xes,with_noise_10,,adwin_j,"[11686, 16948]","[5681, 6939, 8352]",18268,5,913,sudden,0,2,3,0.0,0.0,
+with_noise_5,log_7_1692952178.xes,with_noise_10,,adwin_j,"[6936, 11962, 13999, 14746]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,2,2,6,0.5,0.3333333333333333,0.4
+with_noise_5,log_7_1692952178.xes,with_noise_10,,adwin_j,"[8347, 12363, 14595, 16422]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,3,1,6,0.75,0.5,0.6
+with_noise_5,log_7_1692952178.xes,with_noise_5,,adwin_j,"[11678, 16948]","[5681, 6939, 8352]",18268,5,913,sudden,0,2,3,0.0,0.0,
+with_noise_5,log_7_1692952178.xes,with_noise_5,,adwin_j,"[6936, 11962, 14086, 14806]","[1311, 3605, 9584, 11681, 13960, 16422]",18268,5,913,gradual_start,2,2,6,0.5,0.3333333333333333,0.4
+with_noise_5,log_7_1692952178.xes,with_noise_5,,adwin_j,"[8356, 12363, 14405, 16412]","[2256, 4597, 10457, 12486, 14957, 17190]",18268,5,913,gradual_end,3,1,6,0.75,0.5,0.6
+with_noise_5,log_50_1692952409.xes,without_noise,,adwin_j,"[1113, 2317, 3368, 4443, 6419, 7917]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,5,1,5,0.8333333333333334,1.0,0.9090909090909091
+with_noise_5,log_50_1692952409.xes,without_noise,,adwin_j,[4683],[4443],9027,5,451,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_50_1692952409.xes,without_noise,,adwin_j,[5084],[5099],9027,5,451,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_50_1692952409.xes,with_noise_10,,adwin_j,"[1114, 2314, 3368, 4445]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_50_1692952409.xes,with_noise_10,,adwin_j,"[4723, 6416]",[4443],9027,5,451,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_50_1692952409.xes,with_noise_10,,adwin_j,"[5124, 7919]",[5099],9027,5,451,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_50_1692952409.xes,with_noise_5,,adwin_j,"[1113, 2312, 3368, 4445]","[1116, 2317, 3370, 6419, 7919]",9027,5,451,sudden,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_50_1692952409.xes,with_noise_5,,adwin_j,"[4723, 5885]",[4443],9027,5,451,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_50_1692952409.xes,with_noise_5,,adwin_j,"[5024, 7914]",[5099],9027,5,451,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_89_1692952588.xes,without_noise,,adwin_j,"[1389, 3365, 4651, 10374, 15777]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,3,2,4,0.6,0.75,0.6666666666666665
+with_noise_5,log_89_1692952588.xes,without_noise,,adwin_j,"[6032, 12450]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_89_1692952588.xes,without_noise,,adwin_j,"[8448, 14491]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_89_1692952588.xes,with_noise_10,,adwin_j,"[3379, 10522, 15545]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+with_noise_5,log_89_1692952588.xes,with_noise_10,,adwin_j,"[4690, 12273]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,1,1,5,0.5,0.2,0.28571428571428575
+with_noise_5,log_89_1692952588.xes,with_noise_10,,adwin_j,"[6021, 14529]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,0,2,5,0.0,0.0,
+with_noise_5,log_89_1692952588.xes,with_noise_5,,adwin_j,"[9944, 15486]","[3370, 4789, 14519, 15691]",16826,5,841,sudden,1,1,4,0.5,0.25,0.3333333333333333
+with_noise_5,log_89_1692952588.xes,with_noise_5,,adwin_j,"[1409, 4631, 12409]","[1231, 6034, 8392, 10160, 12512]",16826,5,841,gradual_start,2,1,5,0.6666666666666666,0.4,0.5
+with_noise_5,log_89_1692952588.xes,with_noise_5,,adwin_j,"[3375, 6052, 14530]","[2194, 6961, 8969, 11100, 13171]",16826,5,841,gradual_end,0,3,5,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,without_noise,,adwin_j,[],[],6878,5,343,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,without_noise,,adwin_j,[],"[1205, 2891, 4661]",6878,5,343,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,without_noise,,adwin_j,[],"[1799, 3554, 5644]",6878,5,343,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_10,,adwin_j,[1109],[],6878,5,343,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_10,,adwin_j,[],"[1205, 2891, 4661]",6878,5,343,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_10,,adwin_j,[],"[1799, 3554, 5644]",6878,5,343,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_5,,adwin_j,[],[],6878,5,343,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_5,,adwin_j,[],"[1205, 2891, 4661]",6878,5,343,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_73_1692952519.xes,with_noise_5,,adwin_j,[],"[1799, 3554, 5644]",6878,5,343,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,without_noise,,adwin_j,[],"[1127, 4480]",5623,5,281,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,without_noise,,adwin_j,[],[2438],5623,5,281,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,without_noise,,adwin_j,[],[2995],5623,5,281,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_10,,adwin_j,[],"[1127, 4480]",5623,5,281,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_10,,adwin_j,[],[2438],5623,5,281,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_10,,adwin_j,[],[2995],5623,5,281,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_5,,adwin_j,[],"[1127, 4480]",5623,5,281,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_5,,adwin_j,[],[2438],5623,5,281,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_45_1692952392.xes,with_noise_5,,adwin_j,[],[2995],5623,5,281,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,without_noise,,adwin_j,"[11459, 13070]","[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,0,2,5,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,without_noise,,adwin_j,[],"[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,without_noise,,adwin_j,[],"[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_10,,adwin_j,[11199],"[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,0,1,5,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_10,,adwin_j,[],"[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_10,,adwin_j,[],"[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_5,,adwin_j,"[11459, 13070]","[3644, 4850, 6300, 7761, 15446]",16571,5,828,sudden,0,2,5,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_5,,adwin_j,[],"[1461, 9161, 11400, 13119]",16571,5,828,gradual_start,0,0,4,0.0,0.0,
+with_noise_5,log_61_1692952452.xes,with_noise_5,,adwin_j,[],"[2278, 9996, 11926, 13979]",16571,5,828,gradual_end,0,0,4,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,without_noise,,adwin_j,[6041],"[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_13_1692952198.xes,without_noise,,adwin_j,[],[1285],10777,5,538,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,without_noise,,adwin_j,[],[2064],10777,5,538,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,with_noise_10,,adwin_j,[6041],"[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_13_1692952198.xes,with_noise_10,,adwin_j,[],[1285],10777,5,538,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,with_noise_10,,adwin_j,[],[2064],10777,5,538,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,with_noise_5,,adwin_j,[6041],"[3509, 4569, 6017, 7324, 8391, 9657]",10777,5,538,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_13_1692952198.xes,with_noise_5,,adwin_j,[],[1285],10777,5,538,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_13_1692952198.xes,with_noise_5,,adwin_j,[],[2064],10777,5,538,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_49_1692952403.xes,without_noise,,adwin_j,"[6865, 8378, 10483, 10784]",[6865],12303,5,615,sudden,1,3,1,0.25,1.0,0.4
+with_noise_5,log_49_1692952403.xes,without_noise,,adwin_j,[8818],"[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_49_1692952403.xes,without_noise,,adwin_j,[10107],"[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,0,1,5,0.0,0.0,
+with_noise_5,log_49_1692952403.xes,with_noise_10,,adwin_j,"[1389, 4742, 5561, 6862, 10767]",[6865],12303,5,615,sudden,1,4,1,0.2,1.0,0.33333333333333337
+with_noise_5,log_49_1692952403.xes,with_noise_10,,adwin_j,"[8410, 9545]","[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_49_1692952403.xes,with_noise_10,,adwin_j,"[8824, 10366]","[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_49_1692952403.xes,with_noise_5,,adwin_j,"[6865, 10697]",[6865],12303,5,615,sudden,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_49_1692952403.xes,with_noise_5,,adwin_j,"[8295, 9882]","[1207, 3260, 4852, 8311, 10017]",12303,5,615,gradual_start,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_49_1692952403.xes,with_noise_5,,adwin_j,"[8721, 10403]","[2115, 3826, 5704, 8890, 10880]",12303,5,615,gradual_end,2,0,5,1.0,0.4,0.5714285714285715
+with_noise_5,log_22_1692952248.xes,without_noise,,adwin_j,"[5921, 7510, 9986]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,1,2,5,0.3333333333333333,0.2,0.25
+with_noise_5,log_22_1692952248.xes,without_noise,,adwin_j,[],"[7290, 9596]",11616,5,580,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_22_1692952248.xes,without_noise,,adwin_j,[],"[8171, 10320]",11616,5,580,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_22_1692952248.xes,with_noise_10,,adwin_j,"[5921, 7530, 10146]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,1,2,5,0.3333333333333333,0.2,0.25
+with_noise_5,log_22_1692952248.xes,with_noise_10,,adwin_j,[],"[7290, 9596]",11616,5,580,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_22_1692952248.xes,with_noise_10,,adwin_j,[],"[8171, 10320]",11616,5,580,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_22_1692952248.xes,with_noise_5,,adwin_j,"[5921, 7510, 9966]","[1244, 2280, 3281, 4625, 6029]",11616,5,580,sudden,1,2,5,0.3333333333333333,0.2,0.25
+with_noise_5,log_22_1692952248.xes,with_noise_5,,adwin_j,[],"[7290, 9596]",11616,5,580,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_22_1692952248.xes,with_noise_5,,adwin_j,[],"[8171, 10320]",11616,5,580,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_83_1692952563.xes,without_noise,,adwin_j,"[1124, 3677, 5078]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_83_1692952563.xes,without_noise,,adwin_j,"[1520, 6291]",[6291],8345,5,417,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_83_1692952563.xes,without_noise,,adwin_j,"[2331, 6965]",[6948],8345,5,417,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_83_1692952563.xes,with_noise_10,,adwin_j,"[1124, 3677, 4853]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_83_1692952563.xes,with_noise_10,,adwin_j,"[1520, 6234]",[6291],8345,5,417,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_83_1692952563.xes,with_noise_10,,adwin_j,"[2331, 6985]",[6948],8345,5,417,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_83_1692952563.xes,with_noise_5,,adwin_j,"[2231, 3652, 5078]","[1140, 2294, 3652, 5073]",8345,5,417,sudden,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_83_1692952563.xes,with_noise_5,,adwin_j,"[1124, 6214]",[6291],8345,5,417,gradual_start,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_83_1692952563.xes,with_noise_5,,adwin_j,"[1520, 6805]",[6948],8345,5,417,gradual_end,1,1,1,0.5,1.0,0.6666666666666666
+with_noise_5,log_53_1692952417.xes,without_noise,,adwin_j,[1309],[],3493,5,174,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,without_noise,,adwin_j,[],[1168],3493,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,without_noise,,adwin_j,[],[2007],3493,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_10,,adwin_j,[1329],[],3493,5,174,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_10,,adwin_j,[],[1168],3493,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_10,,adwin_j,[],[2007],3493,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_5,,adwin_j,[1309],[],3493,5,174,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_5,,adwin_j,[],[1168],3493,5,174,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_53_1692952417.xes,with_noise_5,,adwin_j,[],[2007],3493,5,174,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,without_noise,,adwin_j,"[1109, 3225, 4742]",[4744],6085,5,304,sudden,1,2,1,0.3333333333333333,1.0,0.5
+with_noise_5,log_57_1692952430.xes,without_noise,,adwin_j,[],"[1054, 3064]",6085,5,304,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,without_noise,,adwin_j,[],"[1838, 3682]",6085,5,304,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,with_noise_10,,adwin_j,"[1109, 3195, 4221]",[4744],6085,5,304,sudden,0,3,1,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,with_noise_10,,adwin_j,[],"[1054, 3064]",6085,5,304,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,with_noise_10,,adwin_j,[],"[1838, 3682]",6085,5,304,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,with_noise_5,,adwin_j,"[1109, 3195, 4746]",[4744],6085,5,304,sudden,1,2,1,0.3333333333333333,1.0,0.5
+with_noise_5,log_57_1692952430.xes,with_noise_5,,adwin_j,[],"[1054, 3064]",6085,5,304,gradual_start,0,0,2,0.0,0.0,
+with_noise_5,log_57_1692952430.xes,with_noise_5,,adwin_j,[],"[1838, 3682]",6085,5,304,gradual_end,0,0,2,0.0,0.0,
+with_noise_5,log_84_1692952573.xes,without_noise,,adwin_j,"[1284, 1700, 3359, 4594]","[3360, 4613]",5956,5,297,sudden,2,2,2,0.5,1.0,0.6666666666666666
+with_noise_5,log_84_1692952573.xes,without_noise,,adwin_j,[],[1146],5956,5,297,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_84_1692952573.xes,without_noise,,adwin_j,[],[2011],5956,5,297,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_84_1692952573.xes,with_noise_10,,adwin_j,"[3348, 4604]","[3360, 4613]",5956,5,297,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_84_1692952573.xes,with_noise_10,,adwin_j,[1109],[1146],5956,5,297,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_84_1692952573.xes,with_noise_10,,adwin_j,[1760],[2011],5956,5,297,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_84_1692952573.xes,with_noise_5,,adwin_j,"[3365, 4332]","[3360, 4613]",5956,5,297,sudden,2,0,2,1.0,1.0,1.0
+with_noise_5,log_84_1692952573.xes,with_noise_5,,adwin_j,[1089],[1146],5956,5,297,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_84_1692952573.xes,with_noise_5,,adwin_j,[1740],[2011],5956,5,297,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_62_1692952457.xes,without_noise,,adwin_j,"[6447, 7639]",[],9616,5,480,sudden,0,2,0,0.0,0.0,
+with_noise_5,log_62_1692952457.xes,without_noise,,adwin_j,"[1344, 2061, 3723, 5742]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,3,1,4,0.75,0.75,0.75
+with_noise_5,log_62_1692952457.xes,without_noise,,adwin_j,"[1766, 3377, 4124, 6146]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,2,2,4,0.5,0.5,0.5
+with_noise_5,log_62_1692952457.xes,with_noise_10,,adwin_j,"[1344, 4364, 7636]",[],9616,5,480,sudden,0,3,0,0.0,0.0,
+with_noise_5,log_62_1692952457.xes,with_noise_10,,adwin_j,"[1760, 3447, 5625]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_62_1692952457.xes,with_noise_10,,adwin_j,"[2161, 3753, 6146]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_62_1692952457.xes,with_noise_5,,adwin_j,"[1374, 4144, 6447, 7639]",[],9616,5,480,sudden,0,4,0,0.0,0.0,
+with_noise_5,log_62_1692952457.xes,with_noise_5,,adwin_j,"[1820, 3262, 5650]","[1344, 3301, 5614, 7639]",9616,5,480,gradual_start,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_62_1692952457.xes,with_noise_5,,adwin_j,"[2261, 3723, 6046]","[2257, 4214, 6547, 8311]",9616,5,480,gradual_end,1,2,4,0.3333333333333333,0.25,0.28571428571428575
+with_noise_5,log_32_1692952308.xes,without_noise,,adwin_j,[],[11599],12715,5,635,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,without_noise,,adwin_j,[],"[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,0,0,5,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,without_noise,,adwin_j,[],"[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,0,0,5,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_10,,adwin_j,[],[11599],12715,5,635,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_10,,adwin_j,[],"[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,0,0,5,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_10,,adwin_j,[],"[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,0,0,5,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_5,,adwin_j,[],[11599],12715,5,635,sudden,0,0,1,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_5,,adwin_j,[],"[1486, 3660, 5709, 7907, 9625]",12715,5,635,gradual_start,0,0,5,0.0,0.0,
+with_noise_5,log_32_1692952308.xes,with_noise_5,,adwin_j,[],"[2272, 4340, 6587, 8621, 10324]",12715,5,635,gradual_end,0,0,5,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,without_noise,,adwin_j,"[4039, 4220]","[1364, 2681]",5651,5,282,sudden,0,2,2,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,without_noise,,adwin_j,[],[3924],5651,5,282,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,without_noise,,adwin_j,[],[4512],5651,5,282,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,with_noise_10,,adwin_j,[],"[1364, 2681]",5651,5,282,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,with_noise_10,,adwin_j,[4029],[3924],5651,5,282,gradual_start,1,0,1,1.0,1.0,1.0
+with_noise_5,log_79_1692952552.xes,with_noise_10,,adwin_j,[4400],[4512],5651,5,282,gradual_end,1,0,1,1.0,1.0,1.0
+with_noise_5,log_79_1692952552.xes,with_noise_5,,adwin_j,"[4039, 4220]","[1364, 2681]",5651,5,282,sudden,0,2,2,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,with_noise_5,,adwin_j,[],[3924],5651,5,282,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_79_1692952552.xes,with_noise_5,,adwin_j,[],[4512],5651,5,282,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,without_noise,,adwin_j,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,without_noise,,adwin_j,[],[1086],3182,5,159,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,without_noise,,adwin_j,[],[1956],3182,5,159,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_10,,adwin_j,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_10,,adwin_j,[],[1086],3182,5,159,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_10,,adwin_j,[],[1956],3182,5,159,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_5,,adwin_j,[],[],3182,5,159,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_5,,adwin_j,[],[1086],3182,5,159,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_1_1692952162.xes,with_noise_5,,adwin_j,[],[1956],3182,5,159,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,without_noise,,adwin_j,[],[],12035,5,601,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,without_noise,,adwin_j,[10170],"[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_25_1692952268.xes,without_noise,,adwin_j,[10700],"[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_25_1692952268.xes,with_noise_10,,adwin_j,[10170],[],12035,5,601,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,with_noise_10,,adwin_j,[],"[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,0,0,5,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,with_noise_10,,adwin_j,[],"[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,0,0,5,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,with_noise_5,,adwin_j,[],[],12035,5,601,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_25_1692952268.xes,with_noise_5,,adwin_j,[10170],"[1268, 3460, 5712, 7809, 10077]",12035,5,601,gradual_start,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_25_1692952268.xes,with_noise_5,,adwin_j,[10760],"[1983, 4362, 6676, 8764, 10808]",12035,5,601,gradual_end,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_39_1692952369.xes,without_noise,,adwin_j,[],"[1365, 4753]",6145,5,307,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,without_noise,,adwin_j,[],[2662],6145,5,307,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,without_noise,,adwin_j,[],[3350],6145,5,307,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_10,,adwin_j,[],"[1365, 4753]",6145,5,307,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_10,,adwin_j,[],[2662],6145,5,307,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_10,,adwin_j,[],[3350],6145,5,307,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_5,,adwin_j,[],"[1365, 4753]",6145,5,307,sudden,0,0,2,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_5,,adwin_j,[],[2662],6145,5,307,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_39_1692952369.xes,with_noise_5,,adwin_j,[],[3350],6145,5,307,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_56_1692952426.xes,without_noise,,adwin_j,"[1161, 5611, 6958, 8197, 10009]","[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,3,2,5,0.6,0.6,0.6
+with_noise_5,log_56_1692952426.xes,without_noise,,adwin_j,"[2601, 5081, 9352]","[5083, 9356]",11366,5,568,gradual_start,2,1,2,0.6666666666666666,1.0,0.8
+with_noise_5,log_56_1692952426.xes,without_noise,,adwin_j,"[3691, 5323, 9708]","[5750, 10281]",11366,5,568,gradual_end,1,2,2,0.3333333333333333,0.5,0.4
+with_noise_5,log_56_1692952426.xes,with_noise_10,,adwin_j,[1161],"[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,1,0,5,1.0,0.2,0.33333333333333337
+with_noise_5,log_56_1692952426.xes,with_noise_10,,adwin_j,"[2290, 5079, 5844, 8186, 9608]","[5083, 9356]",11366,5,568,gradual_start,2,3,2,0.4,1.0,0.5714285714285715
+with_noise_5,log_56_1692952426.xes,with_noise_10,,adwin_j,"[3691, 5288, 6963, 9354, 10009]","[5750, 10281]",11366,5,568,gradual_end,2,3,2,0.4,1.0,0.5714285714285715
+with_noise_5,log_56_1692952426.xes,with_noise_5,,adwin_j,"[1161, 5611, 6958]","[1162, 2602, 3692, 6960, 8196]",11366,5,568,sudden,2,1,5,0.6666666666666666,0.4,0.5
+with_noise_5,log_56_1692952426.xes,with_noise_5,,adwin_j,"[2598, 5081, 8197, 9608]","[5083, 9356]",11366,5,568,gradual_start,2,2,2,0.5,1.0,0.6666666666666666
+with_noise_5,log_56_1692952426.xes,with_noise_5,,adwin_j,"[3693, 5323, 9352, 10009]","[5750, 10281]",11366,5,568,gradual_end,2,2,2,0.5,1.0,0.6666666666666666
+with_noise_5,log_29_1692952298.xes,without_noise,,adwin_j,[6241],"[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_29_1692952298.xes,without_noise,,adwin_j,[],"[1213, 4306, 11620]",14473,5,723,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_29_1692952298.xes,without_noise,,adwin_j,[],"[1756, 5136, 12291]",14473,5,723,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_29_1692952298.xes,with_noise_10,,adwin_j,[6281],"[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_29_1692952298.xes,with_noise_10,,adwin_j,[],"[1213, 4306, 11620]",14473,5,723,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_29_1692952298.xes,with_noise_10,,adwin_j,[],"[1756, 5136, 12291]",14473,5,723,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_29_1692952298.xes,with_noise_5,,adwin_j,[6241],"[2868, 6404, 7812, 9139, 10570, 13397]",14473,5,723,sudden,1,0,6,1.0,0.16666666666666666,0.2857142857142857
+with_noise_5,log_29_1692952298.xes,with_noise_5,,adwin_j,[],"[1213, 4306, 11620]",14473,5,723,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_29_1692952298.xes,with_noise_5,,adwin_j,[],"[1756, 5136, 12291]",14473,5,723,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,without_noise,,adwin_j,[1734],[],3202,5,160,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,without_noise,,adwin_j,[],[1297],3202,5,160,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,without_noise,,adwin_j,[],[2133],3202,5,160,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_10,,adwin_j,[1704],[],3202,5,160,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_10,,adwin_j,[],[1297],3202,5,160,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_10,,adwin_j,[],[2133],3202,5,160,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_5,,adwin_j,[1734],[],3202,5,160,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_5,,adwin_j,[],[1297],3202,5,160,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_74_1692952521.xes,with_noise_5,,adwin_j,[],[2133],3202,5,160,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,without_noise,,adwin_j,[],"[1303, 2347, 3538]",4695,5,234,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,without_noise,,adwin_j,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,without_noise,,adwin_j,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_10,,adwin_j,[],"[1303, 2347, 3538]",4695,5,234,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_10,,adwin_j,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_10,,adwin_j,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_5,,adwin_j,[],"[1303, 2347, 3538]",4695,5,234,sudden,0,0,3,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_5,,adwin_j,[],[],4695,5,234,gradual_start,0,0,0,0.0,0.0,
+with_noise_5,log_5_1692952170.xes,with_noise_5,,adwin_j,[],[],4695,5,234,gradual_end,0,0,0,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,without_noise,,adwin_j,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,without_noise,,adwin_j,[],"[1187, 3311, 5376]",7548,5,377,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,without_noise,,adwin_j,[],"[2142, 3901, 6349]",7548,5,377,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_10,,adwin_j,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_10,,adwin_j,[],"[1187, 3311, 5376]",7548,5,377,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_10,,adwin_j,[],"[2142, 3901, 6349]",7548,5,377,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_5,,adwin_j,[],[],7548,5,377,sudden,0,0,0,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_5,,adwin_j,[],"[1187, 3311, 5376]",7548,5,377,gradual_start,0,0,3,0.0,0.0,
+with_noise_5,log_12_1692952196.xes,with_noise_5,,adwin_j,[],"[2142, 3901, 6349]",7548,5,377,gradual_end,0,0,3,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,without_noise,,adwin_j,[1269],[],3502,5,175,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,without_noise,,adwin_j,[],[1394],3502,5,175,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,without_noise,,adwin_j,[],[2035],3502,5,175,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_10,,adwin_j,[1269],[],3502,5,175,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_10,,adwin_j,[],[1394],3502,5,175,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_10,,adwin_j,[],[2035],3502,5,175,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_5,,adwin_j,[1269],[],3502,5,175,sudden,0,1,0,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_5,,adwin_j,[],[1394],3502,5,175,gradual_start,0,0,1,0.0,0.0,
+with_noise_5,log_58_1692952437.xes,with_noise_5,,adwin_j,[],[2035],3502,5,175,gradual_end,0,0,1,0.0,0.0,
+with_noise_5,log_23_1692952259.xes,without_noise,,adwin_j,"[3906, 7504, 9507]","[7514, 12811]",13830,5,691,sudden,1,2,2,0.3333333333333333,0.5,0.4
+with_noise_5,log_23_1692952259.xes,without_noise,,adwin_j,"[1614, 5512, 8615, 10858, 12810]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,4,1,5,0.8,0.8,0.8000000000000002
+with_noise_5,log_23_1692952259.xes,without_noise,,adwin_j,"[2120, 6363, 9186, 11409, 13091]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,4,1,5,0.8,0.8,0.8000000000000002
+with_noise_5,log_23_1692952259.xes,with_noise_10,,adwin_j,"[1764, 3945, 7508, 9506, 13571]","[7514, 12811]",13830,5,691,sudden,1,4,2,0.2,0.5,0.28571428571428575
+with_noise_5,log_23_1692952259.xes,with_noise_10,,adwin_j,"[5511, 8614, 11122, 12289]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_23_1692952259.xes,with_noise_10,,adwin_j,"[6322, 9185, 11528, 13090]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,3,1,5,0.75,0.6,0.6666666666666665
+with_noise_5,log_23_1692952259.xes,with_noise_5,,adwin_j,"[3661, 9666]","[7514, 12811]",13830,5,691,sudden,0,2,2,0.0,0.0,
+with_noise_5,log_23_1692952259.xes,with_noise_5,,adwin_j,"[1369, 5532, 8614, 11087, 12815]","[1464, 3773, 5637, 8662, 10998]",13830,5,691,gradual_start,4,1,5,0.8,0.8,0.8000000000000002
+with_noise_5,log_23_1692952259.xes,with_noise_5,,adwin_j,"[2560, 7516, 9065, 11348, 13110]","[2335, 4539, 6477, 9652, 11610]",13830,5,691,gradual_end,3,2,5,0.6,0.6,0.6
+with_noise_5,log_36_1692952355.xes,without_noise,,adwin_j,"[1333, 4202, 7515, 8346, 10267, 11729, 12845, 14732]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,4,4,5,0.5,0.8,0.6153846153846154
+with_noise_5,log_36_1692952355.xes,without_noise,,adwin_j,"[2557, 5759, 13510]","[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,2,1,4,0.6666666666666666,0.5,0.5714285714285715
+with_noise_5,log_36_1692952355.xes,without_noise,,adwin_j,"[3826, 6134, 14331]","[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,3,0,4,1.0,0.75,0.8571428571428571
+with_noise_5,log_36_1692952355.xes,with_noise_10,,adwin_j,"[1333, 4262, 5760, 6064, 12838, 14792]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,2,4,5,0.3333333333333333,0.4,0.3636363636363636
+with_noise_5,log_36_1692952355.xes,with_noise_10,,adwin_j,"[2000, 7990, 10253, 13530]","[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,2,2,4,0.5,0.5,0.5
+with_noise_5,log_36_1692952355.xes,with_noise_10,,adwin_j,"[3651, 8606, 11725, 14233]","[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,3,1,4,0.75,0.75,0.75
+with_noise_5,log_36_1692952355.xes,with_noise_5,,adwin_j,"[1333, 4262, 5758, 6174, 9087, 12839, 14813]","[1333, 2559, 10269, 11730, 12843]",15973,5,798,sudden,2,5,5,0.2857142857142857,0.4,0.3333333333333333
+with_noise_5,log_36_1692952355.xes,with_noise_5,,adwin_j,"[2557, 7555, 10273, 14016]","[3693, 5763, 7822, 13947]",15973,5,798,gradual_start,2,2,4,0.5,0.5,0.5
+with_noise_5,log_36_1692952355.xes,with_noise_5,,adwin_j,"[3691, 8346, 11725, 14392]","[4416, 6390, 8817, 14938]",15973,5,798,gradual_end,3,1,4,0.75,0.75,0.75

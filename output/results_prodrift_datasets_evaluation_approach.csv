@@ -1,0 +1,615 @@
+collection_name,eval_noise_level,eval_complexity,log_size,log_name,calc_drift_id,calc_process_change_id,calc_change_id,calc_change_index,calc_change_moment,calc_change_type,calc_drift_type,config_method,config_constant_alpha,config_similarity,config_incremental,config_recurring,config_steps
+with_noise_5,with_noise_5,na,16571,log_61_1692952452.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6437,log_65_1692952464.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,2926,log_78_1692952551.xes,1,1,1,1268,2021-07-27 10:11:36.691747,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3493,log_53_1692952417.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,16826,log_89_1692952588.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3502,log_58_1692952437.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10695,log_86_1692952579.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,13236,log_95_1692952617.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10536,log_67_1692952494.xes,1,1,1,5748,2027-04-14 03:27:41.066419,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10536,log_67_1692952494.xes,1,2,2,7404,2029-05-29 03:37:53.928401,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10536,log_67_1692952494.xes,1,3,3,9240,2031-09-09 15:21:40.236760,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6816,log_55_1692952420.xes,1,1,1,3194,2024-01-16 14:37:30.544005,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6816,log_55_1692952420.xes,1,1,2,4932,2026-03-23 16:21:52.263246,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9169,log_90_1692952603.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9789,log_85_1692952576.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11091,log_98_1692952636.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7867,log_96_1692952629.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11125,log_69_1692952502.xes,1,1,1,4522,2025-11-26 01:14:54.648142,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11125,log_69_1692952502.xes,2,2,2,5802,2027-06-17 14:19:18.735188,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8290,log_99_1692952644.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5487,log_80_1692952554.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8782,log_76_1692952523.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,16467,log_66_1692952466.xes,1,1,1,9786,2032-03-18 23:05:52.903184,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,16467,log_66_1692952466.xes,2,2,2,11406,2034-03-27 23:41:06.700576,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7257,log_70_1692952508.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3202,log_74_1692952521.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5956,log_84_1692952573.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7110,log_68_1692952500.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6262,log_91_1692952607.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3495,log_75_1692952522.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3391,log_100_1692952649.xes,1,1,1,1710,2022-02-23 13:38:28.375104,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6878,log_73_1692952519.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5245,log_88_1692952587.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5621,log_64_1692952462.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8199,log_97_1692952631.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6290,log_51_1692952412.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11342,log_60_1692952441.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,4711,log_52_1692952415.xes,1,1,1,2472,2023-02-19 21:49:31.261215,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7645,log_93_1692952613.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8852,log_87_1692952585.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7673,log_71_1692952512.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7045,log_82_1692952560.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6085,log_57_1692952430.xes,1,1,1,1624,2022-01-16 05:18:10.830688,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6085,log_57_1692952430.xes,1,2,2,3266,2024-02-24 14:28:43.575866,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6085,log_57_1692952430.xes,1,3,3,4818,2026-03-04 10:01:15.653372,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11337,log_72_1692952515.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3999,log_59_1692952438.xes,1,1,1,2574,2023-05-08 12:30:49.699636,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8575,log_54_1692952418.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5747,log_63_1692952460.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6879,log_81_1692952556.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10548,log_92_1692952610.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11366,log_56_1692952426.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5651,log_79_1692952552.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9616,log_62_1692952457.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8345,log_83_1692952563.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,4744,log_94_1692952615.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11493,log_77_1692952527.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9027,log_50_1692952409.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8136,log_19_1692952228.xes,1,1,1,1898,2022-06-04 07:53:38.497208,sudden,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8136,log_19_1692952228.xes,1,2,2,3380,2024-04-23 14:42:37.079661,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8136,log_19_1692952228.xes,1,2,3,4834,2026-01-24 02:43:26.871007,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8136,log_19_1692952228.xes,2,3,4,6978,2028-10-12 13:20:00.224533,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8012,log_17_1692952221.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11493,log_18_1692952223.xes,2,1,1,5622,2027-02-17 12:11:19.785651,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11493,log_18_1692952223.xes,1,2,2,6934,2028-10-11 15:24:59.032488,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11493,log_18_1692952223.xes,3,3,3,8768,2031-02-21 16:12:50.453269,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11493,log_18_1692952223.xes,1,4,4,9970,2032-08-22 16:03:39.683484,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6360,log_40_1692952371.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6036,log_48_1692952401.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,8281,log_33_1692952312.xes,1,1,1,6934,2028-09-13 00:56:45.406716,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,18268,log_7_1692952178.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,12715,log_32_1692952308.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14309,log_16_1692952213.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14533,log_35_1692952322.xes,1,1,1,1440,2021-10-16 18:02:44.889775,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14533,log_35_1692952322.xes,2,2,2,6358,2027-12-11 22:26:31.123300,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14533,log_35_1692952322.xes,3,3,3,12244,2035-06-16 10:48:31.196742,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3069,log_2_1692952163.xes,1,1,1,1312,2021-08-18 14:21:28.931804,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10369,log_14_1692952206.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,2,1,1,1958,2022-07-11 20:09:08.111754,sudden,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,2,2,2,3404,2024-05-17 21:11:34.822070,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,2,2,3,4590,2025-12-12 09:58:19.074037,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,1,3,4,5990,2027-09-18 09:17:58.183529,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,1,3,5,7352,2029-06-18 20:26:59.094186,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,1,4,6,8338,2030-08-21 23:41:54.006987,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10777,log_13_1692952198.xes,1,5,7,9656,2032-03-24 21:04:51.926245,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,13993,log_26_1692952272.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,4695,log_5_1692952170.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3182,log_1_1692952162.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11511,log_44_1692952384.xes,2,1,1,1282,2021-08-19 06:27:57.084013,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11511,log_44_1692952384.xes,2,1,2,4450,2025-07-19 14:37:32.901268,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11511,log_44_1692952384.xes,1,2,3,6038,2027-06-25 04:47:13.968644,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,12035,log_25_1692952268.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7405,log_10_1692952190.xes,1,1,1,1106,2021-05-21 08:07:58.929275,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7405,log_10_1692952190.xes,1,2,2,2788,2023-07-25 01:05:03.308807,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7405,log_10_1692952190.xes,1,3,3,4238,2025-06-20 23:25:34.547528,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7405,log_10_1692952190.xes,2,4,4,5436,2026-12-07 02:32:03.642877,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,13916,log_42_1692952376.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14473,log_29_1692952298.xes,1,1,1,6546,2028-05-23 00:38:57.938844,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14473,log_29_1692952298.xes,2,2,2,7748,2029-11-08 02:16:51.137642,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14473,log_29_1692952298.xes,1,3,3,9184,2031-09-01 12:22:24.624255,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,14473,log_29_1692952298.xes,3,4,4,10602,2033-06-02 07:26:19.696072,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5351,log_46_1692952395.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9714,log_15_1692952210.xes,1,1,1,5916,2027-05-21 00:46:54.646111,sudden,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,9714,log_15_1692952210.xes,1,2,2,7384,2029-04-08 02:47:19.426896,sudden,incremental,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3605,log_37_1692952363.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6037,log_24_1692952266.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6048,log_43_1692952382.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3365,log_30_1692952304.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6924,log_21_1692952246.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,12303,log_49_1692952403.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,4103,log_34_1692952321.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,11616,log_22_1692952248.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3073,log_3_1692952167.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7173,log_31_1692952304.xes,1,1,1,1506,2021-12-20 04:36:10.111840,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7173,log_31_1692952304.xes,1,2,2,3108,2024-01-03 08:00:05.811251,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7173,log_31_1692952304.xes,1,3,3,4556,2025-11-22 22:10:46.992003,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7173,log_31_1692952304.xes,2,4,4,6010,2027-09-24 15:48:54.745724,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10333,log_38_1692952364.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6145,log_39_1692952369.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3384,log_47_1692952397.xes,1,1,1,1678,2022-02-20 03:27:35.219422,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3384,log_47_1692952397.xes,1,1,2,2080,2022-08-14 22:42:03.339110,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6202,log_41_1692952374.xes,1,1,1,1414,2021-10-18 18:34:35.057320,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6202,log_41_1692952374.xes,1,2,2,3076,2023-11-02 16:57:03.151492,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6202,log_41_1692952374.xes,1,3,3,4486,2025-08-14 15:06:51.214821,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6202,log_41_1692952374.xes,1,3,4,5036,2026-05-01 02:16:39.476220,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5623,log_45_1692952392.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,10604,log_6_1692952173.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7548,log_12_1692952196.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7168,log_27_1692952285.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,2781,log_4_1692952168.xes,1,1,1,1164,2021-06-05 13:27:17.676904,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,5729,log_8_1692952184.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7138,log_28_1692952287.xes,1,1,1,1372,2021-09-07 19:48:28.275142,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7138,log_28_1692952287.xes,1,2,2,2462,2023-02-03 13:51:04.631231,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7138,log_28_1692952287.xes,1,3,3,3866,2024-11-18 23:52:02.234476,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,7138,log_28_1692952287.xes,2,4,4,5756,2027-03-28 05:51:09.943931,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,15047,log_20_1692952238.xes,1,1,1,13830,2037-07-03 07:37:18.838569,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,6292,log_9_1692952188.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,15973,log_36_1692952355.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,3059,log_11_1692952195.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_5,with_noise_5,na,13830,log_23_1692952259.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,1,1,1,986,2021-04-05 21:04:50.368791,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,1,2,2,2186,2022-11-21 03:07:41.794570,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,1,3,3,3240,2024-03-26 08:09:41.652959,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,2,4,4,4316,2025-07-26 18:53:24.302676,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,2,4,5,4928,2026-04-22 17:27:52.733563,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,3,5,6,6288,2027-12-27 18:04:23.038716,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9027,log_50_1692952409.xes,3,5,7,7788,2029-12-06 18:38:56.184749,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,2,1,1,1694,2022-02-28 23:34:07.310045,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,2,1,2,1972,2022-07-15 21:04:10.321048,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,1,2,3,2422,2023-02-16 03:31:53.508398,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,3,3,4,3386,2024-04-25 10:34:34.387852,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,3,3,5,4920,2026-03-09 22:47:08.727176,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8136,log_19_1692952228.xes,4,4,6,6948,2028-09-27 20:57:29.333197,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8012,log_17_1692952221.xes,1,1,1,1328,2021-09-10 00:04:11.196709,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8012,log_17_1692952221.xes,1,1,2,2806,2023-06-26 20:47:12.387639,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8012,log_17_1692952221.xes,1,2,3,4706,2025-11-20 09:57:38.891335,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8012,log_17_1692952221.xes,2,3,4,5948,2027-06-06 20:59:25.207205,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,2,1,1,1452,2021-11-07 05:45:44.191504,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,2,1,2,3786,2024-10-16 11:34:03.927325,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,2,2,3,4546,2025-09-19 19:01:09.918960,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,3,3,4,5630,2027-02-22 14:03:01.488274,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,1,4,5,6966,2028-10-25 09:03:14.733014,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,1,5,6,8626,2030-12-15 11:20:32.146119,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_18_1692952223.xes,1,6,7,9900,2032-07-25 00:59:08.129455,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6360,log_40_1692952371.xes,1,1,1,1182,2021-07-01 10:41:32.518465,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6360,log_40_1692952371.xes,2,2,2,3188,2024-01-30 01:47:01.478452,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6360,log_40_1692952371.xes,2,2,3,4388,2025-08-16 17:36:46.142420,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6036,log_48_1692952401.xes,1,1,1,990,2021-03-18 05:12:42.487651,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6036,log_48_1692952401.xes,1,2,2,2214,2022-09-22 22:03:39.518366,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6036,log_48_1692952401.xes,1,2,3,4466,2025-08-25 16:43:51.294767,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8281,log_33_1692952312.xes,1,1,1,1480,2021-10-31 21:37:40.523821,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8281,log_33_1692952312.xes,1,2,2,6998,2028-10-09 01:07:24.753191,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,1,1,1,1234,2021-08-14 15:27:40.788496,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,1,1,2,5550,2027-02-06 12:49:59.375039,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,2,2,3,6808,2028-08-18 13:38:42.531969,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,2,2,4,8222,2030-06-15 13:15:59.219290,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,3,3,5,9510,2032-01-29 15:09:25.881822,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,4,4,6,11550,2034-09-04 01:55:06.502963,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,18268,log_7_1692952178.xes,5,5,7,16334,2040-09-21 16:10:25.874574,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12715,log_32_1692952308.xes,1,1,1,1848,2022-05-24 08:36:19.965412,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12715,log_32_1692952308.xes,1,2,2,4206,2025-05-22 14:07:37.602267,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12715,log_32_1692952308.xes,1,3,3,6442,2028-05-15 05:03:42.301346,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12715,log_32_1692952308.xes,1,4,4,7946,2030-04-20 00:17:58.171823,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,2,1,1,2668,2023-04-11 02:28:29.747488,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,2,2,2,3888,2024-10-29 04:41:54.151350,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,1,3,3,5624,2026-12-19 07:39:15.931744,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,3,4,4,6788,2028-05-17 12:55:12.311846,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,1,5,5,10512,2033-01-08 01:32:19.160209,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,1,6,6,11790,2034-08-31 05:38:20.390473,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14309,log_16_1692952213.xes,1,7,7,13022,2036-03-08 01:38:06.488162,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14533,log_35_1692952322.xes,1,1,1,12376,2035-08-25 05:47:59.013286,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3069,log_2_1692952163.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,1,1,1,1144,2021-07-02 03:30:39.407709,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,1,2,2,3122,2023-12-21 17:19:30.804881,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,1,2,3,4984,2026-05-13 16:38:31.275724,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,2,3,4,6312,2028-01-18 16:08:23.213019,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,2,3,5,7492,2029-07-20 06:03:32.759901,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10369,log_14_1692952206.xes,3,4,6,8800,2031-02-20 19:13:52.607081,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10777,log_13_1692952198.xes,2,1,1,3616,2024-09-05 03:55:30.969231,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10777,log_13_1692952198.xes,3,2,2,6136,2027-11-27 07:32:54.287121,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10777,log_13_1692952198.xes,1,3,3,7404,2029-07-11 23:47:16.944363,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10777,log_13_1692952198.xes,1,4,4,8494,2030-10-29 00:00:28.136793,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10777,log_13_1692952198.xes,1,5,5,9712,2032-04-17 13:04:27.641756,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,2,1,1,1616,2022-01-12 06:34:50.893489,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,1,2,2,3322,2024-02-29 13:11:39.477281,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,1,2,3,6652,2028-06-25 00:17:32.389272,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,1,3,4,8550,2030-12-02 03:38:28.220006,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,1,4,5,10364,2033-03-16 17:30:06.275566,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,3,5,6,11846,2035-02-27 13:23:06.849224,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13993,log_26_1692952272.xes,3,5,7,12512,2035-12-26 17:52:47.813455,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4695,log_5_1692952170.xes,1,1,1,1352,2021-09-04 08:20:11.959438,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3182,log_1_1692952162.xes,1,1,1,1138,2021-06-02 08:24:14.568854,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11511,log_44_1692952384.xes,2,1,1,5932,2027-05-03 08:31:07.099143,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11511,log_44_1692952384.xes,1,2,2,6946,2028-08-12 07:06:09.048738,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12035,log_25_1692952268.xes,1,1,1,7828,2029-09-06 10:55:02.273915,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12035,log_25_1692952268.xes,1,2,2,9990,2032-05-28 11:46:29.131094,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7405,log_10_1692952190.xes,1,1,1,1144,2021-06-04 02:59:29.569079,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7405,log_10_1692952190.xes,1,2,2,2758,2023-07-09 13:24:30.564405,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7405,log_10_1692952190.xes,1,3,3,4218,2025-06-09 04:03:54.760547,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7405,log_10_1692952190.xes,2,4,4,5458,2026-12-15 02:46:24.549442,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,3,1,1,1376,2021-10-02 04:53:31.100603,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,1,2,2,3674,2024-08-26 10:39:27.379900,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,1,3,3,4762,2026-01-14 09:30:22.315354,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,1,4,4,6678,2028-06-23 00:44:41.379425,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,2,5,5,7740,2029-11-10 02:24:21.183541,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,1,6,6,9578,2032-02-15 16:19:52.266452,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13916,log_42_1692952376.xes,2,7,7,11814,2034-12-20 12:39:00.906333,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,2,1,1,2754,2023-08-12 16:35:17.629593,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,2,2,2,4312,2025-07-13 01:40:51.583132,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,1,3,3,6288,2028-01-20 01:38:47.852570,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,1,3,4,7726,2029-11-01 04:20:57.624780,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,3,4,5,9036,2031-06-23 17:06:12.092105,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,1,5,6,10466,2033-03-26 14:18:58.013696,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,1,5,7,11792,2034-11-16 12:08:53.141328,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,14473,log_29_1692952298.xes,4,6,8,13322,2036-11-12 03:05:47.001245,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5351,log_46_1692952395.xes,1,1,1,1286,2021-08-11 06:55:57.297248,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5351,log_46_1692952395.xes,1,2,2,2490,2023-02-20 09:10:27.051152,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5351,log_46_1692952395.xes,2,3,3,3782,2024-10-01 14:30:31.887420,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9714,log_15_1692952210.xes,1,1,1,1200,2021-06-08 19:36:43.897175,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9714,log_15_1692952210.xes,1,2,2,2920,2023-07-28 00:38:14.977723,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9714,log_15_1692952210.xes,1,3,3,4250,2025-03-31 22:26:34.312003,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9714,log_15_1692952210.xes,1,4,4,5872,2027-05-02 22:22:07.126962,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9714,log_15_1692952210.xes,2,5,5,7376,2029-04-05 11:04:42.886241,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3605,log_37_1692952363.xes,1,1,1,1296,2021-08-25 16:43:30.004171,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3605,log_37_1692952363.xes,2,2,2,2220,2022-11-05 11:21:44.960180,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6037,log_24_1692952266.xes,1,1,1,1014,2021-04-21 21:30:14.401082,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6037,log_24_1692952266.xes,2,2,2,2204,2022-09-23 15:50:03.664259,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6037,log_24_1692952266.xes,2,2,3,4600,2025-08-28 04:19:23.982287,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6048,log_43_1692952382.xes,1,1,1,1120,2021-05-22 23:50:18.298326,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6048,log_43_1692952382.xes,1,1,2,2900,2023-09-19 04:06:55.643870,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6048,log_43_1692952382.xes,1,2,3,4140,2025-04-22 21:00:51.443370,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3365,log_30_1692952304.xes,1,1,1,1150,2021-08-01 19:52:33.256989,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6924,log_21_1692952246.xes,1,1,1,1020,2021-04-18 17:33:51.567280,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6924,log_21_1692952246.xes,1,1,2,3092,2023-11-20 03:50:32.999475,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6924,log_21_1692952246.xes,1,2,3,5232,2026-08-03 09:50:34.545548,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,1,1,1,1150,2021-05-12 22:39:40.746844,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,1,2,2,3188,2023-12-03 10:43:56.400483,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,1,3,3,4768,2025-12-18 13:33:01.157336,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,1,4,4,6734,2028-05-21 09:09:09.955050,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,1,4,5,8246,2030-05-15 05:06:47.578768,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,12303,log_49_1692952403.xes,2,5,6,9938,2032-07-17 23:28:08.533754,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4103,log_34_1692952321.xes,1,1,1,1034,2021-04-16 21:09:32.617775,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4103,log_34_1692952321.xes,2,2,2,2074,2022-09-16 06:03:29.949543,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,1,1,1,1224,2021-07-06 19:43:00.353086,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,1,2,2,2214,2022-10-24 16:18:40.196499,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,1,3,3,3236,2024-01-28 21:14:44.532759,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,2,4,4,4598,2025-10-14 06:20:35.023174,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,2,4,5,5958,2027-06-28 16:03:19.445583,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,1,5,6,7538,2029-06-01 13:20:18.838452,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11616,log_22_1692952248.xes,2,6,7,9788,2032-04-03 07:59:34.076404,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3073,log_3_1692952167.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7173,log_31_1692952304.xes,1,1,1,1474,2021-12-05 09:58:47.367677,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7173,log_31_1692952304.xes,1,2,2,3132,2024-01-17 13:12:13.438060,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7173,log_31_1692952304.xes,1,3,3,4512,2025-11-05 21:05:59.490254,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7173,log_31_1692952304.xes,2,4,4,5840,2027-07-05 12:21:41.900975,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10333,log_38_1692952364.xes,1,1,1,952,2021-03-21 17:08:26.468281,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10333,log_38_1692952364.xes,2,2,2,2872,2023-08-10 05:57:39.362313,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10333,log_38_1692952364.xes,3,3,3,3884,2024-12-09 17:44:23.568602,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10333,log_38_1692952364.xes,3,3,4,6300,2027-12-22 21:34:15.404172,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10333,log_38_1692952364.xes,4,4,5,8376,2030-10-02 02:22:45.375512,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6145,log_39_1692952369.xes,1,1,1,1238,2021-07-21 17:44:42.401560,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6145,log_39_1692952369.xes,1,2,2,2684,2023-05-06 21:16:29.084174,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6145,log_39_1692952369.xes,1,3,3,4626,2025-11-27 00:01:30.507334,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3384,log_47_1692952397.xes,1,1,1,1376,2021-09-27 20:38:20.184990,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6202,log_41_1692952374.xes,1,1,1,1318,2021-09-05 17:59:01.504176,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6202,log_41_1692952374.xes,1,2,2,2980,2023-09-10 18:37:52.040934,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6202,log_41_1692952374.xes,1,3,3,4382,2025-06-29 17:17:17.368444,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5623,log_45_1692952392.xes,1,1,1,1044,2021-04-25 15:12:44.976521,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5623,log_45_1692952392.xes,1,2,2,2590,2023-04-19 13:19:40.030945,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5623,log_45_1692952392.xes,1,3,3,4406,2025-06-23 10:23:59.336638,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,2,1,1,1280,2021-08-27 14:15:27.949228,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,2,1,2,3212,2024-01-21 12:54:05.890225,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,2,2,3,4272,2025-06-23 06:13:15.935716,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,1,3,4,6042,2027-08-25 22:07:41.762992,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,1,3,5,7218,2029-02-25 07:33:41.987532,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10604,log_6_1692952173.xes,3,4,6,9220,2031-10-21 14:02:33.080980,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7548,log_12_1692952196.xes,1,1,1,1250,2021-08-22 20:43:15.398465,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7548,log_12_1692952196.xes,1,2,2,3318,2024-04-04 04:05:34.860373,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7548,log_12_1692952196.xes,1,3,3,5390,2026-11-18 07:34:44.462892,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7168,log_27_1692952285.xes,1,1,1,1416,2021-11-02 20:27:33.939020,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7168,log_27_1692952285.xes,1,1,2,3818,2024-12-24 12:11:25.559577,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7168,log_27_1692952285.xes,2,2,3,4924,2026-05-23 07:41:10.182569,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,2781,log_4_1692952168.xes,1,1,1,1050,2021-04-04 21:15:24.995985,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5729,log_8_1692952184.xes,1,1,1,1234,2021-08-21 08:14:41.230384,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5729,log_8_1692952184.xes,1,2,2,2598,2023-04-17 03:57:36.381867,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5729,log_8_1692952184.xes,1,2,3,4446,2025-09-06 00:28:28.052123,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7138,log_28_1692952287.xes,1,1,1,1394,2021-09-17 17:07:45.603002,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7138,log_28_1692952287.xes,1,2,2,2422,2023-01-10 18:09:53.620701,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7138,log_28_1692952287.xes,1,3,3,3936,2024-12-30 09:52:28.823800,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7138,log_28_1692952287.xes,2,4,4,5788,2027-04-12 17:32:27.061656,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,2,1,1,1490,2021-12-07 07:48:27.582987,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,2,1,2,5464,2026-11-13 00:39:04.556960,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,1,2,3,6678,2028-05-28 16:51:47.340710,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,1,2,4,7972,2030-01-15 21:51:50.611822,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,3,3,5,9352,2031-11-05 10:31:24.362602,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15047,log_20_1692952238.xes,4,4,6,10832,2033-09-02 19:19:08.290334,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6292,log_9_1692952188.xes,1,1,1,4490,2025-09-19 00:39:43.836835,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,2,1,1,1206,2021-07-04 01:56:43.856604,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,2,2,2,2430,2023-02-11 22:52:38.939657,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,2,3,3,3654,2024-08-31 22:42:36.975253,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,1,4,4,5640,2027-03-02 23:04:44.608198,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,1,4,5,7774,2029-10-30 21:24:17.574882,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,3,5,6,10144,2032-11-13 15:54:00.980554,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,1,6,7,11604,2034-09-24 16:50:47.516639,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,1,6,8,12716,2036-03-29 20:59:43.746604,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,15973,log_36_1692952355.xes,4,7,9,13892,2037-10-26 20:54:52.232554,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3059,log_11_1692952195.xes,1,1,1,1258,2021-08-05 18:46:22.697434,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13830,log_23_1692952259.xes,1,1,1,7382,2029-04-27 14:27:01.523432,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13830,log_23_1692952259.xes,2,2,2,8600,2030-10-25 00:37:05.343770,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13830,log_23_1692952259.xes,1,3,3,10934,2033-10-04 14:42:44.830880,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13830,log_23_1692952259.xes,3,4,4,12684,2035-12-10 03:24:19.825617,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16571,log_61_1692952452.xes,2,1,1,6172,2028-01-02 18:41:25.940452,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16571,log_61_1692952452.xes,2,1,2,7792,2030-02-28 01:10:49.545308,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16571,log_61_1692952452.xes,1,2,3,11274,2034-07-21 07:21:44.079653,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16571,log_61_1692952452.xes,3,3,4,13078,2036-10-15 23:46:33.566998,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16571,log_61_1692952452.xes,1,4,5,15318,2039-07-24 15:20:06.048530,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6437,log_65_1692952464.xes,1,1,1,1220,2021-06-28 21:03:20.953718,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6437,log_65_1692952464.xes,1,2,2,2492,2023-02-17 12:58:52.432203,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6437,log_65_1692952464.xes,1,3,3,4508,2025-08-02 02:25:42.288211,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,2926,log_78_1692952551.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3493,log_53_1692952417.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,1,1,1,1232,2021-08-07 04:20:18.729995,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,4,2,2,3242,2024-03-05 05:04:39.861392,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,1,3,3,4670,2026-01-22 03:48:15.559877,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,2,4,4,5908,2027-08-06 19:01:36.089982,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,2,4,5,8510,2030-12-09 12:00:06.122885,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,2,5,6,10244,2033-02-26 13:33:53.381556,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,3,6,7,12398,2035-12-13 19:36:25.714970,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,3,6,8,14414,2038-07-14 20:02:53.925104,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16826,log_89_1692952588.xes,3,7,9,15576,2039-12-12 22:21:10.982077,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3502,log_58_1692952437.xes,1,1,1,1312,2021-09-02 04:59:14.343513,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10695,log_86_1692952579.xes,1,1,1,1506,2021-12-22 11:14:38.533174,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10695,log_86_1692952579.xes,1,2,2,2866,2023-10-07 07:37:55.676196,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10695,log_86_1692952579.xes,1,2,3,7810,2030-02-25 19:03:57.664249,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10695,log_86_1692952579.xes,1,3,4,9446,2032-03-26 15:11:12.850279,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13236,log_95_1692952617.xes,1,1,1,4326,2025-07-06 21:30:53.227852,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13236,log_95_1692952617.xes,2,2,2,5524,2027-01-06 22:11:56.743463,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13236,log_95_1692952617.xes,3,3,3,6672,2028-06-28 12:29:55.139547,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,13236,log_95_1692952617.xes,3,3,4,9232,2031-07-30 10:30:11.753135,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,1,1,1,1406,2021-10-19 22:59:52.386924,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,1,2,2,2822,2023-07-26 05:12:07.115269,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,1,3,3,3976,2025-01-21 10:54:11.671769,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,2,4,4,5316,2026-10-07 18:56:20.753365,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,1,5,5,7290,2029-04-03 20:52:51.121014,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10536,log_67_1692952494.xes,2,6,6,9088,2031-07-10 04:11:44.213567,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6816,log_55_1692952420.xes,1,1,1,1372,2021-09-10 13:26:05.586490,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6816,log_55_1692952420.xes,1,1,2,5024,2026-05-07 15:53:58.556341,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9169,log_90_1692952603.xes,2,1,1,958,2021-04-10 07:04:31.727629,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9169,log_90_1692952603.xes,3,2,2,2688,2023-05-15 00:10:11.643258,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9169,log_90_1692952603.xes,1,3,3,4008,2024-12-09 22:38:52.626679,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9169,log_90_1692952603.xes,1,4,4,5800,2027-03-23 03:43:35.707201,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9169,log_90_1692952603.xes,4,5,5,7862,2029-12-06 22:48:46.759197,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9789,log_85_1692952576.xes,1,1,1,1374,2021-09-29 10:26:50.470727,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9789,log_85_1692952576.xes,2,2,2,3252,2024-02-05 03:40:12.072302,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9789,log_85_1692952576.xes,2,2,3,4372,2025-07-08 17:32:27.742726,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9789,log_85_1692952576.xes,3,3,4,6070,2027-09-17 06:15:32.009654,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9789,log_85_1692952576.xes,3,3,5,8180,2030-06-07 01:38:56.708418,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11091,log_98_1692952636.xes,1,1,1,1104,2021-05-13 02:55:45.140427,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11091,log_98_1692952636.xes,1,2,2,3426,2024-04-03 12:05:42.131992,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11091,log_98_1692952636.xes,1,3,3,4622,2025-10-19 22:24:47.388480,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11091,log_98_1692952636.xes,2,4,4,6394,2028-01-27 14:02:50.307135,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11091,log_98_1692952636.xes,3,5,5,8618,2030-12-08 20:39:23.242948,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7867,log_96_1692952629.xes,2,1,1,970,2021-03-11 06:39:08.246276,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7867,log_96_1692952629.xes,1,2,2,2160,2022-09-05 21:32:07.197448,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7867,log_96_1692952629.xes,1,2,3,4050,2025-01-18 15:32:08.602408,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7867,log_96_1692952629.xes,1,3,4,5930,2027-07-06 15:26:59.737437,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,1,1,1,1514,2021-12-13 03:40:34.617133,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,1,2,2,3414,2024-05-28 19:11:54.831163,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,3,3,3,4512,2025-11-19 00:59:59.175432,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,2,4,4,5666,2027-04-14 21:11:12.609545,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,2,4,5,7604,2029-09-17 12:10:43.690079,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11125,log_69_1692952502.xes,2,5,6,9122,2031-08-09 04:47:10.357100,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8290,log_99_1692952644.xes,2,1,1,962,2021-03-25 11:28:23.199047,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8290,log_99_1692952644.xes,1,2,2,2094,2022-09-14 00:48:46.823633,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8290,log_99_1692952644.xes,1,2,3,3986,2025-03-01 01:23:16.924764,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8290,log_99_1692952644.xes,3,3,4,6308,2028-02-03 22:04:43.498969,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5487,log_80_1692952554.xes,2,1,1,912,2021-03-14 11:53:08.990116,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5487,log_80_1692952554.xes,1,2,2,2064,2022-09-02 11:42:41.592789,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5487,log_80_1692952554.xes,1,3,3,3838,2024-11-28 15:01:45.794418,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8782,log_76_1692952523.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,2,1,1,1608,2022-01-08 18:53:02.295908,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,1,2,2,3188,2024-01-15 06:29:00.375871,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,1,2,3,6248,2027-11-24 15:30:19.520774,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,3,3,4,8546,2030-09-28 17:32:17.688716,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,1,4,5,11422,2034-04-03 12:03:35.123683,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,1,5,6,13400,2036-09-23 05:17:42.522273,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,16467,log_66_1692952466.xes,1,6,7,15010,2038-10-03 03:25:31.726144,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7257,log_70_1692952508.xes,1,1,1,1476,2021-11-21 11:20:03.533479,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7257,log_70_1692952508.xes,1,2,2,3264,2024-02-09 17:29:11.196254,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7257,log_70_1692952508.xes,1,3,3,5318,2026-09-16 11:31:50.882000,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3202,log_74_1692952521.xes,1,1,1,1226,2021-08-10 12:06:56.852372,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5956,log_84_1692952573.xes,1,1,1,1110,2021-07-06 17:46:11.827922,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5956,log_84_1692952573.xes,1,2,2,3234,2024-02-16 19:40:27.713106,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5956,log_84_1692952573.xes,1,3,3,4482,2025-09-21 23:27:25.127134,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7110,log_68_1692952500.xes,1,1,1,1158,2021-06-07 00:52:29.884608,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7110,log_68_1692952500.xes,1,1,2,2590,2023-04-10 02:34:05.380650,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7110,log_68_1692952500.xes,1,2,3,4084,2025-02-04 22:50:03.025439,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7110,log_68_1692952500.xes,1,3,4,5828,2027-04-24 03:49:23.563183,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6262,log_91_1692952607.xes,2,1,1,1390,2021-10-07 00:15:25.428634,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6262,log_91_1692952607.xes,1,2,2,3256,2024-02-16 07:04:25.265671,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6262,log_91_1692952607.xes,3,3,3,5102,2026-05-09 21:28:59.264450,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3495,log_75_1692952522.xes,1,1,1,1510,2021-11-28 11:41:49.329112,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3391,log_100_1692952649.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6878,log_73_1692952519.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5245,log_88_1692952587.xes,1,1,1,1296,2021-07-26 16:09:55.746794,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5245,log_88_1692952587.xes,1,2,2,3056,2023-11-16 19:48:03.126238,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5621,log_64_1692952462.xes,1,1,1,1110,2021-06-10 04:03:04.541746,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5621,log_64_1692952462.xes,1,2,2,2276,2022-12-27 11:43:36.198257,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5621,log_64_1692952462.xes,1,3,3,3496,2024-07-12 03:37:28.183553,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8199,log_97_1692952631.xes,1,1,1,1238,2021-08-21 05:26:07.418561,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8199,log_97_1692952631.xes,1,2,2,3622,2024-08-01 20:40:36.646025,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8199,log_97_1692952631.xes,1,3,3,5266,2026-09-21 01:35:13.243189,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8199,log_97_1692952631.xes,2,4,4,6426,2028-04-26 01:09:48.909275,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6290,log_51_1692952412.xes,1,1,1,1116,2021-05-29 05:10:39.671522,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6290,log_51_1692952412.xes,1,2,2,2486,2023-03-15 22:00:52.097359,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6290,log_51_1692952412.xes,1,3,3,4248,2025-06-13 06:02:45.114011,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,1,1,1,1260,2021-08-02 17:29:54.885530,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,2,2,2,2796,2023-06-11 18:21:55.040902,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,2,2,3,4926,2026-02-02 15:10:16.658335,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,1,3,4,6334,2027-11-24 19:51:23.325835,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,1,3,5,7356,2029-03-20 08:51:11.606590,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,3,4,6,8724,2030-12-04 22:33:25.680385,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11342,log_60_1692952441.xes,3,4,7,10026,2032-07-15 02:19:15.236010,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4711,log_52_1692952415.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7645,log_93_1692952613.xes,2,1,1,928,2021-02-16 07:29:16.426802,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7645,log_93_1692952613.xes,1,2,2,2608,2023-03-26 11:13:59.938145,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7645,log_93_1692952613.xes,1,2,3,5184,2026-05-24 01:24:26.976666,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7645,log_93_1692952613.xes,3,3,4,6312,2027-10-21 00:28:53.838640,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8852,log_87_1692952585.xes,1,1,1,1242,2021-08-02 18:00:22.007971,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8852,log_87_1692952585.xes,1,1,2,2776,2023-06-29 22:50:54.465851,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8852,log_87_1692952585.xes,1,2,3,4660,2025-11-19 22:14:04.727339,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8852,log_87_1692952585.xes,2,3,4,6630,2028-06-21 14:19:24.154681,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7673,log_71_1692952512.xes,1,1,1,1290,2021-08-16 22:17:53.929556,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7673,log_71_1692952512.xes,1,1,2,2366,2023-01-21 11:12:21.360143,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7673,log_71_1692952512.xes,1,2,3,3734,2024-09-14 11:39:42.859647,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7673,log_71_1692952512.xes,2,3,4,5826,2027-04-30 08:12:42.333512,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7045,log_82_1692952560.xes,1,1,1,1318,2021-09-19 07:31:41.431979,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7045,log_82_1692952560.xes,1,2,2,3334,2024-04-06 18:56:06.290964,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,7045,log_82_1692952560.xes,1,3,3,5286,2026-10-11 19:12:03.842961,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6085,log_57_1692952430.xes,1,1,1,1346,2021-09-01 05:23:33.873695,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6085,log_57_1692952430.xes,1,2,2,3256,2024-02-20 09:09:06.341322,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6085,log_57_1692952430.xes,1,3,3,4708,2026-01-13 09:36:16.773607,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11337,log_72_1692952515.xes,1,1,1,1024,2021-05-19 20:56:38.900822,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11337,log_72_1692952515.xes,1,1,2,4130,2025-05-17 14:23:10.770047,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11337,log_72_1692952515.xes,1,2,3,5506,2027-01-29 16:34:14.188507,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11337,log_72_1692952515.xes,2,3,4,6084,2027-11-16 14:24:09.985626,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11337,log_72_1692952515.xes,3,4,5,7502,2029-09-06 00:27:45.024588,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3999,log_59_1692952438.xes,1,1,1,1394,2021-10-03 03:04:34.325246,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,3999,log_59_1692952438.xes,2,2,2,2586,2023-05-15 16:34:24.363008,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8575,log_54_1692952418.xes,2,1,1,1164,2021-06-21 08:47:25.769325,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8575,log_54_1692952418.xes,3,2,2,3074,2023-12-05 12:05:54.802942,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8575,log_54_1692952418.xes,1,3,3,4384,2025-08-08 23:22:56.783576,gradual_start,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8575,log_54_1692952418.xes,1,3,4,6224,2027-12-09 19:17:56.683295,gradual_end,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8575,log_54_1692952418.xes,4,4,5,7264,2029-04-12 11:56:36.762060,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5747,log_63_1692952460.xes,1,1,1,1094,2021-06-11 17:41:04.320670,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5747,log_63_1692952460.xes,2,2,2,2868,2023-09-03 21:47:19.124163,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5747,log_63_1692952460.xes,2,2,3,4346,2025-06-16 05:57:27.944865,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6879,log_81_1692952556.xes,1,1,1,3388,2024-05-03 11:07:23.784082,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,6879,log_81_1692952556.xes,2,2,2,4714,2025-12-20 13:19:43.808123,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10548,log_92_1692952610.xes,1,1,1,1368,2021-10-12 17:48:45.697811,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10548,log_92_1692952610.xes,1,2,2,2968,2023-10-01 21:07:09.328807,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10548,log_92_1692952610.xes,1,3,3,4816,2026-01-22 00:54:52.563564,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10548,log_92_1692952610.xes,2,4,4,6448,2028-03-14 19:28:16.857838,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,10548,log_92_1692952610.xes,3,5,5,8484,2030-10-08 12:43:54.722872,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11366,log_56_1692952426.xes,1,1,1,3562,2024-07-28 08:35:43.711510,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11366,log_56_1692952426.xes,2,2,2,4952,2026-04-22 04:43:38.276820,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11366,log_56_1692952426.xes,3,3,3,9268,2031-09-10 21:39:39.942812,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5651,log_79_1692952552.xes,1,1,1,1234,2021-07-10 18:38:13.027496,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5651,log_79_1692952552.xes,1,1,2,2550,2023-03-01 12:35:48.290901,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,5651,log_79_1692952552.xes,2,2,3,3862,2024-10-16 09:42:58.736995,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9616,log_62_1692952457.xes,1,1,1,1280,2021-09-08 15:39:24.570493,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9616,log_62_1692952457.xes,1,2,2,3238,2024-04-05 03:58:08.882359,gradual_start,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9616,log_62_1692952457.xes,1,2,3,5530,2027-02-25 10:27:24.223752,gradual_end,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,9616,log_62_1692952457.xes,2,3,4,7508,2029-08-13 07:13:19.652935,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8345,log_83_1692952563.xes,1,1,1,1020,2021-05-02 12:47:30.652420,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8345,log_83_1692952563.xes,1,2,2,2180,2022-10-18 07:34:44.244864,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8345,log_83_1692952563.xes,1,3,3,3542,2024-06-19 14:37:04.051367,sudden,recurring,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8345,log_83_1692952563.xes,2,4,4,4958,2026-03-18 02:47:53.597932,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,8345,log_83_1692952563.xes,3,5,5,6182,2027-10-07 07:39:25.025434,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4744,log_94_1692952615.xes,1,1,1,1356,2021-10-06 18:47:27.706273,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,4744,log_94_1692952615.xes,1,2,2,2604,2023-05-14 13:38:51.089660,sudden,incremental,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,1,1,1,1196,2021-07-04 09:47:53.945390,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,1,1,2,3316,2024-03-26 04:12:10.052406,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,2,2,3,4882,2026-03-24 14:47:08.137970,sudden,sudden,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,3,3,4,6222,2027-12-02 19:33:44.878066,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,3,3,5,8156,2030-05-30 23:05:49.755312,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,4,4,6,9182,2031-09-28 11:33:57.658680,gradual_start,gradual,prodrift,3,cosine,80,95,approach
+without_noise,without_noise,na,11493,log_77_1692952527.xes,4,4,7,10252,2033-02-20 06:19:52.831965,gradual_end,gradual,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,16571,log_61_1692952452.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6437,log_65_1692952464.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,2926,log_78_1692952551.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3493,log_53_1692952417.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,16826,log_89_1692952588.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3502,log_58_1692952437.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10695,log_86_1692952579.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,13236,log_95_1692952617.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10536,log_67_1692952494.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6816,log_55_1692952420.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,9169,log_90_1692952603.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,9789,log_85_1692952576.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11091,log_98_1692952636.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7867,log_96_1692952629.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11125,log_69_1692952502.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8290,log_99_1692952644.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5487,log_80_1692952554.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8782,log_76_1692952523.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,16467,log_66_1692952466.xes,1,1,1,9740,2032-02-22 07:32:35.709530,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,16467,log_66_1692952466.xes,2,2,2,11400,2034-03-25 00:22:46.412172,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7257,log_70_1692952508.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3202,log_74_1692952521.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5956,log_84_1692952573.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7110,log_68_1692952500.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6262,log_91_1692952607.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3495,log_75_1692952522.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3391,log_100_1692952649.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6878,log_73_1692952519.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5245,log_88_1692952587.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5621,log_64_1692952462.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8199,log_97_1692952631.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6290,log_51_1692952412.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11342,log_60_1692952441.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,4711,log_52_1692952415.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7645,log_93_1692952613.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8852,log_87_1692952585.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7673,log_71_1692952512.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7045,log_82_1692952560.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6085,log_57_1692952430.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11337,log_72_1692952515.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3999,log_59_1692952438.xes,1,1,1,2616,2023-06-01 23:18:21.811429,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8575,log_54_1692952418.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5747,log_63_1692952460.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6879,log_81_1692952556.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10548,log_92_1692952610.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11366,log_56_1692952426.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5651,log_79_1692952552.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,9616,log_62_1692952457.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8345,log_83_1692952563.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,4744,log_94_1692952615.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11493,log_77_1692952527.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,9027,log_50_1692952409.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8136,log_19_1692952228.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8012,log_17_1692952221.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11493,log_18_1692952223.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6360,log_40_1692952371.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6036,log_48_1692952401.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,8281,log_33_1692952312.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,18268,log_7_1692952178.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,12715,log_32_1692952308.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,14309,log_16_1692952213.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,14533,log_35_1692952322.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3069,log_2_1692952163.xes,1,1,1,1176,2021-06-10 16:10:47.645543,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10369,log_14_1692952206.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10777,log_13_1692952198.xes,1,1,1,4504,2025-10-25 07:32:35.042594,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10777,log_13_1692952198.xes,2,2,2,6110,2027-11-11 02:31:51.592079,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10777,log_13_1692952198.xes,3,3,3,7336,2029-06-10 23:46:49.403445,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,13993,log_26_1692952272.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,4695,log_5_1692952170.xes,1,1,1,1376,2021-09-13 23:21:05.257194,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3182,log_1_1692952162.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11511,log_44_1692952384.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,12035,log_25_1692952268.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7405,log_10_1692952190.xes,1,1,1,1372,2021-09-22 18:23:01.351791,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7405,log_10_1692952190.xes,1,2,2,2790,2023-07-25 01:05:03.308807,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7405,log_10_1692952190.xes,1,3,3,4250,2025-06-26 03:49:55.377578,sudden,recurring,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7405,log_10_1692952190.xes,2,4,4,5496,2027-01-01 12:57:21.434392,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,13916,log_42_1692952376.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,14473,log_29_1692952298.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5351,log_46_1692952395.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,9714,log_15_1692952210.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3605,log_37_1692952363.xes,1,1,1,1376,2021-10-04 01:17:33.741441,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6037,log_24_1692952266.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6048,log_43_1692952382.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3365,log_30_1692952304.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6924,log_21_1692952246.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,12303,log_49_1692952403.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,4103,log_34_1692952321.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,11616,log_22_1692952248.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3073,log_3_1692952167.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7173,log_31_1692952304.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10333,log_38_1692952364.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6145,log_39_1692952369.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3384,log_47_1692952397.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6202,log_41_1692952374.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5623,log_45_1692952392.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,10604,log_6_1692952173.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7548,log_12_1692952196.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7168,log_27_1692952285.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,2781,log_4_1692952168.xes,1,1,1,998,2021-03-12 21:43:03.108062,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,5729,log_8_1692952184.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,7138,log_28_1692952287.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,15047,log_20_1692952238.xes,1,1,1,13828,2037-07-02 03:03:08.343510,sudden,sudden,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,6292,log_9_1692952188.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,15973,log_36_1692952355.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,3059,log_11_1692952195.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
+with_noise_10,with_noise_10,na,13830,log_23_1692952259.xes,na,na,na,na,na,na,na,prodrift,3,cosine,80,95,approach
